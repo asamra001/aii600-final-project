@@ -1,5 +1,8 @@
 ---
-title: "Project title"
+title: "When Should Seattle Change Its Parking Prices?"
+subtitle: "Pricing street parking when meters only see the cars that pay"
+author: "Arman Samra · AII600"
+abstract: "Seattle resets parking-meter prices three times a year, aiming to keep each block **70–85% full** so drivers can usually find a space. Its rule is simple: raise the price $0.50 if a block is too full, cut it $0.50 if it is too empty, always within Seattle's legal range of **$1 to $8 an hour**. The catch: meters only count drivers who **pay**, and in the last public hand counts (2018–19) only 18–93% of parked cars had paid, depending on the neighborhood. This project models how drivers respond to price, corrects for unpaid parking, and asks which prices SDOT should change now."
 format:
   revealjs:
     embed-resources: true
@@ -7,20 +10,170 @@ format:
     slide-number: true
     width: 1280
     height: 720
+    theme: [default, slides.scss]
+    template-partials:
+      - title-slide.html
+jupyter: python3
+execute:
+  echo: false
+  warning: false
 ---
+
+```{python}
+import pandas as pd
+import slide_numbers as sn
+
+n = sn.numbers()
+sn.make_figures()
+act = sn.latest_actions()
+
+
+def pct(x):
+    """−16% style, with a true minus sign; 0% when it rounds to zero."""
+    s = f"{x:+.0f}%".replace("-", "−")
+    return "0%" if s in ("+0%", "−0%") else s
+
+
+def better(x):
+    """'16% better' / '4% worse' against SDOT's rule."""
+    return f"{abs(x):.0f}% {'better' if x < 0 else 'worse'}"
+
+
+def less_more(x):
+    return f"about {abs(x):.0f}% {'less' if x < 0 else 'more'}"
+
+
+now = act[act.act == "act now"]
+changes = now[now.new_rate != now.rate_now].head(6)
+change_rows = "\n".join(f"| {r.zone}, {r.period}s | ${r.rate_now:.2f} | **${r.new_rate:.2f}** |"
+                        for r in changes.itertuples())
+n_keep = int(len(now) - len(changes))
+wait = act[act.act == "count first"].copy()
+wait["move"] = (wait.new_rate - wait.rate_now).abs()
+wait_top = wait.sort_values("move", ascending=False).head(4)
+
+
+def share(v, word):
+    return "never" if pd.isna(v) else f"{word} {v:.0f}%"
+
+
+has_thr = "to_8_if_paying_at_most_pct" in wait
+wait_rows = "\n".join(
+    f"| {r.zone}, {r.period}s | ${r.rate_now:.2f} | **${r.new_rate:.2f}** | "
+    + (f"{r.assumed_paying_pct:.0f}% | {share(r.to_8_if_paying_at_most_pct, '≤')} | "
+       f"{share(r.to_1_if_paying_at_least_pct, '≥')} |" if has_thr else " | | |")
+    for r in wait_top.itertuples())
+n_wait_more = len(wait) - len(wait_top)
+if n["worst_action_pct"] < 0:
+    risk_lead = f"Even in the worst case tested, the recommended plan is still {better(n['worst_action_pct'])} than SDOT's rule."
+else:
+    risk_lead = (f"If far more cars park without paying than the model assumes, the recommended plan ends up {better(n['worst_action_pct'])} than "
+                 f"SDOT's rule.")
+march_text = (f"Checked: when a 2024 law doubled $0.50 prices, paid parking fell {abs(n['march_obs_pct']):.0f}%; "
+              f"the model predicted {abs(n['march_model_pct']):.0f}%." if "march_obs_pct" in n else "")
+ratio = n["count_worth_mean"] / max(n["voi_beta"], 1)
+ratio_text = f"{ratio:.0f}× more than" if ratio < 100 else "far more than"
+```
 
 ## Action
 
-What should be done. Replace this sentence.
+[Move prices now: **fully where the answer is clear, partway where it depends on how many cars are really parked**. Then count cars to finish the job.]{.lead}
+
+:::: {.columns}
+::: {.column width="38%"}
+::: {.box}
+[Clear answer (`{python} f"{n['safe_share']:.0f}%"` of decisions): move fully]{.box-title}
+Same direction however many cars park without paying. Latest review:
+
+```{python}
+#| output: asis
+print("| Where | Today | New |\n|---|---|---|\n" + change_rows)
+print(f"\n{n_keep} other price{'s stay' if n_keep != 1 else ' stays'} as {'they are' if n_keep != 1 else 'it is'}.")
+```
+:::
+:::
+::: {.column width="62%"}
+::: {.box .wait}
+[Depends on how many cars are really parked: move partway, then count]{.box-title}
+The best price could be $1 or $8, so move only partway. A count of the share of parked cars paying then settles it: $8 if the share is at or below the first threshold, $1 if at or above the second.
+
+```{python}
+#| output: asis
+print("| Where | Today | Now | Assumed paying | $8 if | $1 if |\n"
+      "|---|---|---|---|---|---|\n" + wait_rows)
+more = f"{n_wait_more} more uncertain blocks; all thresholds in analysis.ipynb." if n_wait_more > 0 else ""
+print(f"\n{more}")
+```
+:::
+:::
+::::
+
+[Goal throughout: blocks 70–85% full, so there is usually a free space, which reduces traffic and time spent circling for parking. The model counts time above 85% full twice as heavily as time below 70%, because over-full blocks are what cause the circling.]{.note}
 
 ## Reason
 
-Why, in the decision maker's units. The held-out score in `analysis.ipynb` has to agree with this slide.
+[Tested on 2025, a year the model never saw, the recommended plan keeps blocks in the target range more often than SDOT's rule: **`{python} better(n['action_pct'])`**.]{.lead}
+
+::: {.model-strip}
+[The model estimates **how many cars are really parked** at each price, by area, time of day and week. It accounts for:]{.strip-title}
+
+[[Price]{.chip-h} how drivers react]{.chip} [[Drivers who don't pay]{.chip-h} placards and non-payers]{.chip} [[Full blocks]{.chip-h} demand hidden once blocks fill]{.chip} [[Time]{.chip-h} time of day, Saturdays, seasons]{.chip} [[Carry-over]{.chip-h} busy weeks follow busy weeks]{.chip} [[Uncertainty]{.chip-h} a range, not one number]{.chip}
+:::
+
+::::: {.columns}
+:::: {.column width="44%"}
+::: {.box}
+[How drivers react to price]{.box-title}
+
+[`{python} f"{n['elasticity']:.2f}".replace("-", "−")`]{.big-num} [price elasticity]{.big-label}
+
+A 10% higher price means about **`{python} f"{abs(n['elasticity']) * 10:.1f}"`% fewer parked cars** (likely `{python} f"{abs(n['elasticity_hi']) * 10:.1f}"`–`{python} f"{abs(n['elasticity_lo']) * 10:.1f}"`%). Most responsive: `{python} n['most_area']` (`{python} f"{n['most_e']:.2f}".replace('-', '−')`); least: `{python} n['least_area']` (`{python} f"{n['least_e']:.2f}".replace('-', '−')`).
+
+`{python} march_text`
+
+So prices must move a lot to change how full a block is, which is why the best price is often $1 or $8, the legal minimum and maximum.
+:::
+::::
+:::: {.column width="56%"}
+![](figures/13_reason.png){height=215}
+
+- In 6 simulated cities with known demand, the model's prices beat SDOT's rule in `{python} n.get('sim_wins', '?')` (`{python} pct(n.get('sim_pct', float('nan')))` on average).
+- Ignoring drivers who don't pay is worse than SDOT's rule (`{python} pct(n['naive_pct'])`).
+::::
+:::::
+
+[Time outside the target: `{python} f"{n['action_loss']:,.0f}"` space-hours a week for the recommended plan vs `{python} f"{n['sdot_loss']:,.0f}"` for SDOT's rule (a space-hour = one parking space past the 70–85% target for one hour, e.g. a 20-space block at 95% full is 2 spaces over; too full counts double). The 2025 numbers are the model's estimate; the simulated cities check against known truth.]{.note}
 
 ## Risk
 
-The main risk of the action: a probability or a cost, not the held-out score.
+[Biggest risk: meters only see cars that paid, so how many cars are really parked is unknown. `{python} risk_lead`]{.lead}
+
+:::: {.columns}
+::: {.column width="42%"}
+- **Waiting instead** (SDOT's price on the uncertain blocks until counted) gains less, `{python} better(n['hold_pct'])` on 2025, with about the same worst case (`{python} better(n['worst_hold_pct'])`).
+- **Changing every price fully now** gains most (`{python} better(n['full_pct'])`) but risks most: `{python} better(n['worst_full_pct'])` in the worst case.
+- **A count removes most of this risk**: the thresholds on the Action slide say which way each uncertain price should go.
+- Cost: the model's prices bring in `{python} less_more(n['rev_full_pct'])` meter revenue (`{python} less_more(n['rev_capped_pct'])` if prices move at most $1 a review).
+:::
+::: {.column width="58%"}
+![](figures/11_risk.png){height=440}
+:::
+::::
+
+[Each row is a "what if": a different share of drivers paying, drivers skipping payment as prices rise, or price cuts working less well than increases.]{.note}
 
 ## Value
 
-What it is worth to be less wrong, in the units of the loss.
+[The most valuable next step is a car count, not a better model: knowing how many cars are really parked is worth **about `{python} f"{n['count_worth_mean']:,.0f}"` space-hours a week**, `{python} ratio_text` knowing drivers' price sensitivity exactly.]{.lead}
+
+:::: {.columns}
+::: {.column width="40%"}
+- A hand count in the "count first" neighborhoods tells SDOT which way to move those prices.
+- Then rerun the same model with the counted share; nothing else in the method changes.
+:::
+::: {.column width="60%"}
+![](figures/12_value.png)
+:::
+::::
+
+[Worth = time outside the target that the better information would avoid each week, averaged over the payment cases; up to `{python} f"{n['count_worth_max']:,.0f}"` if far more cars park without paying than assumed.]{.note}
