@@ -1,0 +1,397 @@
+scenario,param,area,period,mean,sd,lo90,hi90,r_hat,ess
+fewer_pay,beta,Commercial Core,,-0.1505,0.023,-0.1872,-0.1138,0.9995,1126.2973
+fewer_pay,beta,Ballard,,-0.1583,0.0263,-0.1953,-0.1108,0.9986,900.0879
+fewer_pay,beta,Pike-Pine,,-0.246,0.0429,-0.3126,-0.1766,1.0003,861.3289
+fewer_pay,beta,Capitol Hill,,-0.2132,0.0325,-0.2626,-0.1588,1.0018,848.1441
+fewer_pay,beta,First Hill,,-0.2381,0.0911,-0.3642,-0.1177,1.006,415.5443
+fewer_pay,beta,Columbia City,,-0.1118,0.0352,-0.1705,-0.0577,1.0,688.0712
+fewer_pay,beta0,all,,-0.1863,0.0226,-0.2214,-0.1505,1.005,610.4652
+fewer_pay,tau,all,,0.3878,0.2011,0.0896,0.706,0.999,611.6158
+fewer_pay,rho,Commercial Core,,0.3494,0.0071,0.3382,0.3604,1.0,1433.2665
+fewer_pay,rho,Ballard,,0.1491,0.0066,0.1385,0.1593,0.9987,2004.144
+fewer_pay,rho,Pike-Pine,,0.2044,0.0061,0.1937,0.2136,0.9992,2336.8905
+fewer_pay,rho,Capitol Hill,,0.1944,0.0071,0.1828,0.2062,0.9988,2376.4792
+fewer_pay,rho,First Hill,,0.4299,0.0045,0.4229,0.4376,1.0013,1701.0661
+fewer_pay,rho,Columbia City,,0.132,0.0105,0.1152,0.1489,0.9999,2684.7664
+fewer_pay,psi_pre,Commercial Core,,1.2562,0.0216,1.2252,1.2937,0.9984,1552.8068
+fewer_pay,psi_pre,Ballard,,1.1182,0.0258,1.0773,1.1604,0.9994,1914.013
+fewer_pay,psi_pre,Pike-Pine,,1.0166,0.0182,0.9866,1.0454,0.9989,1771.041
+fewer_pay,psi_pre,Capitol Hill,,0.9702,0.022,0.9293,1.0006,1.0006,1067.9333
+fewer_pay,psi_pre,First Hill,,0.3795,0.0064,0.3682,0.3895,0.9992,1420.287
+fewer_pay,psi_pre,Columbia City,,0.7835,0.0394,0.7164,0.8416,0.9992,717.9893
+fewer_pay,theta_post,Commercial Core,,0.5211,0.0073,0.509,0.5327,0.9988,1249.8205
+fewer_pay,theta_post,Ballard,,0.6067,0.0132,0.5826,0.6264,0.9998,1969.6069
+fewer_pay,theta_post,Pike-Pine,,0.5157,0.0082,0.5016,0.5285,0.9984,1665.6276
+fewer_pay,theta_post,Capitol Hill,,0.4983,0.0103,0.4824,0.5161,1.001,983.2238
+fewer_pay,theta_post,First Hill,,0.1379,0.0021,0.1343,0.1412,0.9991,1277.1075
+fewer_pay,theta_post,Columbia City,,0.4336,0.0213,0.3961,0.4652,1.0,695.2752
+fewer_pay,phi_d,all,,40.2215,10.2017,24.493,55.5418,1.0,1564.5914
+fewer_pay,phi_y,all,,1.4528,0.0307,1.4027,1.5011,0.9991,2090.689
+fewer_pay,beta_ap,Commercial Core,morning,-0.1179,0.03,-0.1675,-0.0704,1.0016,1155.1064
+fewer_pay,beta_ap,Commercial Core,afternoon,-0.1858,0.0337,-0.2432,-0.1339,0.9997,954.6897
+fewer_pay,beta_ap,Commercial Core,evening,-0.1478,0.03,-0.1959,-0.096,0.9985,1134.951
+fewer_pay,beta_ap,Ballard,morning,-0.1217,0.0412,-0.1825,-0.0543,0.9999,1313.0065
+fewer_pay,beta_ap,Ballard,afternoon,-0.1767,0.0306,-0.2275,-0.1261,0.9982,942.4177
+fewer_pay,beta_ap,Ballard,evening,-0.1764,0.0281,-0.2223,-0.1316,1.0005,791.203
+fewer_pay,beta_ap,Pike-Pine,morning,-0.1843,0.0646,-0.2855,-0.0862,1.0023,1209.3119
+fewer_pay,beta_ap,Pike-Pine,afternoon,-0.2435,0.0418,-0.3169,-0.1793,0.9989,782.1906
+fewer_pay,beta_ap,Pike-Pine,evening,-0.31,0.0646,-0.3997,-0.1981,0.9986,790.7702
+fewer_pay,beta_ap,Capitol Hill,morning,-0.1627,0.053,-0.2469,-0.0799,1.0012,1098.1213
+fewer_pay,beta_ap,Capitol Hill,afternoon,-0.2496,0.0353,-0.3013,-0.1867,1.0009,877.2677
+fewer_pay,beta_ap,Capitol Hill,evening,-0.2272,0.0333,-0.2815,-0.1729,1.0006,894.0109
+fewer_pay,beta_ap,First Hill,morning,-0.1836,0.0918,-0.3141,-0.0593,1.0074,571.4799
+fewer_pay,beta_ap,First Hill,afternoon,-0.271,0.1106,-0.4285,-0.1313,1.0052,396.7567
+fewer_pay,beta_ap,First Hill,evening,-0.2597,0.1005,-0.4088,-0.1233,1.0026,502.2892
+fewer_pay,beta_ap,Columbia City,morning,-0.0872,0.0374,-0.1469,-0.0334,1.001,1019.3309
+fewer_pay,beta_ap,Columbia City,afternoon,-0.1289,0.0445,-0.1943,-0.0533,0.9988,689.7875
+fewer_pay,beta_ap,Columbia City,evening,-0.1194,0.039,-0.1787,-0.0513,1.0004,740.8721
+fewer_pay,beta_period,all,morning,0.0434,0.0226,0.0105,0.0826,1.0013,1435.6205
+fewer_pay,beta_period,all,afternoon,-0.023,0.0152,-0.0482,0.0013,1.0017,1401.0936
+fewer_pay,beta_period,all,evening,-0.0204,0.0161,-0.0488,0.0043,0.9996,1375.526
+fewer_pay,tau_ap,all,,0.1726,0.1048,0.0003,0.314,0.9988,604.8407
+fewer_pay,sat_factor,all,,0.8822,0.095,0.714,1.0273,0.9988,1567.7689
+fewer_pay,rho_carry,all,,0.7045,0.009,0.6914,0.7201,0.9999,506.8086
+headline,beta,Commercial Core,,-0.1251,0.0187,-0.1549,-0.0956,1.001,665.6943
+headline,beta,Ballard,,-0.1245,0.0206,-0.158,-0.0909,1.002,769.2674
+headline,beta,Pike-Pine,,-0.2206,0.0314,-0.2695,-0.1684,0.9996,789.7245
+headline,beta,Capitol Hill,,-0.2133,0.029,-0.2598,-0.1664,1.0036,547.52
+headline,beta,First Hill,,-0.1334,0.0354,-0.1865,-0.0729,0.9991,863.2915
+headline,beta,Columbia City,,-0.0937,0.0283,-0.134,-0.0444,1.0002,586.3212
+headline,beta0,all,,-0.1518,0.0144,-0.1772,-0.1301,1.0023,992.8988
+headline,tau,all,,0.4262,0.1685,0.176,0.6789,1.003,527.3467
+headline,rho,Commercial Core,,0.3494,0.0071,0.3385,0.3609,0.9997,1153.2914
+headline,rho,Ballard,,0.1491,0.0064,0.1386,0.1594,0.9993,1595.6218
+headline,rho,Pike-Pine,,0.2042,0.0062,0.1946,0.2152,0.9994,1600.3739
+headline,rho,Capitol Hill,,0.1945,0.0075,0.1832,0.2071,0.9994,2349.722
+headline,rho,First Hill,,0.43,0.0045,0.4227,0.4368,0.9997,2428.9783
+headline,rho,Columbia City,,0.1318,0.0104,0.1135,0.1476,0.9992,1447.5622
+headline,psi_pre,Commercial Core,,1.04,0.0221,1.0029,1.0741,1.0043,1055.3013
+headline,psi_pre,Ballard,,1.124,0.0254,1.0862,1.1663,1.0009,1162.7545
+headline,psi_pre,Pike-Pine,,0.9333,0.0192,0.901,0.9633,0.9987,1799.1585
+headline,psi_pre,Capitol Hill,,0.8125,0.0211,0.7761,0.8443,0.999,1150.6217
+headline,psi_pre,First Hill,,0.3648,0.0069,0.3522,0.3753,1.0002,1409.4054
+headline,psi_pre,Columbia City,,0.7743,0.0481,0.6958,0.8515,0.9992,1222.2529
+headline,theta_post,Commercial Core,,0.5823,0.0104,0.5657,0.5992,1.004,1292.0224
+headline,theta_post,Ballard,,0.8232,0.018,0.7945,0.8537,1.0001,1403.2555
+headline,theta_post,Pike-Pine,,0.6392,0.0121,0.6206,0.6604,0.9982,2815.3992
+headline,theta_post,Capitol Hill,,0.5633,0.0141,0.5387,0.5843,0.9988,1157.8157
+headline,theta_post,First Hill,,0.179,0.0031,0.1742,0.1841,0.9993,1771.6936
+headline,theta_post,Columbia City,,0.5785,0.0355,0.5233,0.6373,0.9993,1376.4327
+headline,phi_d,all,,37.6582,10.2538,21.7571,53.2483,0.9998,1445.1559
+headline,phi_y,all,,1.5237,0.0347,1.4721,1.5883,0.9997,2515.2789
+headline,beta_ap,Commercial Core,morning,-0.1156,0.0257,-0.1582,-0.0719,1.0005,777.609
+headline,beta_ap,Commercial Core,afternoon,-0.1371,0.022,-0.1732,-0.1003,1.0005,841.7068
+headline,beta_ap,Commercial Core,evening,-0.1226,0.0212,-0.1565,-0.0883,0.9994,881.9821
+headline,beta_ap,Ballard,morning,-0.1144,0.0318,-0.1647,-0.0623,0.9998,1089.0308
+headline,beta_ap,Ballard,afternoon,-0.1347,0.0222,-0.1708,-0.0995,1.0024,814.8078
+headline,beta_ap,Ballard,evening,-0.1243,0.0187,-0.1545,-0.0921,1.0015,702.3074
+headline,beta_ap,Pike-Pine,morning,-0.2051,0.0554,-0.2928,-0.1195,0.9993,1190.2355
+headline,beta_ap,Pike-Pine,afternoon,-0.2266,0.0294,-0.2725,-0.1774,0.9993,690.3196
+headline,beta_ap,Pike-Pine,evening,-0.2299,0.0297,-0.2797,-0.1843,0.9999,721.5267
+headline,beta_ap,Capitol Hill,morning,-0.1934,0.0503,-0.2668,-0.1068,0.9997,901.5
+headline,beta_ap,Capitol Hill,afternoon,-0.2298,0.0281,-0.2769,-0.1854,1.0047,600.9162
+headline,beta_ap,Capitol Hill,evening,-0.2166,0.0271,-0.2606,-0.1721,1.0055,549.2167
+headline,beta_ap,First Hill,morning,-0.1245,0.044,-0.1919,-0.0501,0.9998,979.4634
+headline,beta_ap,First Hill,afternoon,-0.143,0.0396,-0.2015,-0.0765,0.9991,980.197
+headline,beta_ap,First Hill,evening,-0.1328,0.0341,-0.1873,-0.0775,0.9984,831.998
+headline,beta_ap,Columbia City,morning,-0.0863,0.0315,-0.1368,-0.0376,1.0002,775.945
+headline,beta_ap,Columbia City,afternoon,-0.1008,0.0317,-0.1455,-0.0438,1.0002,583.3539
+headline,beta_ap,Columbia City,evening,-0.0939,0.0283,-0.1355,-0.0467,1.0,587.4459
+headline,beta_period,all,morning,0.0119,0.0185,-0.0178,0.0422,0.9987,1673.4985
+headline,beta_period,all,afternoon,-0.0102,0.0111,-0.0292,0.0071,0.9983,1467.6085
+headline,beta_period,all,evening,-0.0016,0.0109,-0.019,0.0157,0.9998,1568.4699
+headline,tau_ap,all,,0.0842,0.0715,0.0001,0.1802,0.9994,602.7957
+headline,sat_factor,all,,0.863,0.0719,0.7498,0.9822,0.9991,877.0039
+headline,rho_carry,all,,0.6795,0.0085,0.6667,0.6937,1.004,415.7693
+more_pay,beta,Commercial Core,,-0.1032,0.0161,-0.1296,-0.0766,0.9998,861.0836
+more_pay,beta,Ballard,,-0.125,0.0209,-0.1553,-0.0884,1.0023,682.8525
+more_pay,beta,Pike-Pine,,-0.1996,0.0268,-0.2498,-0.1605,1.0033,705.693
+more_pay,beta,Capitol Hill,,-0.2081,0.0274,-0.2524,-0.162,1.002,638.9216
+more_pay,beta,First Hill,,-0.1165,0.0305,-0.162,-0.0627,1.0004,701.8137
+more_pay,beta,Columbia City,,-0.0893,0.0257,-0.1303,-0.0471,0.9991,588.2624
+more_pay,beta0,all,,-0.1403,0.0133,-0.16,-0.1152,0.9993,813.7235
+more_pay,tau,all,,0.4441,0.1785,0.1804,0.7002,1.0036,755.1983
+more_pay,rho,Commercial Core,,0.3494,0.0073,0.338,0.3619,0.9984,1463.0783
+more_pay,rho,Ballard,,0.1489,0.0062,0.1381,0.1581,0.9982,1317.4323
+more_pay,rho,Pike-Pine,,0.2043,0.0062,0.194,0.2144,0.9985,1220.7729
+more_pay,rho,Capitol Hill,,0.1947,0.0075,0.1823,0.2068,0.9989,2298.9347
+more_pay,rho,First Hill,,0.4301,0.0043,0.4233,0.4372,0.9989,1693.4378
+more_pay,rho,Columbia City,,0.1316,0.0105,0.115,0.1494,0.9984,1470.7162
+more_pay,psi_pre,Commercial Core,,0.9595,0.0232,0.9229,0.9982,0.9991,1186.4579
+more_pay,psi_pre,Ballard,,1.1243,0.0259,1.0838,1.1674,0.9989,1105.1683
+more_pay,psi_pre,Pike-Pine,,0.9235,0.0193,0.8917,0.9537,0.9995,1405.2006
+more_pay,psi_pre,Capitol Hill,,0.7468,0.0237,0.7072,0.7853,0.9983,1456.7115
+more_pay,psi_pre,First Hill,,0.3631,0.0069,0.3523,0.3746,0.9988,1344.6818
+more_pay,psi_pre,Columbia City,,0.7841,0.0474,0.7078,0.8625,0.9981,1013.1154
+more_pay,theta_post,Commercial Core,,0.7251,0.0156,0.7027,0.7529,0.9988,1473.9826
+more_pay,theta_post,Ballard,,1.1116,0.0245,1.072,1.1535,0.9992,1432.9815
+more_pay,theta_post,Pike-Pine,,0.8537,0.0163,0.8265,0.8787,0.9991,1855.1829
+more_pay,theta_post,Capitol Hill,,0.6986,0.0217,0.6618,0.7334,0.9986,1677.3174
+more_pay,theta_post,First Hill,,0.2404,0.0041,0.2342,0.2477,0.9985,1601.2179
+more_pay,theta_post,Columbia City,,0.7909,0.047,0.7038,0.8598,0.9981,1113.8271
+more_pay,phi_d,all,,28.9105,9.416,14.6336,43.4574,0.9984,1765.6475
+more_pay,phi_y,all,,1.5364,0.0341,1.4838,1.5979,0.9985,1627.0941
+more_pay,beta_ap,Commercial Core,morning,-0.1107,0.0248,-0.1516,-0.0694,0.9989,954.0668
+more_pay,beta_ap,Commercial Core,afternoon,-0.1039,0.0159,-0.129,-0.0761,0.9992,828.094
+more_pay,beta_ap,Commercial Core,evening,-0.0951,0.0157,-0.1175,-0.0666,1.0012,1029.0879
+more_pay,beta_ap,Ballard,morning,-0.1313,0.033,-0.1846,-0.0793,1.0011,996.9422
+more_pay,beta_ap,Ballard,afternoon,-0.1288,0.0218,-0.1627,-0.0915,1.0011,694.3833
+more_pay,beta_ap,Ballard,evening,-0.1149,0.0173,-0.1461,-0.0897,1.0027,641.9717
+more_pay,beta_ap,Pike-Pine,morning,-0.2116,0.0496,-0.2916,-0.1322,1.0005,1059.8607
+more_pay,beta_ap,Pike-Pine,afternoon,-0.2016,0.0247,-0.2409,-0.1583,1.0041,682.5126
+more_pay,beta_ap,Pike-Pine,evening,-0.1855,0.0215,-0.2188,-0.1485,1.0039,640.0645
+more_pay,beta_ap,Capitol Hill,morning,-0.2171,0.0506,-0.2968,-0.1348,1.0001,917.9839
+more_pay,beta_ap,Capitol Hill,afternoon,-0.2121,0.0255,-0.2564,-0.1734,1.0027,633.5645
+more_pay,beta_ap,Capitol Hill,evening,-0.1952,0.0234,-0.2287,-0.1525,1.0012,557.8846
+more_pay,beta_ap,First Hill,morning,-0.1244,0.0415,-0.1835,-0.0517,0.9993,856.9881
+more_pay,beta_ap,First Hill,afternoon,-0.1192,0.0316,-0.1647,-0.063,1.001,668.425
+more_pay,beta_ap,First Hill,evening,-0.1061,0.0263,-0.1466,-0.0625,1.0009,689.3999
+more_pay,beta_ap,Columbia City,morning,-0.0939,0.0321,-0.1469,-0.0455,1.0003,736.4349
+more_pay,beta_ap,Columbia City,afternoon,-0.0914,0.0269,-0.1337,-0.0477,0.9984,550.1837
+more_pay,beta_ap,Columbia City,evening,-0.0825,0.0238,-0.118,-0.0413,0.9987,613.4502
+more_pay,beta_period,all,morning,-0.0079,0.0179,-0.0366,0.0217,0.9986,2089.3514
+more_pay,beta_period,all,afternoon,-0.0025,0.0102,-0.0181,0.0142,0.9989,1510.3352
+more_pay,beta_period,all,evening,0.0104,0.0102,-0.0061,0.0268,0.9985,1615.2167
+more_pay,tau_ap,all,,0.0646,0.0581,0.0001,0.1424,1.0034,477.2257
+more_pay,sat_factor,all,,0.7903,0.0617,0.6881,0.8846,1.0008,665.9701
+more_pay,rho_carry,all,,0.6759,0.0086,0.6608,0.6886,1.0053,445.9669
+much_fewer_pay,beta,Commercial Core,,-0.1543,0.0232,-0.1899,-0.1141,1.0,834.9401
+much_fewer_pay,beta,Ballard,,-0.1726,0.0279,-0.2139,-0.1224,1.0001,869.8877
+much_fewer_pay,beta,Pike-Pine,,-0.2447,0.0476,-0.3113,-0.16,0.999,861.899
+much_fewer_pay,beta,Capitol Hill,,-0.2157,0.0341,-0.2691,-0.1591,1.0005,865.8564
+much_fewer_pay,beta,First Hill,,-0.2347,0.0883,-0.3708,-0.1126,1.0009,888.7336
+much_fewer_pay,beta,Columbia City,,-0.1178,0.038,-0.1877,-0.0633,0.9985,726.4989
+much_fewer_pay,beta0,all,,-0.19,0.0227,-0.226,-0.1552,1.0008,1039.882
+much_fewer_pay,tau,all,,0.3674,0.1999,0.0442,0.67,0.9989,633.7204
+much_fewer_pay,rho,Commercial Core,,0.3494,0.007,0.338,0.36,1.0024,1304.2285
+much_fewer_pay,rho,Ballard,,0.1491,0.0064,0.1376,0.1586,0.9985,2441.3296
+much_fewer_pay,rho,Pike-Pine,,0.2042,0.006,0.1943,0.2141,0.9986,2418.2786
+much_fewer_pay,rho,Capitol Hill,,0.1946,0.007,0.1844,0.2071,0.9993,2092.1342
+much_fewer_pay,rho,First Hill,,0.43,0.0045,0.423,0.4375,0.9993,2212.7914
+much_fewer_pay,rho,Columbia City,,0.1318,0.0104,0.1151,0.1476,0.9988,2199.949
+much_fewer_pay,psi_pre,Commercial Core,,1.3007,0.0227,1.2624,1.3369,1.0024,1072.2154
+much_fewer_pay,psi_pre,Ballard,,1.1231,0.0246,1.0842,1.1617,0.9998,1103.5025
+much_fewer_pay,psi_pre,Pike-Pine,,1.0358,0.0186,1.0081,1.0696,0.9987,1713.2973
+much_fewer_pay,psi_pre,Capitol Hill,,1.0023,0.0228,0.9647,1.0395,1.0006,863.9625
+much_fewer_pay,psi_pre,First Hill,,0.3849,0.0067,0.3738,0.3956,0.9991,1199.1895
+much_fewer_pay,psi_pre,Columbia City,,0.7954,0.0381,0.7365,0.8586,1.0015,723.3637
+much_fewer_pay,theta_post,Commercial Core,,0.5133,0.0074,0.5004,0.5248,1.0018,1044.3249
+much_fewer_pay,theta_post,Ballard,,0.5796,0.0121,0.5602,0.5998,0.9996,1234.4765
+much_fewer_pay,theta_post,Pike-Pine,,0.4999,0.008,0.4883,0.5145,0.9988,1593.2407
+much_fewer_pay,theta_post,Capitol Hill,,0.4896,0.0103,0.4727,0.5062,1.0013,736.9878
+much_fewer_pay,theta_post,First Hill,,0.1331,0.0021,0.1295,0.1363,0.9995,1210.0943
+much_fewer_pay,theta_post,Columbia City,,0.4188,0.0195,0.3879,0.4502,1.0013,745.1107
+much_fewer_pay,phi_d,all,,40.6979,10.1747,23.507,55.5424,1.0003,1332.8409
+much_fewer_pay,phi_y,all,,1.4321,0.0298,1.384,1.4785,0.9987,2825.7742
+much_fewer_pay,beta_ap,Commercial Core,morning,-0.119,0.03,-0.1697,-0.0717,1.0002,1088.2941
+much_fewer_pay,beta_ap,Commercial Core,afternoon,-0.1915,0.0335,-0.2471,-0.137,0.9988,828.9915
+much_fewer_pay,beta_ap,Commercial Core,evening,-0.1525,0.0317,-0.2007,-0.0981,0.9998,1085.6689
+much_fewer_pay,beta_ap,Ballard,morning,-0.1291,0.0435,-0.1925,-0.054,1.0002,1447.3089
+much_fewer_pay,beta_ap,Ballard,afternoon,-0.192,0.0322,-0.2436,-0.1401,1.0008,801.0588
+much_fewer_pay,beta_ap,Ballard,evening,-0.1966,0.0309,-0.2462,-0.1466,0.9991,824.6374
+much_fewer_pay,beta_ap,Pike-Pine,morning,-0.1806,0.0681,-0.2825,-0.0786,1.0003,1155.1992
+much_fewer_pay,beta_ap,Pike-Pine,afternoon,-0.2441,0.0445,-0.3184,-0.1764,1.0,834.3669
+much_fewer_pay,beta_ap,Pike-Pine,evening,-0.3093,0.0754,-0.4213,-0.1862,0.9981,858.2423
+much_fewer_pay,beta_ap,Capitol Hill,morning,-0.163,0.057,-0.2496,-0.0761,1.0003,1131.4948
+much_fewer_pay,beta_ap,Capitol Hill,afternoon,-0.2546,0.0374,-0.3144,-0.1933,0.9995,952.2564
+much_fewer_pay,beta_ap,Capitol Hill,evening,-0.2293,0.034,-0.2897,-0.1789,1.0015,823.9933
+much_fewer_pay,beta_ap,First Hill,morning,-0.1807,0.0969,-0.3022,-0.0445,1.0013,901.7541
+much_fewer_pay,beta_ap,First Hill,afternoon,-0.2675,0.1029,-0.4321,-0.1227,1.0006,1048.162
+much_fewer_pay,beta_ap,First Hill,evening,-0.2557,0.0985,-0.4012,-0.1109,1.0001,1015.3398
+much_fewer_pay,beta_ap,Columbia City,morning,-0.0905,0.0384,-0.1483,-0.0312,0.9989,999.4397
+much_fewer_pay,beta_ap,Columbia City,afternoon,-0.1368,0.0491,-0.2247,-0.0637,0.9987,764.7468
+much_fewer_pay,beta_ap,Columbia City,evening,-0.1261,0.0413,-0.1961,-0.0633,0.9986,782.1942
+much_fewer_pay,beta_period,all,morning,0.0461,0.0243,0.0093,0.0883,1.0003,1783.9091
+much_fewer_pay,beta_period,all,afternoon,-0.0245,0.0167,-0.0506,0.0037,1.0023,1101.9784
+much_fewer_pay,beta_period,all,evening,-0.0216,0.0177,-0.0488,0.0073,0.9983,1330.3395
+much_fewer_pay,tau_ap,all,,0.1722,0.1063,0.0009,0.3165,0.9996,552.624
+much_fewer_pay,sat_factor,all,,0.8642,0.1021,0.6954,1.0297,0.9981,1149.4836
+much_fewer_pay,rho_carry,all,,0.7143,0.0088,0.7005,0.7292,1.0013,427.9136
+naive,beta,Commercial Core,,-0.0897,0.0146,-0.1133,-0.0648,1.0003,528.0399
+naive,beta,Ballard,,-0.126,0.022,-0.1599,-0.0889,1.0008,871.3982
+naive,beta,Pike-Pine,,-0.1923,0.0279,-0.2332,-0.144,0.9988,829.0219
+naive,beta,Capitol Hill,,-0.1975,0.0266,-0.2342,-0.1485,1.0038,770.8313
+naive,beta,First Hill,,-0.1138,0.032,-0.1668,-0.0611,1.0033,649.3615
+naive,beta,Columbia City,,-0.0877,0.0269,-0.1343,-0.0446,1.0,659.4776
+naive,beta0,all,,-0.1345,0.0133,-0.1573,-0.1143,0.9992,974.2622
+naive,tau,all,,0.4646,0.1898,0.194,0.7412,1.0013,496.235
+naive,beta_ap,Commercial Core,morning,-0.106,0.0245,-0.1453,-0.0679,0.999,703.5517
+naive,beta_ap,Commercial Core,afternoon,-0.0852,0.0137,-0.1063,-0.0621,1.0,560.3726
+naive,beta_ap,Commercial Core,evening,-0.078,0.0133,-0.0977,-0.0553,1.0012,568.6034
+naive,beta_ap,Ballard,morning,-0.1424,0.0374,-0.2054,-0.083,1.0002,1292.5594
+naive,beta_ap,Ballard,afternoon,-0.126,0.0214,-0.1612,-0.0905,1.0005,686.1478
+naive,beta_ap,Ballard,evening,-0.1097,0.0172,-0.1399,-0.0844,1.0001,773.1994
+naive,beta_ap,Pike-Pine,morning,-0.2203,0.0545,-0.3109,-0.1347,0.9992,1118.4489
+naive,beta_ap,Pike-Pine,afternoon,-0.1901,0.0246,-0.2326,-0.1532,1.0,773.6982
+naive,beta_ap,Pike-Pine,evening,-0.1666,0.0202,-0.1992,-0.1341,0.9986,763.9264
+naive,beta_ap,Capitol Hill,morning,-0.223,0.0529,-0.3082,-0.1384,1.002,1053.9465
+naive,beta_ap,Capitol Hill,afternoon,-0.1947,0.0228,-0.2314,-0.1579,1.0024,686.0134
+naive,beta_ap,Capitol Hill,evening,-0.1748,0.0205,-0.2055,-0.1408,1.0022,562.026
+naive,beta_ap,First Hill,morning,-0.132,0.0455,-0.1964,-0.052,1.0022,649.8953
+naive,beta_ap,First Hill,afternoon,-0.1133,0.0321,-0.1649,-0.0626,1.0034,671.2613
+naive,beta_ap,First Hill,evening,-0.0962,0.0253,-0.1367,-0.0541,1.0026,731.9948
+naive,beta_ap,Columbia City,morning,-0.0993,0.0355,-0.1572,-0.0434,0.9985,778.1566
+naive,beta_ap,Columbia City,afternoon,-0.0867,0.0276,-0.1359,-0.0448,1.0008,643.5461
+naive,beta_ap,Columbia City,evening,-0.077,0.0237,-0.1199,-0.042,1.0017,639.0009
+naive,beta_period,all,morning,-0.0193,0.0188,-0.0475,0.0152,0.9989,1411.1322
+naive,beta_period,all,afternoon,0.0018,0.0102,-0.0137,0.0199,0.9989,1249.8691
+naive,beta_period,all,evening,0.0175,0.0104,0.0018,0.0356,0.9992,1435.0721
+naive,tau_ap,all,,0.0747,0.0673,0.0003,0.1607,1.0015,718.1514
+naive,sat_factor,all,,0.7463,0.0573,0.6618,0.8449,1.0004,1001.7476
+naive,rho_carry,all,,0.6771,0.008,0.665,0.6908,1.0003,520.382
+no_change,beta,Commercial Core,,-0.112,0.0176,-0.1426,-0.0836,1.0037,731.8853
+no_change,beta,Ballard,,-0.1236,0.0205,-0.1575,-0.0906,1.0006,738.724
+no_change,beta,Pike-Pine,,-0.2072,0.0289,-0.2514,-0.1594,0.9989,769.8777
+no_change,beta,Capitol Hill,,-0.2115,0.0284,-0.2548,-0.1613,1.0051,621.255
+no_change,beta,First Hill,,-0.1215,0.0318,-0.1718,-0.0712,1.0003,786.8357
+no_change,beta,Columbia City,,-0.0919,0.0276,-0.1333,-0.0442,1.0032,602.3236
+no_change,beta0,all,,-0.1446,0.0138,-0.1654,-0.1192,1.0004,1044.1988
+no_change,tau,all,,0.431,0.1751,0.1793,0.6686,1.0078,505.3097
+no_change,rho,Commercial Core,,0.3495,0.0071,0.3369,0.36,0.9999,1381.1919
+no_change,rho,Ballard,,0.1493,0.0063,0.1388,0.1596,1.0004,1262.8727
+no_change,rho,Pike-Pine,,0.2042,0.0062,0.1941,0.215,0.9984,1982.6542
+no_change,rho,Capitol Hill,,0.1945,0.0073,0.1831,0.207,0.9983,2440.5165
+no_change,rho,First Hill,,0.43,0.0044,0.4224,0.4368,1.0008,1841.1423
+no_change,rho,Columbia City,,0.1317,0.0105,0.1152,0.1487,0.9995,1357.4351
+no_change,psi_pre,Commercial Core,,0.9892,0.0228,0.9532,1.0271,1.0012,1343.6507
+no_change,psi_pre,Ballard,,1.1252,0.0252,1.0845,1.1654,1.0016,1364.0624
+no_change,psi_pre,Pike-Pine,,0.925,0.0195,0.8919,0.9562,0.9985,2096.2149
+no_change,psi_pre,Capitol Hill,,0.7682,0.0225,0.7281,0.8014,0.9981,1463.2255
+no_change,psi_pre,First Hill,,0.3637,0.007,0.3532,0.3761,0.9998,1479.0564
+no_change,psi_pre,Columbia City,,0.7791,0.0458,0.7053,0.8536,0.999,1264.8671
+no_change,theta_post,Commercial Core,,0.6433,0.0129,0.6225,0.6639,0.9998,1880.2556
+no_change,theta_post,Ballard,,0.9571,0.0208,0.9247,0.9949,1.0005,1662.2824
+no_change,theta_post,Pike-Pine,,0.7361,0.0144,0.7131,0.7599,0.9983,2966.7652
+no_change,theta_post,Capitol Hill,,0.6188,0.0177,0.5848,0.6429,0.9982,1537.0007
+no_change,theta_post,First Hill,,0.2073,0.0037,0.2014,0.2132,0.9985,2055.0764
+no_change,theta_post,Columbia City,,0.6764,0.0393,0.6148,0.743,0.9993,1508.9326
+no_change,phi_d,all,,33.4387,9.8087,18.9226,48.5772,1.0006,1595.6257
+no_change,phi_y,all,,1.5326,0.0342,1.4755,1.5878,0.9992,2904.5663
+no_change,beta_ap,Commercial Core,morning,-0.1135,0.0262,-0.1579,-0.0726,1.002,1004.0159
+no_change,beta_ap,Commercial Core,afternoon,-0.1162,0.0185,-0.1444,-0.0829,1.0022,710.8437
+no_change,beta_ap,Commercial Core,evening,-0.1063,0.0179,-0.1379,-0.0797,1.0025,789.6725
+no_change,beta_ap,Ballard,morning,-0.1234,0.0322,-0.1738,-0.0733,0.9998,1063.7407
+no_change,beta_ap,Ballard,afternoon,-0.1299,0.0216,-0.1635,-0.0924,1.0002,731.3898
+no_change,beta_ap,Ballard,evening,-0.1175,0.0178,-0.1439,-0.0847,0.9998,750.8619
+no_change,beta_ap,Pike-Pine,morning,-0.2091,0.052,-0.2914,-0.1266,0.9985,1264.0509
+no_change,beta_ap,Pike-Pine,afternoon,-0.2117,0.0269,-0.2599,-0.1723,0.9987,671.7183
+no_change,beta_ap,Pike-Pine,evening,-0.2007,0.0245,-0.2393,-0.1613,0.9997,681.1732
+no_change,beta_ap,Capitol Hill,morning,-0.2092,0.0508,-0.2951,-0.13,1.0005,964.1311
+no_change,beta_ap,Capitol Hill,afternoon,-0.2203,0.0273,-0.2701,-0.1807,1.007,629.5169
+no_change,beta_ap,Capitol Hill,evening,-0.2049,0.0251,-0.2432,-0.1618,1.0061,623.4585
+no_change,beta_ap,First Hill,morning,-0.1228,0.0426,-0.1954,-0.0656,1.0007,958.1647
+no_change,beta_ap,First Hill,afternoon,-0.1269,0.0341,-0.1744,-0.0643,1.0003,811.2039
+no_change,beta_ap,First Hill,evening,-0.1149,0.0285,-0.1599,-0.0687,0.9989,837.927
+no_change,beta_ap,Columbia City,morning,-0.092,0.0329,-0.142,-0.0384,1.0019,851.8478
+no_change,beta_ap,Columbia City,afternoon,-0.0959,0.0294,-0.1443,-0.0505,1.004,529.4943
+no_change,beta_ap,Columbia City,evening,-0.0878,0.0264,-0.1327,-0.0465,1.0022,610.9928
+no_change,beta_period,all,morning,-0.0004,0.0186,-0.0281,0.0324,0.9985,1952.7929
+no_change,beta_period,all,afternoon,-0.0056,0.0107,-0.0228,0.012,0.9982,2081.0375
+no_change,beta_period,all,evening,0.0059,0.0107,-0.0135,0.0219,0.9988,1712.3575
+no_change,tau_ap,all,,0.0654,0.0577,0.0,0.14,1.0,808.4268
+no_change,sat_factor,all,,0.8186,0.0686,0.7111,0.932,1.0006,913.3846
+no_change,rho_carry,all,,0.6769,0.0084,0.6638,0.6907,1.0013,473.6492
+per_area,beta,Commercial Core,,-0.0949,0.0178,-0.1258,-0.0672,1.0004,631.3167
+per_area,beta,Ballard,,-0.1727,0.0296,-0.2232,-0.1278,0.9988,714.3256
+per_area,beta,Pike-Pine,,-0.2593,0.0399,-0.3202,-0.1947,0.9986,976.6056
+per_area,beta,Capitol Hill,,-0.2238,0.0329,-0.2746,-0.1686,1.0006,978.8704
+per_area,beta,First Hill,,-0.1185,0.0333,-0.1766,-0.0683,1.0018,628.1228
+per_area,beta,Columbia City,,-0.1013,0.0349,-0.1541,-0.0408,1.0015,855.1835
+per_area,beta0,all,,-0.1617,0.0163,-0.1905,-0.1365,0.9997,1200.1455
+per_area,tau,all,,0.5058,0.1941,0.2238,0.7868,0.9998,785.4008
+per_area,rho,Commercial Core,,0.3496,0.0067,0.3382,0.3597,0.9989,1484.9559
+per_area,rho,Ballard,,0.1492,0.0062,0.1389,0.159,0.9991,2092.6
+per_area,rho,Pike-Pine,,0.2041,0.0062,0.1932,0.2141,0.9984,1819.7732
+per_area,rho,Capitol Hill,,0.1946,0.0072,0.1825,0.2062,0.9983,2581.7657
+per_area,rho,First Hill,,0.4301,0.0045,0.4227,0.4374,0.9997,2360.8131
+per_area,rho,Columbia City,,0.1318,0.0102,0.117,0.15,0.9992,1345.6381
+per_area,psi_pre,Commercial Core,,0.9485,0.0222,0.914,0.9857,0.9995,1612.8983
+per_area,psi_pre,Ballard,,1.1253,0.0245,1.0824,1.164,1.0022,1459.5491
+per_area,psi_pre,Pike-Pine,,0.9634,0.0174,0.9339,0.9913,0.9992,1540.0309
+per_area,psi_pre,Capitol Hill,,0.8716,0.0206,0.837,0.9046,0.9991,1223.2203
+per_area,psi_pre,First Hill,,0.3634,0.0071,0.3511,0.3738,0.9988,2100.4605
+per_area,psi_pre,Columbia City,,0.8142,0.0367,0.7549,0.8695,1.0003,780.0475
+per_area,theta_post,Commercial Core,,0.4942,0.0106,0.4776,0.5118,0.9989,2001.6462
+per_area,theta_post,Ballard,,0.7671,0.016,0.7384,0.7934,1.0018,1482.7491
+per_area,theta_post,Pike-Pine,,0.6143,0.01,0.5983,0.6304,0.9989,1982.389
+per_area,theta_post,Capitol Hill,,0.5624,0.0124,0.5427,0.5833,0.9993,1268.0908
+per_area,theta_post,First Hill,,0.1659,0.003,0.161,0.1706,0.9985,2525.8292
+per_area,theta_post,Columbia City,,0.5663,0.0248,0.5237,0.6027,0.9999,842.4877
+per_area,phi_d,all,,34.6359,9.3701,19.8927,48.5843,1.0008,1214.4774
+per_area,phi_y,all,,1.527,0.0329,1.4765,1.5827,0.9983,3937.4076
+per_area,beta_ap,Commercial Core,morning,-0.0982,0.0278,-0.1453,-0.0549,0.9991,731.3659
+per_area,beta_ap,Commercial Core,afternoon,-0.0921,0.0175,-0.1191,-0.0634,1.0025,632.1994
+per_area,beta_ap,Commercial Core,evening,-0.0945,0.0183,-0.1235,-0.065,0.9988,949.4461
+per_area,beta_ap,Ballard,morning,-0.1578,0.047,-0.2424,-0.0871,0.998,995.4471
+per_area,beta_ap,Ballard,afternoon,-0.177,0.0309,-0.2263,-0.1276,0.9997,740.8649
+per_area,beta_ap,Ballard,evening,-0.1832,0.03,-0.2305,-0.1317,1.0001,762.6105
+per_area,beta_ap,Pike-Pine,morning,-0.2434,0.0695,-0.3476,-0.1268,0.999,1222.0964
+per_area,beta_ap,Pike-Pine,afternoon,-0.243,0.0361,-0.2991,-0.1824,0.9983,728.2381
+per_area,beta_ap,Pike-Pine,evening,-0.2917,0.0474,-0.3782,-0.2199,0.9982,1236.732
+per_area,beta_ap,Capitol Hill,morning,-0.2082,0.0594,-0.3022,-0.1116,1.0,1169.9131
+per_area,beta_ap,Capitol Hill,afternoon,-0.2351,0.0319,-0.2909,-0.1874,0.9987,954.2675
+per_area,beta_ap,Capitol Hill,evening,-0.228,0.0304,-0.2767,-0.177,1.0009,844.9055
+per_area,beta_ap,First Hill,morning,-0.1173,0.0464,-0.1895,-0.049,0.9996,681.3927
+per_area,beta_ap,First Hill,afternoon,-0.1212,0.0373,-0.1829,-0.0643,1.0041,611.4774
+per_area,beta_ap,First Hill,evening,-0.117,0.0294,-0.1653,-0.0695,1.0007,814.8277
+per_area,beta_ap,Columbia City,morning,-0.0953,0.0397,-0.1597,-0.0368,1.0028,1077.1048
+per_area,beta_ap,Columbia City,afternoon,-0.1044,0.039,-0.1668,-0.0411,0.9998,848.8838
+per_area,beta_ap,Columbia City,evening,-0.1042,0.0366,-0.161,-0.0428,1.0019,897.0718
+per_area,beta_period,all,morning,0.0084,0.0208,-0.0259,0.0415,0.9993,1777.8309
+per_area,beta_period,all,afternoon,-0.0004,0.0122,-0.0204,0.0191,1.0006,1679.5714
+per_area,beta_period,all,evening,-0.008,0.0131,-0.03,0.0134,0.9985,1491.1908
+per_area,tau_ap,all,,0.131,0.0941,0.0001,0.2582,1.0005,492.9163
+per_area,sat_factor,all,,0.8251,0.0774,0.6977,0.9419,1.0001,702.0497
+per_area,rho_carry,all,,0.6897,0.0082,0.6772,0.7037,0.9996,546.2067
+split_periods,beta,Commercial Core,,-0.1041,0.0181,-0.1343,-0.0754,1.0005,799.658
+split_periods,beta,Ballard,,-0.1317,0.0226,-0.1704,-0.0974,0.9986,755.297
+split_periods,beta,Pike-Pine,,-0.2221,0.0329,-0.2744,-0.1669,0.9985,758.3654
+split_periods,beta,Capitol Hill,,-0.2298,0.0306,-0.2786,-0.1795,1.0005,656.1165
+split_periods,beta,First Hill,,-0.131,0.0376,-0.1918,-0.0686,1.0016,623.3573
+split_periods,beta,Columbia City,,-0.0924,0.0287,-0.1395,-0.0442,0.9989,717.5136
+split_periods,beta0,all,,-0.1518,0.0152,-0.1744,-0.127,0.9987,1062.3156
+split_periods,tau,all,,0.4734,0.1717,0.2166,0.729,1.0052,567.0478
+split_periods,rho,Commercial Core,,0.3496,0.0072,0.3386,0.3617,0.9991,1480.8566
+split_periods,rho,Ballard,,0.1492,0.0062,0.139,0.1594,0.9989,1257.055
+split_periods,rho,Pike-Pine,,0.2042,0.0062,0.1948,0.2153,0.9994,1147.1027
+split_periods,rho,Capitol Hill,,0.1946,0.0074,0.1829,0.2072,0.9991,2307.6135
+split_periods,rho,First Hill,,0.43,0.0043,0.423,0.437,0.9999,1885.1121
+split_periods,rho,Columbia City,,0.1318,0.0105,0.1157,0.1493,0.999,1129.0676
+split_periods,psi_pre,Commercial Core,,1.0519,0.0226,1.0168,1.0891,1.0011,1100.501
+split_periods,psi_pre,Ballard,,1.1298,0.0259,1.0879,1.1716,1.0006,1002.0517
+split_periods,psi_pre,Pike-Pine,,0.9283,0.0201,0.8936,0.9602,0.9997,1530.4512
+split_periods,psi_pre,Capitol Hill,,0.7651,0.0208,0.7315,0.7976,0.9986,963.2707
+split_periods,psi_pre,First Hill,,0.3637,0.0069,0.3518,0.3746,0.9989,1436.1414
+split_periods,psi_pre,Columbia City,,0.7754,0.0466,0.6888,0.8391,0.9995,1148.527
+split_periods,theta_post,Commercial Core,,0.6097,0.0114,0.5914,0.6287,1.0002,1434.479
+split_periods,theta_post,Ballard,,0.8567,0.019,0.827,0.8872,0.9999,1288.1145
+split_periods,theta_post,Pike-Pine,,0.6585,0.0132,0.6353,0.6787,0.9989,2674.2267
+split_periods,theta_post,Capitol Hill,,0.5492,0.0145,0.5275,0.5739,0.9993,918.2272
+split_periods,theta_post,First Hill,,0.1848,0.0031,0.1794,0.1898,0.9982,1771.9271
+split_periods,theta_post,Columbia City,,0.6,0.0355,0.5398,0.6532,0.9998,1308.6802
+split_periods,phi_d,all,,39.7576,10.7489,23.7323,56.1419,1.0001,1286.7892
+split_periods,phi_y,all,,1.5244,0.0349,1.4732,1.5872,0.9993,2148.2841
+split_periods,beta_ap,Commercial Core,morning,-0.1214,0.0284,-0.1676,-0.0773,1.0006,994.951
+split_periods,beta_ap,Commercial Core,afternoon,-0.1022,0.0184,-0.13,-0.0708,0.9991,837.8994
+split_periods,beta_ap,Commercial Core,evening,-0.0888,0.0169,-0.1169,-0.061,1.0006,903.1428
+split_periods,beta_ap,Ballard,morning,-0.1474,0.0379,-0.2046,-0.083,0.9986,1042.6191
+split_periods,beta_ap,Ballard,afternoon,-0.1334,0.0226,-0.1674,-0.0934,0.9989,725.25
+split_periods,beta_ap,Ballard,evening,-0.1142,0.0178,-0.1454,-0.0859,0.999,678.5141
+split_periods,beta_ap,Pike-Pine,morning,-0.2527,0.0625,-0.358,-0.1559,0.9986,1054.9241
+split_periods,beta_ap,Pike-Pine,afternoon,-0.218,0.0282,-0.2633,-0.1719,0.9984,691.3639
+split_periods,beta_ap,Pike-Pine,evening,-0.1954,0.0254,-0.2387,-0.1552,0.9988,604.1153
+split_periods,beta_ap,Capitol Hill,morning,-0.2552,0.0598,-0.3555,-0.1619,0.9988,1081.7945
+split_periods,beta_ap,Capitol Hill,afternoon,-0.2339,0.0276,-0.2794,-0.1894,1.0033,611.7156
+split_periods,beta_ap,Capitol Hill,evening,-0.2003,0.0249,-0.241,-0.1592,1.0017,576.7245
+split_periods,beta_ap,First Hill,morning,-0.1494,0.0526,-0.2283,-0.0639,1.0007,741.8628
+split_periods,beta_ap,First Hill,afternoon,-0.1314,0.0382,-0.1879,-0.0668,1.0023,612.6909
+split_periods,beta_ap,First Hill,evening,-0.1122,0.0315,-0.1575,-0.056,1.0009,619.3685
+split_periods,beta_ap,Columbia City,morning,-0.1039,0.0374,-0.1646,-0.0454,1.0,884.3915
+split_periods,beta_ap,Columbia City,afternoon,-0.0929,0.0294,-0.1358,-0.0393,0.9983,643.2641
+split_periods,beta_ap,Columbia City,evening,-0.0804,0.0256,-0.1212,-0.0383,0.9983,765.7539
+split_periods,beta_period,all,morning,-0.0198,0.0209,-0.053,0.0158,0.9989,1684.5613
+split_periods,beta_period,all,afternoon,-0.0001,0.0117,-0.0191,0.019,0.9989,1611.77
+split_periods,beta_period,all,evening,0.02,0.0119,0.0011,0.0387,0.9985,1614.6575
+split_periods,tau_ap,all,,0.0754,0.0683,0.0,0.1667,1.0002,688.5592
+split_periods,sat_factor,all,,0.7554,0.0695,0.6395,0.8676,0.9993,730.8201
+split_periods,rho_carry,all,,0.6825,0.0083,0.6697,0.6965,1.0083,424.8979

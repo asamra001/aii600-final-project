@@ -1,0 +1,1201 @@
+zone,period,cycle,policy,loss
+Ballard Core,afternoon,2024-10-15,ours r=2,201.7975
+Ballard Core,afternoon,2024-10-15,ours capped,393.3722
+Ballard Core,afternoon,2024-10-15,ours r=1,201.7975
+Ballard Core,afternoon,2024-10-15,point forecast,201.7975
+Ballard Core,afternoon,2024-10-15,SDOT actual,440.0138
+Ballard Core,afternoon,2024-10-15,no change,425.846
+Ballard Core,afternoon,2024-10-15,naive model,201.7975
+Ballard Core,afternoon,2024-10-15,safe + SDOT,440.0138
+Ballard Core,afternoon,2024-10-15,safe + cautious,330.1706
+Ballard Core,afternoon,2024-10-15,perfect info,188.5659
+Ballard Core,afternoon,2025-03-10,ours r=2,183.1934
+Ballard Core,afternoon,2025-03-10,ours capped,307.2389
+Ballard Core,afternoon,2025-03-10,ours r=1,183.1934
+Ballard Core,afternoon,2025-03-10,point forecast,183.1934
+Ballard Core,afternoon,2025-03-10,SDOT actual,385.0297
+Ballard Core,afternoon,2025-03-10,no change,385.0297
+Ballard Core,afternoon,2025-03-10,naive model,183.1934
+Ballard Core,afternoon,2025-03-10,safe + SDOT,385.0297
+Ballard Core,afternoon,2025-03-10,safe + cautious,307.2389
+Ballard Core,afternoon,2025-03-10,perfect info,166.3472
+Ballard Core,afternoon,2025-08-04,ours r=2,167.178
+Ballard Core,afternoon,2025-08-04,ours capped,222.579
+Ballard Core,afternoon,2025-08-04,ours r=1,167.178
+Ballard Core,afternoon,2025-08-04,point forecast,167.178
+Ballard Core,afternoon,2025-08-04,SDOT actual,330.6877
+Ballard Core,afternoon,2025-08-04,no change,330.6877
+Ballard Core,afternoon,2025-08-04,naive model,167.178
+Ballard Core,afternoon,2025-08-04,safe + SDOT,330.6877
+Ballard Core,afternoon,2025-08-04,safe + cautious,260.0922
+Ballard Core,afternoon,2025-08-04,perfect info,140.3315
+Ballard Core,afternoon,2025-11-10,ours r=2,162.4814
+Ballard Core,afternoon,2025-11-10,ours capped,183.9581
+Ballard Core,afternoon,2025-11-10,ours r=1,162.4814
+Ballard Core,afternoon,2025-11-10,point forecast,162.4814
+Ballard Core,afternoon,2025-11-10,SDOT actual,338.2395
+Ballard Core,afternoon,2025-11-10,no change,338.2395
+Ballard Core,afternoon,2025-11-10,naive model,162.4814
+Ballard Core,afternoon,2025-11-10,safe + SDOT,338.2395
+Ballard Core,afternoon,2025-11-10,safe + cautious,269.0059
+Ballard Core,afternoon,2025-11-10,perfect info,141.9989
+Ballard Core,evening,2024-10-15,ours r=2,78.4295
+Ballard Core,evening,2024-10-15,ours capped,120.2534
+Ballard Core,evening,2024-10-15,ours r=1,80.1808
+Ballard Core,evening,2024-10-15,point forecast,80.1808
+Ballard Core,evening,2024-10-15,SDOT actual,138.8373
+Ballard Core,evening,2024-10-15,no change,133.0053
+Ballard Core,evening,2024-10-15,naive model,80.1808
+Ballard Core,evening,2024-10-15,safe + SDOT,138.8373
+Ballard Core,evening,2024-10-15,safe + cautious,120.2534
+Ballard Core,evening,2024-10-15,perfect info,52.1854
+Ballard Core,evening,2025-03-10,ours r=2,73.9615
+Ballard Core,evening,2025-03-10,ours capped,91.5888
+Ballard Core,evening,2025-03-10,ours r=1,80.2398
+Ballard Core,evening,2025-03-10,point forecast,73.9615
+Ballard Core,evening,2025-03-10,SDOT actual,118.87
+Ballard Core,evening,2025-03-10,no change,118.87
+Ballard Core,evening,2025-03-10,naive model,80.2398
+Ballard Core,evening,2025-03-10,safe + SDOT,118.87
+Ballard Core,evening,2025-03-10,safe + cautious,103.1592
+Ballard Core,evening,2025-03-10,perfect info,48.2181
+Ballard Core,evening,2025-08-04,ours r=2,69.304
+Ballard Core,evening,2025-08-04,ours capped,70.2598
+Ballard Core,evening,2025-08-04,ours r=1,72.6135
+Ballard Core,evening,2025-08-04,point forecast,72.6135
+Ballard Core,evening,2025-08-04,SDOT actual,97.507
+Ballard Core,evening,2025-08-04,no change,97.507
+Ballard Core,evening,2025-08-04,naive model,86.6073
+Ballard Core,evening,2025-08-04,safe + SDOT,97.507
+Ballard Core,evening,2025-08-04,safe + cautious,89.2486
+Ballard Core,evening,2025-08-04,perfect info,40.2595
+Ballard Core,evening,2025-11-10,ours r=2,67.2103
+Ballard Core,evening,2025-11-10,ours capped,67.2103
+Ballard Core,evening,2025-11-10,ours r=1,75.5704
+Ballard Core,evening,2025-11-10,point forecast,75.5704
+Ballard Core,evening,2025-11-10,SDOT actual,107.0216
+Ballard Core,evening,2025-11-10,no change,102.9198
+Ballard Core,evening,2025-11-10,naive model,75.5704
+Ballard Core,evening,2025-11-10,safe + SDOT,107.0216
+Ballard Core,evening,2025-11-10,safe + cautious,94.1439
+Ballard Core,evening,2025-11-10,perfect info,38.9267
+Ballard Core,morning,2024-10-15,ours r=2,649.9983
+Ballard Core,morning,2024-10-15,ours capped,649.9983
+Ballard Core,morning,2024-10-15,ours r=1,649.9983
+Ballard Core,morning,2024-10-15,point forecast,649.9983
+Ballard Core,morning,2024-10-15,SDOT actual,649.9983
+Ballard Core,morning,2024-10-15,no change,649.9983
+Ballard Core,morning,2024-10-15,naive model,649.9983
+Ballard Core,morning,2024-10-15,safe + SDOT,649.9983
+Ballard Core,morning,2024-10-15,safe + cautious,649.9983
+Ballard Core,morning,2024-10-15,perfect info,649.9983
+Ballard Core,morning,2025-03-10,ours r=2,600.2272
+Ballard Core,morning,2025-03-10,ours capped,600.2272
+Ballard Core,morning,2025-03-10,ours r=1,600.2272
+Ballard Core,morning,2025-03-10,point forecast,600.2272
+Ballard Core,morning,2025-03-10,SDOT actual,600.2272
+Ballard Core,morning,2025-03-10,no change,600.2272
+Ballard Core,morning,2025-03-10,naive model,600.2272
+Ballard Core,morning,2025-03-10,safe + SDOT,600.2272
+Ballard Core,morning,2025-03-10,safe + cautious,600.2272
+Ballard Core,morning,2025-03-10,perfect info,600.2272
+Ballard Core,morning,2025-08-04,ours r=2,569.9536
+Ballard Core,morning,2025-08-04,ours capped,569.9536
+Ballard Core,morning,2025-08-04,ours r=1,569.9536
+Ballard Core,morning,2025-08-04,point forecast,569.9536
+Ballard Core,morning,2025-08-04,SDOT actual,569.9536
+Ballard Core,morning,2025-08-04,no change,569.9536
+Ballard Core,morning,2025-08-04,naive model,569.9536
+Ballard Core,morning,2025-08-04,safe + SDOT,569.9536
+Ballard Core,morning,2025-08-04,safe + cautious,569.9536
+Ballard Core,morning,2025-08-04,perfect info,569.9536
+Ballard Core,morning,2025-11-10,ours r=2,536.5543
+Ballard Core,morning,2025-11-10,ours capped,536.5543
+Ballard Core,morning,2025-11-10,ours r=1,536.5543
+Ballard Core,morning,2025-11-10,point forecast,536.5543
+Ballard Core,morning,2025-11-10,SDOT actual,536.5543
+Ballard Core,morning,2025-11-10,no change,536.5543
+Ballard Core,morning,2025-11-10,naive model,536.5543
+Ballard Core,morning,2025-11-10,safe + SDOT,536.5543
+Ballard Core,morning,2025-11-10,safe + cautious,536.5543
+Ballard Core,morning,2025-11-10,perfect info,536.5543
+Ballard Edge,afternoon,2024-10-15,ours r=2,719.8659
+Ballard Edge,afternoon,2024-10-15,ours capped,1174.2344
+Ballard Edge,afternoon,2024-10-15,ours r=1,719.8659
+Ballard Edge,afternoon,2024-10-15,point forecast,719.8659
+Ballard Edge,afternoon,2024-10-15,SDOT actual,1297.8403
+Ballard Edge,afternoon,2024-10-15,no change,1297.8403
+Ballard Edge,afternoon,2024-10-15,naive model,719.8659
+Ballard Edge,afternoon,2024-10-15,safe + SDOT,719.8659
+Ballard Edge,afternoon,2024-10-15,safe + cautious,719.8659
+Ballard Edge,afternoon,2024-10-15,perfect info,714.9668
+Ballard Edge,afternoon,2025-03-10,ours r=2,646.9477
+Ballard Edge,afternoon,2025-03-10,ours capped,908.7225
+Ballard Edge,afternoon,2025-03-10,ours r=1,646.9477
+Ballard Edge,afternoon,2025-03-10,point forecast,646.9477
+Ballard Edge,afternoon,2025-03-10,SDOT actual,1143.5797
+Ballard Edge,afternoon,2025-03-10,no change,1200.4187
+Ballard Edge,afternoon,2025-03-10,naive model,646.9477
+Ballard Edge,afternoon,2025-03-10,safe + SDOT,1143.5797
+Ballard Edge,afternoon,2025-03-10,safe + cautious,908.7225
+Ballard Edge,afternoon,2025-03-10,perfect info,638.3528
+Ballard Edge,afternoon,2025-08-04,ours r=2,536.1647
+Ballard Edge,afternoon,2025-08-04,ours capped,536.1647
+Ballard Edge,afternoon,2025-08-04,ours r=1,536.1647
+Ballard Edge,afternoon,2025-08-04,point forecast,536.1647
+Ballard Edge,afternoon,2025-08-04,SDOT actual,929.6192
+Ballard Edge,afternoon,2025-08-04,no change,992.6653
+Ballard Edge,afternoon,2025-08-04,naive model,536.1647
+Ballard Edge,afternoon,2025-08-04,safe + SDOT,929.6192
+Ballard Edge,afternoon,2025-08-04,safe + cautious,769.4711
+Ballard Edge,afternoon,2025-08-04,perfect info,522.9504
+Ballard Edge,afternoon,2025-11-10,ours r=2,569.3557
+Ballard Edge,afternoon,2025-11-10,ours capped,569.3557
+Ballard Edge,afternoon,2025-11-10,ours r=1,569.3557
+Ballard Edge,afternoon,2025-11-10,point forecast,569.3557
+Ballard Edge,afternoon,2025-11-10,SDOT actual,892.6427
+Ballard Edge,afternoon,2025-11-10,no change,962.7906
+Ballard Edge,afternoon,2025-11-10,naive model,569.3557
+Ballard Edge,afternoon,2025-11-10,safe + SDOT,892.6427
+Ballard Edge,afternoon,2025-11-10,safe + cautious,808.1698
+Ballard Edge,afternoon,2025-11-10,perfect info,562.7081
+Ballard Edge,evening,2024-10-15,ours r=2,301.9059
+Ballard Edge,evening,2024-10-15,ours capped,536.5019
+Ballard Edge,evening,2024-10-15,ours r=1,301.9059
+Ballard Edge,evening,2024-10-15,point forecast,301.9059
+Ballard Edge,evening,2024-10-15,SDOT actual,558.8013
+Ballard Edge,evening,2024-10-15,no change,578.7996
+Ballard Edge,evening,2024-10-15,naive model,301.9059
+Ballard Edge,evening,2024-10-15,safe + SDOT,558.8013
+Ballard Edge,evening,2024-10-15,safe + cautious,449.3224
+Ballard Edge,evening,2024-10-15,perfect info,295.5034
+Ballard Edge,evening,2025-03-10,ours r=2,276.1182
+Ballard Edge,evening,2025-03-10,ours capped,441.6692
+Ballard Edge,evening,2025-03-10,ours r=1,276.1182
+Ballard Edge,evening,2025-03-10,point forecast,276.1182
+Ballard Edge,evening,2025-03-10,SDOT actual,493.9484
+Ballard Edge,evening,2025-03-10,no change,515.8261
+Ballard Edge,evening,2025-03-10,naive model,276.1182
+Ballard Edge,evening,2025-03-10,safe + SDOT,493.9484
+Ballard Edge,evening,2025-03-10,safe + cautious,409.7475
+Ballard Edge,evening,2025-03-10,perfect info,267.7446
+Ballard Edge,evening,2025-08-04,ours r=2,236.6668
+Ballard Edge,evening,2025-08-04,ours capped,312.4176
+Ballard Edge,evening,2025-08-04,ours r=1,236.6668
+Ballard Edge,evening,2025-08-04,point forecast,236.6668
+Ballard Edge,evening,2025-08-04,SDOT actual,399.6306
+Ballard Edge,evening,2025-08-04,no change,422.3802
+Ballard Edge,evening,2025-08-04,naive model,236.6668
+Ballard Edge,evening,2025-08-04,safe + SDOT,399.6306
+Ballard Edge,evening,2025-08-04,safe + cautious,374.097
+Ballard Edge,evening,2025-08-04,perfect info,220.3543
+Ballard Edge,evening,2025-11-10,ours r=2,243.1439
+Ballard Edge,evening,2025-11-10,ours capped,243.1439
+Ballard Edge,evening,2025-11-10,ours r=1,243.1439
+Ballard Edge,evening,2025-11-10,point forecast,243.1439
+Ballard Edge,evening,2025-11-10,SDOT actual,388.1494
+Ballard Edge,evening,2025-11-10,no change,413.2042
+Ballard Edge,evening,2025-11-10,naive model,243.1439
+Ballard Edge,evening,2025-11-10,safe + SDOT,388.1494
+Ballard Edge,evening,2025-11-10,safe + cautious,359.6103
+Ballard Edge,evening,2025-11-10,perfect info,233.6041
+Ballard Edge,morning,2024-10-15,ours r=2,1317.748
+Ballard Edge,morning,2024-10-15,ours capped,1317.748
+Ballard Edge,morning,2024-10-15,ours r=1,1317.748
+Ballard Edge,morning,2024-10-15,point forecast,1317.748
+Ballard Edge,morning,2024-10-15,SDOT actual,1317.748
+Ballard Edge,morning,2024-10-15,no change,1317.748
+Ballard Edge,morning,2024-10-15,naive model,1317.748
+Ballard Edge,morning,2024-10-15,safe + SDOT,1317.748
+Ballard Edge,morning,2024-10-15,safe + cautious,1317.748
+Ballard Edge,morning,2024-10-15,perfect info,1317.748
+Ballard Edge,morning,2025-03-10,ours r=2,1281.5409
+Ballard Edge,morning,2025-03-10,ours capped,1281.5409
+Ballard Edge,morning,2025-03-10,ours r=1,1281.5409
+Ballard Edge,morning,2025-03-10,point forecast,1281.5409
+Ballard Edge,morning,2025-03-10,SDOT actual,1281.5409
+Ballard Edge,morning,2025-03-10,no change,1281.5409
+Ballard Edge,morning,2025-03-10,naive model,1281.5409
+Ballard Edge,morning,2025-03-10,safe + SDOT,1281.5409
+Ballard Edge,morning,2025-03-10,safe + cautious,1281.5409
+Ballard Edge,morning,2025-03-10,perfect info,1281.5409
+Ballard Edge,morning,2025-08-04,ours r=2,1207.8654
+Ballard Edge,morning,2025-08-04,ours capped,1207.8654
+Ballard Edge,morning,2025-08-04,ours r=1,1207.8654
+Ballard Edge,morning,2025-08-04,point forecast,1207.8654
+Ballard Edge,morning,2025-08-04,SDOT actual,1207.8654
+Ballard Edge,morning,2025-08-04,no change,1207.8654
+Ballard Edge,morning,2025-08-04,naive model,1207.8654
+Ballard Edge,morning,2025-08-04,safe + SDOT,1207.8654
+Ballard Edge,morning,2025-08-04,safe + cautious,1207.8654
+Ballard Edge,morning,2025-08-04,perfect info,1207.8654
+Ballard Edge,morning,2025-11-10,ours r=2,1154.2692
+Ballard Edge,morning,2025-11-10,ours capped,1154.2692
+Ballard Edge,morning,2025-11-10,ours r=1,1154.2692
+Ballard Edge,morning,2025-11-10,point forecast,1154.2692
+Ballard Edge,morning,2025-11-10,SDOT actual,1154.2692
+Ballard Edge,morning,2025-11-10,no change,1154.2692
+Ballard Edge,morning,2025-11-10,naive model,1154.2692
+Ballard Edge,morning,2025-11-10,safe + SDOT,1154.2692
+Ballard Edge,morning,2025-11-10,safe + cautious,1154.2692
+Ballard Edge,morning,2025-11-10,perfect info,1154.2692
+Capitol Hill North,afternoon,2024-10-15,ours r=2,187.5646
+Capitol Hill North,afternoon,2024-10-15,ours capped,217.4923
+Capitol Hill North,afternoon,2024-10-15,ours r=1,216.2824
+Capitol Hill North,afternoon,2024-10-15,point forecast,187.5646
+Capitol Hill North,afternoon,2024-10-15,SDOT actual,263.7715
+Capitol Hill North,afternoon,2024-10-15,no change,248.9511
+Capitol Hill North,afternoon,2024-10-15,naive model,216.2824
+Capitol Hill North,afternoon,2024-10-15,safe + SDOT,187.5646
+Capitol Hill North,afternoon,2024-10-15,safe + cautious,187.5646
+Capitol Hill North,afternoon,2024-10-15,perfect info,147.3521
+Capitol Hill North,afternoon,2025-03-10,ours r=2,190.7679
+Capitol Hill North,afternoon,2025-03-10,ours capped,190.7679
+Capitol Hill North,afternoon,2025-03-10,ours r=1,198.309
+Capitol Hill North,afternoon,2025-03-10,point forecast,190.7679
+Capitol Hill North,afternoon,2025-03-10,SDOT actual,216.0709
+Capitol Hill North,afternoon,2025-03-10,no change,216.0709
+Capitol Hill North,afternoon,2025-03-10,naive model,297.517
+Capitol Hill North,afternoon,2025-03-10,safe + SDOT,216.0709
+Capitol Hill North,afternoon,2025-03-10,safe + cautious,190.7679
+Capitol Hill North,afternoon,2025-03-10,perfect info,147.7251
+Capitol Hill North,afternoon,2025-08-04,ours r=2,194.7945
+Capitol Hill North,afternoon,2025-08-04,ours capped,194.7945
+Capitol Hill North,afternoon,2025-08-04,ours r=1,205.2548
+Capitol Hill North,afternoon,2025-08-04,point forecast,194.7945
+Capitol Hill North,afternoon,2025-08-04,SDOT actual,215.8132
+Capitol Hill North,afternoon,2025-08-04,no change,215.8132
+Capitol Hill North,afternoon,2025-08-04,naive model,315.2047
+Capitol Hill North,afternoon,2025-08-04,safe + SDOT,215.8132
+Capitol Hill North,afternoon,2025-08-04,safe + cautious,194.9157
+Capitol Hill North,afternoon,2025-08-04,perfect info,150.099
+Capitol Hill North,afternoon,2025-11-10,ours r=2,177.4345
+Capitol Hill North,afternoon,2025-11-10,ours capped,177.4345
+Capitol Hill North,afternoon,2025-11-10,ours r=1,186.2071
+Capitol Hill North,afternoon,2025-11-10,point forecast,177.4345
+Capitol Hill North,afternoon,2025-11-10,SDOT actual,228.5153
+Capitol Hill North,afternoon,2025-11-10,no change,228.5153
+Capitol Hill North,afternoon,2025-11-10,naive model,229.5605
+Capitol Hill North,afternoon,2025-11-10,safe + SDOT,177.4345
+Capitol Hill North,afternoon,2025-11-10,safe + cautious,177.4345
+Capitol Hill North,afternoon,2025-11-10,perfect info,133.8274
+Capitol Hill North,evening,2024-10-15,ours r=2,91.0326
+Capitol Hill North,evening,2024-10-15,ours capped,121.2269
+Capitol Hill North,evening,2024-10-15,ours r=1,94.7786
+Capitol Hill North,evening,2024-10-15,point forecast,91.0326
+Capitol Hill North,evening,2024-10-15,SDOT actual,131.9371
+Capitol Hill North,evening,2024-10-15,no change,145.9278
+Capitol Hill North,evening,2024-10-15,naive model,342.419
+Capitol Hill North,evening,2024-10-15,safe + SDOT,131.9371
+Capitol Hill North,evening,2024-10-15,safe + cautious,97.6733
+Capitol Hill North,evening,2024-10-15,perfect info,81.5704
+Capitol Hill North,evening,2025-03-10,ours r=2,114.6874
+Capitol Hill North,evening,2025-03-10,ours capped,149.0905
+Capitol Hill North,evening,2025-03-10,ours r=1,114.6874
+Capitol Hill North,evening,2025-03-10,point forecast,114.6874
+Capitol Hill North,evening,2025-03-10,SDOT actual,189.0347
+Capitol Hill North,evening,2025-03-10,no change,189.0347
+Capitol Hill North,evening,2025-03-10,naive model,412.2896
+Capitol Hill North,evening,2025-03-10,safe + SDOT,114.6874
+Capitol Hill North,evening,2025-03-10,safe + cautious,114.6874
+Capitol Hill North,evening,2025-03-10,perfect info,112.0993
+Capitol Hill North,evening,2025-08-04,ours r=2,121.5612
+Capitol Hill North,evening,2025-08-04,ours capped,140.719
+Capitol Hill North,evening,2025-08-04,ours r=1,121.5612
+Capitol Hill North,evening,2025-08-04,point forecast,121.5612
+Capitol Hill North,evening,2025-08-04,SDOT actual,202.1435
+Capitol Hill North,evening,2025-08-04,no change,202.1435
+Capitol Hill North,evening,2025-08-04,naive model,428.5489
+Capitol Hill North,evening,2025-08-04,safe + SDOT,121.5612
+Capitol Hill North,evening,2025-08-04,safe + cautious,121.5612
+Capitol Hill North,evening,2025-08-04,perfect info,119.527
+Capitol Hill North,evening,2025-11-10,ours r=2,91.5061
+Capitol Hill North,evening,2025-11-10,ours capped,94.4533
+Capitol Hill North,evening,2025-11-10,ours r=1,91.5061
+Capitol Hill North,evening,2025-11-10,point forecast,91.5061
+Capitol Hill North,evening,2025-11-10,SDOT actual,145.2909
+Capitol Hill North,evening,2025-11-10,no change,145.2909
+Capitol Hill North,evening,2025-11-10,naive model,348.3141
+Capitol Hill North,evening,2025-11-10,safe + SDOT,145.2909
+Capitol Hill North,evening,2025-11-10,safe + cautious,98.1209
+Capitol Hill North,evening,2025-11-10,perfect info,85.5789
+Capitol Hill North,morning,2024-10-15,ours r=2,303.3143
+Capitol Hill North,morning,2024-10-15,ours capped,303.3143
+Capitol Hill North,morning,2024-10-15,ours r=1,303.3143
+Capitol Hill North,morning,2024-10-15,point forecast,303.3143
+Capitol Hill North,morning,2024-10-15,SDOT actual,303.3143
+Capitol Hill North,morning,2024-10-15,no change,303.3143
+Capitol Hill North,morning,2024-10-15,naive model,303.3143
+Capitol Hill North,morning,2024-10-15,safe + SDOT,303.3143
+Capitol Hill North,morning,2024-10-15,safe + cautious,303.3143
+Capitol Hill North,morning,2024-10-15,perfect info,303.3143
+Capitol Hill North,morning,2025-03-10,ours r=2,272.3724
+Capitol Hill North,morning,2025-03-10,ours capped,272.3724
+Capitol Hill North,morning,2025-03-10,ours r=1,272.3724
+Capitol Hill North,morning,2025-03-10,point forecast,272.3724
+Capitol Hill North,morning,2025-03-10,SDOT actual,272.3724
+Capitol Hill North,morning,2025-03-10,no change,272.3724
+Capitol Hill North,morning,2025-03-10,naive model,272.3724
+Capitol Hill North,morning,2025-03-10,safe + SDOT,272.3724
+Capitol Hill North,morning,2025-03-10,safe + cautious,272.3724
+Capitol Hill North,morning,2025-03-10,perfect info,272.3724
+Capitol Hill North,morning,2025-08-04,ours r=2,268.7684
+Capitol Hill North,morning,2025-08-04,ours capped,268.7684
+Capitol Hill North,morning,2025-08-04,ours r=1,268.7684
+Capitol Hill North,morning,2025-08-04,point forecast,268.7684
+Capitol Hill North,morning,2025-08-04,SDOT actual,268.7684
+Capitol Hill North,morning,2025-08-04,no change,268.7684
+Capitol Hill North,morning,2025-08-04,naive model,268.7684
+Capitol Hill North,morning,2025-08-04,safe + SDOT,268.7684
+Capitol Hill North,morning,2025-08-04,safe + cautious,268.7684
+Capitol Hill North,morning,2025-08-04,perfect info,268.7684
+Capitol Hill North,morning,2025-11-10,ours r=2,273.6462
+Capitol Hill North,morning,2025-11-10,ours capped,273.6462
+Capitol Hill North,morning,2025-11-10,ours r=1,273.6462
+Capitol Hill North,morning,2025-11-10,point forecast,273.6462
+Capitol Hill North,morning,2025-11-10,SDOT actual,273.6462
+Capitol Hill North,morning,2025-11-10,no change,273.6462
+Capitol Hill North,morning,2025-11-10,naive model,273.6462
+Capitol Hill North,morning,2025-11-10,safe + SDOT,273.6462
+Capitol Hill North,morning,2025-11-10,safe + cautious,273.6462
+Capitol Hill North,morning,2025-11-10,perfect info,273.6462
+Capitol Hill South,afternoon,2024-10-15,ours r=2,476.0172
+Capitol Hill South,afternoon,2024-10-15,ours capped,886.2766
+Capitol Hill South,afternoon,2024-10-15,ours r=1,476.0172
+Capitol Hill South,afternoon,2024-10-15,point forecast,476.0172
+Capitol Hill South,afternoon,2024-10-15,SDOT actual,935.3406
+Capitol Hill South,afternoon,2024-10-15,no change,978.3511
+Capitol Hill South,afternoon,2024-10-15,naive model,476.0172
+Capitol Hill South,afternoon,2024-10-15,safe + SDOT,476.0172
+Capitol Hill South,afternoon,2024-10-15,safe + cautious,476.0172
+Capitol Hill South,afternoon,2024-10-15,perfect info,467.0861
+Capitol Hill South,afternoon,2025-03-10,ours r=2,434.0758
+Capitol Hill South,afternoon,2025-03-10,ours capped,595.1291
+Capitol Hill South,afternoon,2025-03-10,ours r=1,434.0758
+Capitol Hill South,afternoon,2025-03-10,point forecast,434.0758
+Capitol Hill South,afternoon,2025-03-10,SDOT actual,702.4254
+Capitol Hill South,afternoon,2025-03-10,no change,747.5978
+Capitol Hill South,afternoon,2025-03-10,naive model,434.0758
+Capitol Hill South,afternoon,2025-03-10,safe + SDOT,434.0758
+Capitol Hill South,afternoon,2025-03-10,safe + cautious,434.0758
+Capitol Hill South,afternoon,2025-03-10,perfect info,387.3649
+Capitol Hill South,afternoon,2025-08-04,ours r=2,436.7422
+Capitol Hill South,afternoon,2025-08-04,ours capped,461.567
+Capitol Hill South,afternoon,2025-08-04,ours r=1,436.7422
+Capitol Hill South,afternoon,2025-08-04,point forecast,436.7422
+Capitol Hill South,afternoon,2025-08-04,SDOT actual,679.1895
+Capitol Hill South,afternoon,2025-08-04,no change,679.1895
+Capitol Hill South,afternoon,2025-08-04,naive model,436.7422
+Capitol Hill South,afternoon,2025-08-04,safe + SDOT,436.7422
+Capitol Hill South,afternoon,2025-08-04,safe + cautious,436.7422
+Capitol Hill South,afternoon,2025-08-04,perfect info,377.4883
+Capitol Hill South,afternoon,2025-11-10,ours r=2,413.2679
+Capitol Hill South,afternoon,2025-11-10,ours capped,413.2679
+Capitol Hill South,afternoon,2025-11-10,ours r=1,413.2679
+Capitol Hill South,afternoon,2025-11-10,point forecast,413.2679
+Capitol Hill South,afternoon,2025-11-10,SDOT actual,670.7932
+Capitol Hill South,afternoon,2025-11-10,no change,719.9929
+Capitol Hill South,afternoon,2025-11-10,naive model,413.2679
+Capitol Hill South,afternoon,2025-11-10,safe + SDOT,413.2679
+Capitol Hill South,afternoon,2025-11-10,safe + cautious,413.2679
+Capitol Hill South,afternoon,2025-11-10,perfect info,386.8364
+Capitol Hill South,evening,2024-10-15,ours r=2,195.3621
+Capitol Hill South,evening,2024-10-15,ours capped,239.7176
+Capitol Hill South,evening,2024-10-15,ours r=1,220.9399
+Capitol Hill South,evening,2024-10-15,point forecast,195.3621
+Capitol Hill South,evening,2024-10-15,SDOT actual,253.5527
+Capitol Hill South,evening,2024-10-15,no change,267.0486
+Capitol Hill South,evening,2024-10-15,naive model,296.1912
+Capitol Hill South,evening,2024-10-15,safe + SDOT,195.3621
+Capitol Hill South,evening,2024-10-15,safe + cautious,195.3621
+Capitol Hill South,evening,2024-10-15,perfect info,135.1589
+Capitol Hill South,evening,2025-03-10,ours r=2,194.5036
+Capitol Hill South,evening,2025-03-10,ours capped,194.5036
+Capitol Hill South,evening,2025-03-10,ours r=1,205.2184
+Capitol Hill South,evening,2025-03-10,point forecast,194.5036
+Capitol Hill South,evening,2025-03-10,SDOT actual,196.1834
+Capitol Hill South,evening,2025-03-10,no change,200.3714
+Capitol Hill South,evening,2025-03-10,naive model,474.5523
+Capitol Hill South,evening,2025-03-10,safe + SDOT,196.1834
+Capitol Hill South,evening,2025-03-10,safe + cautious,194.5036
+Capitol Hill South,evening,2025-03-10,perfect info,140.3125
+Capitol Hill South,evening,2025-08-04,ours r=2,193.6832
+Capitol Hill South,evening,2025-08-04,ours capped,193.6832
+Capitol Hill South,evening,2025-08-04,ours r=1,208.7697
+Capitol Hill South,evening,2025-08-04,point forecast,193.6832
+Capitol Hill South,evening,2025-08-04,SDOT actual,193.6832
+Capitol Hill South,evening,2025-08-04,no change,193.6832
+Capitol Hill South,evening,2025-08-04,naive model,479.6668
+Capitol Hill South,evening,2025-08-04,safe + SDOT,193.6832
+Capitol Hill South,evening,2025-08-04,safe + cautious,193.6983
+Capitol Hill South,evening,2025-08-04,perfect info,139.1704
+Capitol Hill South,evening,2025-11-10,ours r=2,179.0127
+Capitol Hill South,evening,2025-11-10,ours capped,180.5611
+Capitol Hill South,evening,2025-11-10,ours r=1,200.967
+Capitol Hill South,evening,2025-11-10,point forecast,179.0127
+Capitol Hill South,evening,2025-11-10,SDOT actual,185.6115
+Capitol Hill South,evening,2025-11-10,no change,192.8369
+Capitol Hill South,evening,2025-11-10,naive model,344.1201
+Capitol Hill South,evening,2025-11-10,safe + SDOT,185.6115
+Capitol Hill South,evening,2025-11-10,safe + cautious,179.0127
+Capitol Hill South,evening,2025-11-10,perfect info,119.5127
+Capitol Hill South,morning,2024-10-15,ours r=2,777.7255
+Capitol Hill South,morning,2024-10-15,ours capped,777.7255
+Capitol Hill South,morning,2024-10-15,ours r=1,777.7255
+Capitol Hill South,morning,2024-10-15,point forecast,777.7255
+Capitol Hill South,morning,2024-10-15,SDOT actual,777.7255
+Capitol Hill South,morning,2024-10-15,no change,777.7255
+Capitol Hill South,morning,2024-10-15,naive model,777.7255
+Capitol Hill South,morning,2024-10-15,safe + SDOT,777.7255
+Capitol Hill South,morning,2024-10-15,safe + cautious,777.7255
+Capitol Hill South,morning,2024-10-15,perfect info,777.7255
+Capitol Hill South,morning,2025-03-10,ours r=2,691.4853
+Capitol Hill South,morning,2025-03-10,ours capped,691.4853
+Capitol Hill South,morning,2025-03-10,ours r=1,691.4853
+Capitol Hill South,morning,2025-03-10,point forecast,691.4853
+Capitol Hill South,morning,2025-03-10,SDOT actual,691.4853
+Capitol Hill South,morning,2025-03-10,no change,691.4853
+Capitol Hill South,morning,2025-03-10,naive model,691.4853
+Capitol Hill South,morning,2025-03-10,safe + SDOT,691.4853
+Capitol Hill South,morning,2025-03-10,safe + cautious,691.4853
+Capitol Hill South,morning,2025-03-10,perfect info,691.4853
+Capitol Hill South,morning,2025-08-04,ours r=2,668.2616
+Capitol Hill South,morning,2025-08-04,ours capped,668.2616
+Capitol Hill South,morning,2025-08-04,ours r=1,668.2616
+Capitol Hill South,morning,2025-08-04,point forecast,668.2616
+Capitol Hill South,morning,2025-08-04,SDOT actual,668.2616
+Capitol Hill South,morning,2025-08-04,no change,668.2616
+Capitol Hill South,morning,2025-08-04,naive model,668.2616
+Capitol Hill South,morning,2025-08-04,safe + SDOT,668.2616
+Capitol Hill South,morning,2025-08-04,safe + cautious,668.2616
+Capitol Hill South,morning,2025-08-04,perfect info,668.2616
+Capitol Hill South,morning,2025-11-10,ours r=2,675.4442
+Capitol Hill South,morning,2025-11-10,ours capped,675.4442
+Capitol Hill South,morning,2025-11-10,ours r=1,675.4442
+Capitol Hill South,morning,2025-11-10,point forecast,675.4442
+Capitol Hill South,morning,2025-11-10,SDOT actual,675.4442
+Capitol Hill South,morning,2025-11-10,no change,675.4442
+Capitol Hill South,morning,2025-11-10,naive model,675.4442
+Capitol Hill South,morning,2025-11-10,safe + SDOT,675.4442
+Capitol Hill South,morning,2025-11-10,safe + cautious,675.4442
+Capitol Hill South,morning,2025-11-10,perfect info,675.4442
+Columbia City,afternoon,2024-10-15,ours r=2,107.1325
+Columbia City,afternoon,2024-10-15,ours capped,131.1614
+Columbia City,afternoon,2024-10-15,ours r=1,107.1325
+Columbia City,afternoon,2024-10-15,point forecast,107.1325
+Columbia City,afternoon,2024-10-15,SDOT actual,141.6781
+Columbia City,afternoon,2024-10-15,no change,138.4068
+Columbia City,afternoon,2024-10-15,naive model,107.1325
+Columbia City,afternoon,2024-10-15,safe + SDOT,141.6781
+Columbia City,afternoon,2024-10-15,safe + cautious,127.184
+Columbia City,afternoon,2024-10-15,perfect info,93.0324
+Columbia City,afternoon,2025-03-10,ours r=2,109.0432
+Columbia City,afternoon,2025-03-10,ours capped,113.8822
+Columbia City,afternoon,2025-03-10,ours r=1,112.6113
+Columbia City,afternoon,2025-03-10,point forecast,109.0432
+Columbia City,afternoon,2025-03-10,SDOT actual,129.707
+Columbia City,afternoon,2025-03-10,no change,127.2457
+Columbia City,afternoon,2025-03-10,naive model,112.6113
+Columbia City,afternoon,2025-03-10,safe + SDOT,129.707
+Columbia City,afternoon,2025-03-10,safe + cautious,119.3213
+Columbia City,afternoon,2025-03-10,perfect info,88.7394
+Columbia City,afternoon,2025-08-04,ours r=2,108.4329
+Columbia City,afternoon,2025-08-04,ours capped,109.8412
+Columbia City,afternoon,2025-08-04,ours r=1,110.9012
+Columbia City,afternoon,2025-08-04,point forecast,110.9012
+Columbia City,afternoon,2025-08-04,SDOT actual,135.9089
+Columbia City,afternoon,2025-08-04,no change,133.3674
+Columbia City,afternoon,2025-08-04,naive model,110.9012
+Columbia City,afternoon,2025-08-04,safe + SDOT,135.9089
+Columbia City,afternoon,2025-08-04,safe + cautious,121.8616
+Columbia City,afternoon,2025-08-04,perfect info,89.3263
+Columbia City,afternoon,2025-11-10,ours r=2,102.2134
+Columbia City,afternoon,2025-11-10,ours capped,102.2134
+Columbia City,afternoon,2025-11-10,ours r=1,102.2134
+Columbia City,afternoon,2025-11-10,point forecast,102.2134
+Columbia City,afternoon,2025-11-10,SDOT actual,141.7061
+Columbia City,afternoon,2025-11-10,no change,141.7061
+Columbia City,afternoon,2025-11-10,naive model,102.2134
+Columbia City,afternoon,2025-11-10,safe + SDOT,141.7061
+Columbia City,afternoon,2025-11-10,safe + cautious,122.3164
+Columbia City,afternoon,2025-11-10,perfect info,87.8756
+Columbia City,evening,2024-10-15,ours r=2,45.0278
+Columbia City,evening,2024-10-15,ours capped,46.3974
+Columbia City,evening,2024-10-15,ours r=1,47.5843
+Columbia City,evening,2024-10-15,point forecast,52.4551
+Columbia City,evening,2024-10-15,SDOT actual,48.5946
+Columbia City,evening,2024-10-15,no change,47.8317
+Columbia City,evening,2024-10-15,naive model,52.4551
+Columbia City,evening,2024-10-15,safe + SDOT,48.5946
+Columbia City,evening,2024-10-15,safe + cautious,46.3974
+Columbia City,evening,2024-10-15,perfect info,31.9732
+Columbia City,evening,2025-03-10,ours r=2,45.9719
+Columbia City,evening,2025-03-10,ours capped,45.9719
+Columbia City,evening,2025-03-10,ours r=1,48.7386
+Columbia City,evening,2025-03-10,point forecast,48.7386
+Columbia City,evening,2025-03-10,SDOT actual,46.3767
+Columbia City,evening,2025-03-10,no change,46.3767
+Columbia City,evening,2025-03-10,naive model,63.4724
+Columbia City,evening,2025-03-10,safe + SDOT,46.3767
+Columbia City,evening,2025-03-10,safe + cautious,45.9719
+Columbia City,evening,2025-03-10,perfect info,33.9533
+Columbia City,evening,2025-08-04,ours r=2,45.749
+Columbia City,evening,2025-08-04,ours capped,45.749
+Columbia City,evening,2025-08-04,ours r=1,48.9876
+Columbia City,evening,2025-08-04,point forecast,48.9876
+Columbia City,evening,2025-08-04,SDOT actual,47.028
+Columbia City,evening,2025-08-04,no change,47.028
+Columbia City,evening,2025-08-04,naive model,59.7483
+Columbia City,evening,2025-08-04,safe + SDOT,47.028
+Columbia City,evening,2025-08-04,safe + cautious,45.904
+Columbia City,evening,2025-08-04,perfect info,32.9098
+Columbia City,evening,2025-11-10,ours r=2,40.768
+Columbia City,evening,2025-11-10,ours capped,40.9709
+Columbia City,evening,2025-11-10,ours r=1,42.7477
+Columbia City,evening,2025-11-10,point forecast,46.9471
+Columbia City,evening,2025-11-10,SDOT actual,45.498
+Columbia City,evening,2025-11-10,no change,45.498
+Columbia City,evening,2025-11-10,naive model,46.9471
+Columbia City,evening,2025-11-10,safe + SDOT,45.498
+Columbia City,evening,2025-11-10,safe + cautious,42.9765
+Columbia City,evening,2025-11-10,perfect info,28.2924
+Columbia City,morning,2024-10-15,ours r=2,150.6713
+Columbia City,morning,2024-10-15,ours capped,150.6713
+Columbia City,morning,2024-10-15,ours r=1,150.6713
+Columbia City,morning,2024-10-15,point forecast,150.6713
+Columbia City,morning,2024-10-15,SDOT actual,150.6713
+Columbia City,morning,2024-10-15,no change,150.6713
+Columbia City,morning,2024-10-15,naive model,150.6713
+Columbia City,morning,2024-10-15,safe + SDOT,150.6713
+Columbia City,morning,2024-10-15,safe + cautious,150.6713
+Columbia City,morning,2024-10-15,perfect info,150.6713
+Columbia City,morning,2025-03-10,ours r=2,142.4092
+Columbia City,morning,2025-03-10,ours capped,142.4092
+Columbia City,morning,2025-03-10,ours r=1,142.4092
+Columbia City,morning,2025-03-10,point forecast,142.4092
+Columbia City,morning,2025-03-10,SDOT actual,142.4092
+Columbia City,morning,2025-03-10,no change,142.4092
+Columbia City,morning,2025-03-10,naive model,142.4092
+Columbia City,morning,2025-03-10,safe + SDOT,142.4092
+Columbia City,morning,2025-03-10,safe + cautious,142.4092
+Columbia City,morning,2025-03-10,perfect info,142.4092
+Columbia City,morning,2025-08-04,ours r=2,145.9674
+Columbia City,morning,2025-08-04,ours capped,145.9674
+Columbia City,morning,2025-08-04,ours r=1,145.9674
+Columbia City,morning,2025-08-04,point forecast,145.9674
+Columbia City,morning,2025-08-04,SDOT actual,145.9674
+Columbia City,morning,2025-08-04,no change,145.9674
+Columbia City,morning,2025-08-04,naive model,145.9674
+Columbia City,morning,2025-08-04,safe + SDOT,145.9674
+Columbia City,morning,2025-08-04,safe + cautious,145.9674
+Columbia City,morning,2025-08-04,perfect info,145.9674
+Columbia City,morning,2025-11-10,ours r=2,145.8575
+Columbia City,morning,2025-11-10,ours capped,145.8575
+Columbia City,morning,2025-11-10,ours r=1,145.8575
+Columbia City,morning,2025-11-10,point forecast,145.8575
+Columbia City,morning,2025-11-10,SDOT actual,145.8575
+Columbia City,morning,2025-11-10,no change,145.8575
+Columbia City,morning,2025-11-10,naive model,145.8575
+Columbia City,morning,2025-11-10,safe + SDOT,145.8575
+Columbia City,morning,2025-11-10,safe + cautious,145.8575
+Columbia City,morning,2025-11-10,perfect info,145.8575
+Commercial Core Financial,afternoon,2024-10-15,ours r=2,538.6905
+Commercial Core Financial,afternoon,2024-10-15,ours capped,538.6905
+Commercial Core Financial,afternoon,2024-10-15,ours r=1,538.6905
+Commercial Core Financial,afternoon,2024-10-15,point forecast,538.6905
+Commercial Core Financial,afternoon,2024-10-15,SDOT actual,538.6905
+Commercial Core Financial,afternoon,2024-10-15,no change,617.4552
+Commercial Core Financial,afternoon,2024-10-15,naive model,538.6905
+Commercial Core Financial,afternoon,2024-10-15,safe + SDOT,538.6905
+Commercial Core Financial,afternoon,2024-10-15,safe + cautious,538.6905
+Commercial Core Financial,afternoon,2024-10-15,perfect info,536.9963
+Commercial Core Financial,afternoon,2025-03-10,ours r=2,453.9024
+Commercial Core Financial,afternoon,2025-03-10,ours capped,453.9024
+Commercial Core Financial,afternoon,2025-03-10,ours r=1,453.9024
+Commercial Core Financial,afternoon,2025-03-10,point forecast,453.9024
+Commercial Core Financial,afternoon,2025-03-10,SDOT actual,453.9024
+Commercial Core Financial,afternoon,2025-03-10,no change,453.9024
+Commercial Core Financial,afternoon,2025-03-10,naive model,453.9024
+Commercial Core Financial,afternoon,2025-03-10,safe + SDOT,453.9024
+Commercial Core Financial,afternoon,2025-03-10,safe + cautious,453.9024
+Commercial Core Financial,afternoon,2025-03-10,perfect info,438.8968
+Commercial Core Financial,afternoon,2025-08-04,ours r=2,468.6553
+Commercial Core Financial,afternoon,2025-08-04,ours capped,468.6553
+Commercial Core Financial,afternoon,2025-08-04,ours r=1,468.6553
+Commercial Core Financial,afternoon,2025-08-04,point forecast,468.6553
+Commercial Core Financial,afternoon,2025-08-04,SDOT actual,468.6553
+Commercial Core Financial,afternoon,2025-08-04,no change,468.6553
+Commercial Core Financial,afternoon,2025-08-04,naive model,468.6553
+Commercial Core Financial,afternoon,2025-08-04,safe + SDOT,468.6553
+Commercial Core Financial,afternoon,2025-08-04,safe + cautious,468.6553
+Commercial Core Financial,afternoon,2025-08-04,perfect info,457.8999
+Commercial Core Financial,afternoon,2025-11-10,ours r=2,516.1987
+Commercial Core Financial,afternoon,2025-11-10,ours capped,516.1987
+Commercial Core Financial,afternoon,2025-11-10,ours r=1,516.1987
+Commercial Core Financial,afternoon,2025-11-10,point forecast,516.1987
+Commercial Core Financial,afternoon,2025-11-10,SDOT actual,516.1987
+Commercial Core Financial,afternoon,2025-11-10,no change,516.1987
+Commercial Core Financial,afternoon,2025-11-10,naive model,516.1987
+Commercial Core Financial,afternoon,2025-11-10,safe + SDOT,516.1987
+Commercial Core Financial,afternoon,2025-11-10,safe + cautious,516.1987
+Commercial Core Financial,afternoon,2025-11-10,perfect info,512.1436
+Commercial Core Financial,evening,2024-10-15,ours r=2,691.2613
+Commercial Core Financial,evening,2024-10-15,ours capped,691.2613
+Commercial Core Financial,evening,2024-10-15,ours r=1,691.2613
+Commercial Core Financial,evening,2024-10-15,point forecast,691.2613
+Commercial Core Financial,evening,2024-10-15,SDOT actual,691.2613
+Commercial Core Financial,evening,2024-10-15,no change,691.2613
+Commercial Core Financial,evening,2024-10-15,naive model,691.2613
+Commercial Core Financial,evening,2024-10-15,safe + SDOT,691.2613
+Commercial Core Financial,evening,2024-10-15,safe + cautious,691.2613
+Commercial Core Financial,evening,2024-10-15,perfect info,691.2613
+Commercial Core Financial,evening,2025-03-10,ours r=2,633.759
+Commercial Core Financial,evening,2025-03-10,ours capped,633.759
+Commercial Core Financial,evening,2025-03-10,ours r=1,633.759
+Commercial Core Financial,evening,2025-03-10,point forecast,633.759
+Commercial Core Financial,evening,2025-03-10,SDOT actual,633.759
+Commercial Core Financial,evening,2025-03-10,no change,633.759
+Commercial Core Financial,evening,2025-03-10,naive model,633.759
+Commercial Core Financial,evening,2025-03-10,safe + SDOT,633.759
+Commercial Core Financial,evening,2025-03-10,safe + cautious,633.759
+Commercial Core Financial,evening,2025-03-10,perfect info,633.759
+Commercial Core Financial,evening,2025-08-04,ours r=2,659.9841
+Commercial Core Financial,evening,2025-08-04,ours capped,659.9841
+Commercial Core Financial,evening,2025-08-04,ours r=1,659.9841
+Commercial Core Financial,evening,2025-08-04,point forecast,659.9841
+Commercial Core Financial,evening,2025-08-04,SDOT actual,659.9841
+Commercial Core Financial,evening,2025-08-04,no change,659.9841
+Commercial Core Financial,evening,2025-08-04,naive model,659.9841
+Commercial Core Financial,evening,2025-08-04,safe + SDOT,659.9841
+Commercial Core Financial,evening,2025-08-04,safe + cautious,659.9841
+Commercial Core Financial,evening,2025-08-04,perfect info,659.9841
+Commercial Core Financial,evening,2025-11-10,ours r=2,673.5623
+Commercial Core Financial,evening,2025-11-10,ours capped,673.5623
+Commercial Core Financial,evening,2025-11-10,ours r=1,673.5623
+Commercial Core Financial,evening,2025-11-10,point forecast,673.5623
+Commercial Core Financial,evening,2025-11-10,SDOT actual,673.5623
+Commercial Core Financial,evening,2025-11-10,no change,673.5623
+Commercial Core Financial,evening,2025-11-10,naive model,673.5623
+Commercial Core Financial,evening,2025-11-10,safe + SDOT,673.5623
+Commercial Core Financial,evening,2025-11-10,safe + cautious,673.5623
+Commercial Core Financial,evening,2025-11-10,perfect info,673.5623
+Commercial Core Financial,morning,2024-10-15,ours r=2,431.2301
+Commercial Core Financial,morning,2024-10-15,ours capped,431.2301
+Commercial Core Financial,morning,2024-10-15,ours r=1,431.2301
+Commercial Core Financial,morning,2024-10-15,point forecast,431.2301
+Commercial Core Financial,morning,2024-10-15,SDOT actual,431.2301
+Commercial Core Financial,morning,2024-10-15,no change,431.2301
+Commercial Core Financial,morning,2024-10-15,naive model,431.2301
+Commercial Core Financial,morning,2024-10-15,safe + SDOT,431.2301
+Commercial Core Financial,morning,2024-10-15,safe + cautious,431.2301
+Commercial Core Financial,morning,2024-10-15,perfect info,431.1463
+Commercial Core Financial,morning,2025-03-10,ours r=2,357.6147
+Commercial Core Financial,morning,2025-03-10,ours capped,357.6147
+Commercial Core Financial,morning,2025-03-10,ours r=1,357.6147
+Commercial Core Financial,morning,2025-03-10,point forecast,357.6147
+Commercial Core Financial,morning,2025-03-10,SDOT actual,357.6147
+Commercial Core Financial,morning,2025-03-10,no change,357.6147
+Commercial Core Financial,morning,2025-03-10,naive model,357.6147
+Commercial Core Financial,morning,2025-03-10,safe + SDOT,357.6147
+Commercial Core Financial,morning,2025-03-10,safe + cautious,357.6147
+Commercial Core Financial,morning,2025-03-10,perfect info,357.3433
+Commercial Core Financial,morning,2025-08-04,ours r=2,378.9883
+Commercial Core Financial,morning,2025-08-04,ours capped,378.9883
+Commercial Core Financial,morning,2025-08-04,ours r=1,378.9883
+Commercial Core Financial,morning,2025-08-04,point forecast,378.9883
+Commercial Core Financial,morning,2025-08-04,SDOT actual,415.404
+Commercial Core Financial,morning,2025-08-04,no change,378.9883
+Commercial Core Financial,morning,2025-08-04,naive model,378.9883
+Commercial Core Financial,morning,2025-08-04,safe + SDOT,378.9883
+Commercial Core Financial,morning,2025-08-04,safe + cautious,378.9883
+Commercial Core Financial,morning,2025-08-04,perfect info,378.7434
+Commercial Core Financial,morning,2025-11-10,ours r=2,418.6408
+Commercial Core Financial,morning,2025-11-10,ours capped,418.6408
+Commercial Core Financial,morning,2025-11-10,ours r=1,418.6408
+Commercial Core Financial,morning,2025-11-10,point forecast,418.6408
+Commercial Core Financial,morning,2025-11-10,SDOT actual,456.0027
+Commercial Core Financial,morning,2025-11-10,no change,456.0027
+Commercial Core Financial,morning,2025-11-10,naive model,418.6408
+Commercial Core Financial,morning,2025-11-10,safe + SDOT,418.6408
+Commercial Core Financial,morning,2025-11-10,safe + cautious,418.6408
+Commercial Core Financial,morning,2025-11-10,perfect info,418.6277
+Commercial Core Retail,afternoon,2024-10-15,ours r=2,359.621
+Commercial Core Retail,afternoon,2024-10-15,ours capped,380.9046
+Commercial Core Retail,afternoon,2024-10-15,ours r=1,380.9046
+Commercial Core Retail,afternoon,2024-10-15,point forecast,359.621
+Commercial Core Retail,afternoon,2024-10-15,SDOT actual,391.4268
+Commercial Core Retail,afternoon,2024-10-15,no change,405.6934
+Commercial Core Retail,afternoon,2024-10-15,naive model,769.0726
+Commercial Core Retail,afternoon,2024-10-15,safe + SDOT,391.4268
+Commercial Core Retail,afternoon,2024-10-15,safe + cautious,391.4268
+Commercial Core Retail,afternoon,2024-10-15,perfect info,308.14
+Commercial Core Retail,afternoon,2025-03-10,ours r=2,435.6558
+Commercial Core Retail,afternoon,2025-03-10,ours capped,486.2149
+Commercial Core Retail,afternoon,2025-03-10,ours r=1,435.6558
+Commercial Core Retail,afternoon,2025-03-10,point forecast,435.6558
+Commercial Core Retail,afternoon,2025-03-10,SDOT actual,553.4489
+Commercial Core Retail,afternoon,2025-03-10,no change,553.4489
+Commercial Core Retail,afternoon,2025-03-10,naive model,1122.3774
+Commercial Core Retail,afternoon,2025-03-10,safe + SDOT,553.4489
+Commercial Core Retail,afternoon,2025-03-10,safe + cautious,470.4586
+Commercial Core Retail,afternoon,2025-03-10,perfect info,421.6615
+Commercial Core Retail,afternoon,2025-08-04,ours r=2,377.0785
+Commercial Core Retail,afternoon,2025-08-04,ours capped,392.681
+Commercial Core Retail,afternoon,2025-08-04,ours r=1,377.0785
+Commercial Core Retail,afternoon,2025-08-04,point forecast,377.0785
+Commercial Core Retail,afternoon,2025-08-04,SDOT actual,448.4011
+Commercial Core Retail,afternoon,2025-08-04,no change,470.3524
+Commercial Core Retail,afternoon,2025-08-04,naive model,986.0141
+Commercial Core Retail,afternoon,2025-08-04,safe + SDOT,448.4011
+Commercial Core Retail,afternoon,2025-08-04,safe + cautious,415.4682
+Commercial Core Retail,afternoon,2025-08-04,perfect info,353.7697
+Commercial Core Retail,afternoon,2025-11-10,ours r=2,312.3785
+Commercial Core Retail,afternoon,2025-11-10,ours capped,312.3785
+Commercial Core Retail,afternoon,2025-11-10,ours r=1,329.7921
+Commercial Core Retail,afternoon,2025-11-10,point forecast,312.3785
+Commercial Core Retail,afternoon,2025-11-10,SDOT actual,322.8205
+Commercial Core Retail,afternoon,2025-11-10,no change,329.7921
+Commercial Core Retail,afternoon,2025-11-10,naive model,695.0111
+Commercial Core Retail,afternoon,2025-11-10,safe + SDOT,322.8205
+Commercial Core Retail,afternoon,2025-11-10,safe + cautious,339.5628
+Commercial Core Retail,afternoon,2025-11-10,perfect info,252.515
+Commercial Core Retail,evening,2024-10-15,ours r=2,212.9383
+Commercial Core Retail,evening,2024-10-15,ours capped,212.9383
+Commercial Core Retail,evening,2024-10-15,ours r=1,219.1375
+Commercial Core Retail,evening,2024-10-15,point forecast,212.9383
+Commercial Core Retail,evening,2024-10-15,SDOT actual,212.9383
+Commercial Core Retail,evening,2024-10-15,no change,212.9383
+Commercial Core Retail,evening,2024-10-15,naive model,219.1375
+Commercial Core Retail,evening,2024-10-15,safe + SDOT,212.9383
+Commercial Core Retail,evening,2024-10-15,safe + cautious,213.3225
+Commercial Core Retail,evening,2024-10-15,perfect info,188.5599
+Commercial Core Retail,evening,2025-03-10,ours r=2,221.8269
+Commercial Core Retail,evening,2025-03-10,ours capped,225.9558
+Commercial Core Retail,evening,2025-03-10,ours r=1,243.2402
+Commercial Core Retail,evening,2025-03-10,point forecast,221.9661
+Commercial Core Retail,evening,2025-03-10,SDOT actual,243.2402
+Commercial Core Retail,evening,2025-03-10,no change,243.2402
+Commercial Core Retail,evening,2025-03-10,naive model,267.1687
+Commercial Core Retail,evening,2025-03-10,safe + SDOT,243.2402
+Commercial Core Retail,evening,2025-03-10,safe + cautious,225.9558
+Commercial Core Retail,evening,2025-03-10,perfect info,194.646
+Commercial Core Retail,evening,2025-08-04,ours r=2,201.0366
+Commercial Core Retail,evening,2025-08-04,ours capped,201.0366
+Commercial Core Retail,evening,2025-08-04,ours r=1,209.3783
+Commercial Core Retail,evening,2025-08-04,point forecast,201.0366
+Commercial Core Retail,evening,2025-08-04,SDOT actual,202.9465
+Commercial Core Retail,evening,2025-08-04,no change,209.3783
+Commercial Core Retail,evening,2025-08-04,naive model,226.5519
+Commercial Core Retail,evening,2025-08-04,safe + SDOT,202.9465
+Commercial Core Retail,evening,2025-08-04,safe + cautious,202.9465
+Commercial Core Retail,evening,2025-08-04,perfect info,171.7904
+Commercial Core Retail,evening,2025-11-10,ours r=2,184.417
+Commercial Core Retail,evening,2025-11-10,ours capped,184.417
+Commercial Core Retail,evening,2025-11-10,ours r=1,184.7398
+Commercial Core Retail,evening,2025-11-10,point forecast,184.417
+Commercial Core Retail,evening,2025-11-10,SDOT actual,189.0789
+Commercial Core Retail,evening,2025-11-10,no change,189.0789
+Commercial Core Retail,evening,2025-11-10,naive model,184.7398
+Commercial Core Retail,evening,2025-11-10,safe + SDOT,189.0789
+Commercial Core Retail,evening,2025-11-10,safe + cautious,184.417
+Commercial Core Retail,evening,2025-11-10,perfect info,159.909
+Commercial Core Retail,morning,2024-10-15,ours r=2,293.1602
+Commercial Core Retail,morning,2024-10-15,ours capped,293.1602
+Commercial Core Retail,morning,2024-10-15,ours r=1,293.1602
+Commercial Core Retail,morning,2024-10-15,point forecast,293.1602
+Commercial Core Retail,morning,2024-10-15,SDOT actual,363.25
+Commercial Core Retail,morning,2024-10-15,no change,363.25
+Commercial Core Retail,morning,2024-10-15,naive model,293.1602
+Commercial Core Retail,morning,2024-10-15,safe + SDOT,293.1602
+Commercial Core Retail,morning,2024-10-15,safe + cautious,293.1602
+Commercial Core Retail,morning,2024-10-15,perfect info,292.7748
+Commercial Core Retail,morning,2025-03-10,ours r=2,215.6777
+Commercial Core Retail,morning,2025-03-10,ours capped,215.6777
+Commercial Core Retail,morning,2025-03-10,ours r=1,215.6777
+Commercial Core Retail,morning,2025-03-10,point forecast,215.6777
+Commercial Core Retail,morning,2025-03-10,SDOT actual,271.2338
+Commercial Core Retail,morning,2025-03-10,no change,271.2338
+Commercial Core Retail,morning,2025-03-10,naive model,215.6777
+Commercial Core Retail,morning,2025-03-10,safe + SDOT,215.6777
+Commercial Core Retail,morning,2025-03-10,safe + cautious,215.6777
+Commercial Core Retail,morning,2025-03-10,perfect info,214.017
+Commercial Core Retail,morning,2025-08-04,ours r=2,233.133
+Commercial Core Retail,morning,2025-08-04,ours capped,233.133
+Commercial Core Retail,morning,2025-08-04,ours r=1,233.133
+Commercial Core Retail,morning,2025-08-04,point forecast,233.133
+Commercial Core Retail,morning,2025-08-04,SDOT actual,313.2926
+Commercial Core Retail,morning,2025-08-04,no change,292.1593
+Commercial Core Retail,morning,2025-08-04,naive model,233.133
+Commercial Core Retail,morning,2025-08-04,safe + SDOT,233.133
+Commercial Core Retail,morning,2025-08-04,safe + cautious,233.133
+Commercial Core Retail,morning,2025-08-04,perfect info,231.501
+Commercial Core Retail,morning,2025-11-10,ours r=2,274.2941
+Commercial Core Retail,morning,2025-11-10,ours capped,274.2941
+Commercial Core Retail,morning,2025-11-10,ours r=1,274.2941
+Commercial Core Retail,morning,2025-11-10,point forecast,274.2941
+Commercial Core Retail,morning,2025-11-10,SDOT actual,381.6074
+Commercial Core Retail,morning,2025-11-10,no change,363.0878
+Commercial Core Retail,morning,2025-11-10,naive model,274.2941
+Commercial Core Retail,morning,2025-11-10,safe + SDOT,274.2941
+Commercial Core Retail,morning,2025-11-10,safe + cautious,274.2941
+Commercial Core Retail,morning,2025-11-10,perfect info,273.8108
+Commercial Core Waterfront,afternoon,2024-10-15,ours r=2,615.7629
+Commercial Core Waterfront,afternoon,2024-10-15,ours capped,673.6541
+Commercial Core Waterfront,afternoon,2024-10-15,ours r=1,615.7629
+Commercial Core Waterfront,afternoon,2024-10-15,point forecast,615.7629
+Commercial Core Waterfront,afternoon,2024-10-15,SDOT actual,697.2326
+Commercial Core Waterfront,afternoon,2024-10-15,no change,723.6131
+Commercial Core Waterfront,afternoon,2024-10-15,naive model,1323.5463
+Commercial Core Waterfront,afternoon,2024-10-15,safe + SDOT,697.2326
+Commercial Core Waterfront,afternoon,2024-10-15,safe + cautious,633.2634
+Commercial Core Waterfront,afternoon,2024-10-15,perfect info,614.8439
+Commercial Core Waterfront,afternoon,2025-03-10,ours r=2,869.447
+Commercial Core Waterfront,afternoon,2025-03-10,ours capped,891.4164
+Commercial Core Waterfront,afternoon,2025-03-10,ours r=1,869.447
+Commercial Core Waterfront,afternoon,2025-03-10,point forecast,869.447
+Commercial Core Waterfront,afternoon,2025-03-10,SDOT actual,941.1213
+Commercial Core Waterfront,afternoon,2025-03-10,no change,969.4069
+Commercial Core Waterfront,afternoon,2025-03-10,naive model,1613.2427
+Commercial Core Waterfront,afternoon,2025-03-10,safe + SDOT,869.447
+Commercial Core Waterfront,afternoon,2025-03-10,safe + cautious,869.447
+Commercial Core Waterfront,afternoon,2025-03-10,perfect info,869.2981
+Commercial Core Waterfront,afternoon,2025-08-04,ours r=2,807.2315
+Commercial Core Waterfront,afternoon,2025-08-04,ours capped,807.2315
+Commercial Core Waterfront,afternoon,2025-08-04,ours r=1,807.2315
+Commercial Core Waterfront,afternoon,2025-08-04,point forecast,807.2315
+Commercial Core Waterfront,afternoon,2025-08-04,SDOT actual,852.7086
+Commercial Core Waterfront,afternoon,2025-08-04,no change,878.4704
+Commercial Core Waterfront,afternoon,2025-08-04,naive model,1566.238
+Commercial Core Waterfront,afternoon,2025-08-04,safe + SDOT,852.7086
+Commercial Core Waterfront,afternoon,2025-08-04,safe + cautious,807.2315
+Commercial Core Waterfront,afternoon,2025-08-04,perfect info,806.8977
+Commercial Core Waterfront,afternoon,2025-11-10,ours r=2,588.2389
+Commercial Core Waterfront,afternoon,2025-11-10,ours capped,588.2389
+Commercial Core Waterfront,afternoon,2025-11-10,ours r=1,588.2389
+Commercial Core Waterfront,afternoon,2025-11-10,point forecast,588.2389
+Commercial Core Waterfront,afternoon,2025-11-10,SDOT actual,605.4717
+Commercial Core Waterfront,afternoon,2025-11-10,no change,624.4032
+Commercial Core Waterfront,afternoon,2025-11-10,naive model,1273.818
+Commercial Core Waterfront,afternoon,2025-11-10,safe + SDOT,605.4717
+Commercial Core Waterfront,afternoon,2025-11-10,safe + cautious,588.2389
+Commercial Core Waterfront,afternoon,2025-11-10,perfect info,586.9009
+Commercial Core Waterfront,evening,2024-10-15,ours r=2,181.6507
+Commercial Core Waterfront,evening,2024-10-15,ours capped,207.1597
+Commercial Core Waterfront,evening,2024-10-15,ours r=1,181.6507
+Commercial Core Waterfront,evening,2024-10-15,point forecast,181.6507
+Commercial Core Waterfront,evening,2024-10-15,SDOT actual,214.843
+Commercial Core Waterfront,evening,2024-10-15,no change,223.9924
+Commercial Core Waterfront,evening,2024-10-15,naive model,415.657
+Commercial Core Waterfront,evening,2024-10-15,safe + SDOT,214.843
+Commercial Core Waterfront,evening,2024-10-15,safe + cautious,200.5952
+Commercial Core Waterfront,evening,2024-10-15,perfect info,177.248
+Commercial Core Waterfront,evening,2025-03-10,ours r=2,262.8657
+Commercial Core Waterfront,evening,2025-03-10,ours capped,285.7528
+Commercial Core Waterfront,evening,2025-03-10,ours r=1,262.8657
+Commercial Core Waterfront,evening,2025-03-10,point forecast,262.8657
+Commercial Core Waterfront,evening,2025-03-10,SDOT actual,317.7841
+Commercial Core Waterfront,evening,2025-03-10,no change,317.7841
+Commercial Core Waterfront,evening,2025-03-10,naive model,564.1268
+Commercial Core Waterfront,evening,2025-03-10,safe + SDOT,317.7841
+Commercial Core Waterfront,evening,2025-03-10,safe + cautious,269.7121
+Commercial Core Waterfront,evening,2025-03-10,perfect info,262.1293
+Commercial Core Waterfront,evening,2025-08-04,ours r=2,241.9596
+Commercial Core Waterfront,evening,2025-08-04,ours capped,248.2497
+Commercial Core Waterfront,evening,2025-08-04,ours r=1,241.9596
+Commercial Core Waterfront,evening,2025-08-04,point forecast,241.9596
+Commercial Core Waterfront,evening,2025-08-04,SDOT actual,281.3786
+Commercial Core Waterfront,evening,2025-08-04,no change,292.575
+Commercial Core Waterfront,evening,2025-08-04,naive model,534.7869
+Commercial Core Waterfront,evening,2025-08-04,safe + SDOT,281.3786
+Commercial Core Waterfront,evening,2025-08-04,safe + cautious,248.2497
+Commercial Core Waterfront,evening,2025-08-04,perfect info,240.8049
+Commercial Core Waterfront,evening,2025-11-10,ours r=2,174.7818
+Commercial Core Waterfront,evening,2025-11-10,ours capped,174.7818
+Commercial Core Waterfront,evening,2025-11-10,ours r=1,174.7818
+Commercial Core Waterfront,evening,2025-11-10,point forecast,174.7818
+Commercial Core Waterfront,evening,2025-11-10,SDOT actual,193.3841
+Commercial Core Waterfront,evening,2025-11-10,no change,199.8775
+Commercial Core Waterfront,evening,2025-11-10,naive model,400.7846
+Commercial Core Waterfront,evening,2025-11-10,safe + SDOT,193.3841
+Commercial Core Waterfront,evening,2025-11-10,safe + cautious,193.3841
+Commercial Core Waterfront,evening,2025-11-10,perfect info,170.3453
+Commercial Core Waterfront,morning,2024-10-15,ours r=2,247.1958
+Commercial Core Waterfront,morning,2024-10-15,ours capped,247.1958
+Commercial Core Waterfront,morning,2024-10-15,ours r=1,247.1958
+Commercial Core Waterfront,morning,2024-10-15,point forecast,247.1958
+Commercial Core Waterfront,morning,2024-10-15,SDOT actual,247.1958
+Commercial Core Waterfront,morning,2024-10-15,no change,247.1958
+Commercial Core Waterfront,morning,2024-10-15,naive model,247.1958
+Commercial Core Waterfront,morning,2024-10-15,safe + SDOT,247.1958
+Commercial Core Waterfront,morning,2024-10-15,safe + cautious,247.1958
+Commercial Core Waterfront,morning,2024-10-15,perfect info,247.0877
+Commercial Core Waterfront,morning,2025-03-10,ours r=2,185.6575
+Commercial Core Waterfront,morning,2025-03-10,ours capped,185.6575
+Commercial Core Waterfront,morning,2025-03-10,ours r=1,185.6575
+Commercial Core Waterfront,morning,2025-03-10,point forecast,185.6575
+Commercial Core Waterfront,morning,2025-03-10,SDOT actual,185.6575
+Commercial Core Waterfront,morning,2025-03-10,no change,185.6575
+Commercial Core Waterfront,morning,2025-03-10,naive model,185.6575
+Commercial Core Waterfront,morning,2025-03-10,safe + SDOT,185.6575
+Commercial Core Waterfront,morning,2025-03-10,safe + cautious,185.6575
+Commercial Core Waterfront,morning,2025-03-10,perfect info,185.3734
+Commercial Core Waterfront,morning,2025-08-04,ours r=2,199.2263
+Commercial Core Waterfront,morning,2025-08-04,ours capped,199.2263
+Commercial Core Waterfront,morning,2025-08-04,ours r=1,199.2263
+Commercial Core Waterfront,morning,2025-08-04,point forecast,199.2263
+Commercial Core Waterfront,morning,2025-08-04,SDOT actual,199.2263
+Commercial Core Waterfront,morning,2025-08-04,no change,199.2263
+Commercial Core Waterfront,morning,2025-08-04,naive model,199.2263
+Commercial Core Waterfront,morning,2025-08-04,safe + SDOT,199.2263
+Commercial Core Waterfront,morning,2025-08-04,safe + cautious,199.2263
+Commercial Core Waterfront,morning,2025-08-04,perfect info,198.9864
+Commercial Core Waterfront,morning,2025-11-10,ours r=2,226.535
+Commercial Core Waterfront,morning,2025-11-10,ours capped,226.535
+Commercial Core Waterfront,morning,2025-11-10,ours r=1,226.535
+Commercial Core Waterfront,morning,2025-11-10,point forecast,226.535
+Commercial Core Waterfront,morning,2025-11-10,SDOT actual,226.535
+Commercial Core Waterfront,morning,2025-11-10,no change,226.535
+Commercial Core Waterfront,morning,2025-11-10,naive model,226.535
+Commercial Core Waterfront,morning,2025-11-10,safe + SDOT,226.535
+Commercial Core Waterfront,morning,2025-11-10,safe + cautious,226.535
+Commercial Core Waterfront,morning,2025-11-10,perfect info,226.4453
+First Hill,afternoon,2024-10-15,ours r=2,1358.6866
+First Hill,afternoon,2024-10-15,ours capped,1358.6866
+First Hill,afternoon,2024-10-15,ours r=1,1435.9526
+First Hill,afternoon,2024-10-15,point forecast,1576.8578
+First Hill,afternoon,2024-10-15,SDOT actual,1363.0148
+First Hill,afternoon,2024-10-15,no change,1375.6018
+First Hill,afternoon,2024-10-15,naive model,2775.0613
+First Hill,afternoon,2024-10-15,safe + SDOT,1363.0148
+First Hill,afternoon,2024-10-15,safe + cautious,1363.0148
+First Hill,afternoon,2024-10-15,perfect info,1075.2479
+First Hill,afternoon,2025-03-10,ours r=2,1611.5294
+First Hill,afternoon,2025-03-10,ours capped,1685.3816
+First Hill,afternoon,2025-03-10,ours r=1,1611.5294
+First Hill,afternoon,2025-03-10,point forecast,1857.2836
+First Hill,afternoon,2025-03-10,SDOT actual,1857.2836
+First Hill,afternoon,2025-03-10,no change,1857.2836
+First Hill,afternoon,2025-03-10,naive model,4371.271
+First Hill,afternoon,2025-03-10,safe + SDOT,1857.2836
+First Hill,afternoon,2025-03-10,safe + cautious,1733.0442
+First Hill,afternoon,2025-03-10,perfect info,1538.5656
+First Hill,afternoon,2025-08-04,ours r=2,1461.2559
+First Hill,afternoon,2025-08-04,ours capped,1461.2559
+First Hill,afternoon,2025-08-04,ours r=1,1511.9174
+First Hill,afternoon,2025-08-04,point forecast,1790.9976
+First Hill,afternoon,2025-08-04,SDOT actual,1588.8153
+First Hill,afternoon,2025-08-04,no change,1641.9321
+First Hill,afternoon,2025-08-04,naive model,3921.1933
+First Hill,afternoon,2025-08-04,safe + SDOT,1588.8153
+First Hill,afternoon,2025-08-04,safe + cautious,1546.3711
+First Hill,afternoon,2025-08-04,perfect info,1342.2751
+First Hill,afternoon,2025-11-10,ours r=2,1256.2548
+First Hill,afternoon,2025-11-10,ours capped,1279.4142
+First Hill,afternoon,2025-11-10,ours r=1,1326.1144
+First Hill,afternoon,2025-11-10,point forecast,1639.8171
+First Hill,afternoon,2025-11-10,SDOT actual,1268.0648
+First Hill,afternoon,2025-11-10,no change,1259.9715
+First Hill,afternoon,2025-11-10,naive model,2385.5097
+First Hill,afternoon,2025-11-10,safe + SDOT,1268.0648
+First Hill,afternoon,2025-11-10,safe + cautious,1256.2548
+First Hill,afternoon,2025-11-10,perfect info,942.2295
+First Hill,evening,2024-10-15,ours r=2,772.8223
+First Hill,evening,2024-10-15,ours capped,772.8223
+First Hill,evening,2024-10-15,ours r=1,833.851
+First Hill,evening,2024-10-15,point forecast,774.7679
+First Hill,evening,2024-10-15,SDOT actual,774.7679
+First Hill,evening,2024-10-15,no change,774.7679
+First Hill,evening,2024-10-15,naive model,1263.4093
+First Hill,evening,2024-10-15,safe + SDOT,774.7679
+First Hill,evening,2024-10-15,safe + cautious,772.8223
+First Hill,evening,2024-10-15,perfect info,641.6901
+First Hill,evening,2025-03-10,ours r=2,839.9294
+First Hill,evening,2025-03-10,ours capped,879.8579
+First Hill,evening,2025-03-10,ours r=1,863.7976
+First Hill,evening,2025-03-10,point forecast,839.9294
+First Hill,evening,2025-03-10,SDOT actual,953.2631
+First Hill,evening,2025-03-10,no change,953.2631
+First Hill,evening,2025-03-10,naive model,1930.8604
+First Hill,evening,2025-03-10,safe + SDOT,953.2631
+First Hill,evening,2025-03-10,safe + cautious,899.4838
+First Hill,evening,2025-03-10,perfect info,792.549
+First Hill,evening,2025-08-04,ours r=2,808.3791
+First Hill,evening,2025-08-04,ours capped,813.9896
+First Hill,evening,2025-08-04,ours r=1,860.7113
+First Hill,evening,2025-08-04,point forecast,808.3791
+First Hill,evening,2025-08-04,SDOT actual,860.7113
+First Hill,evening,2025-08-04,no change,881.8477
+First Hill,evening,2025-08-04,naive model,1727.5012
+First Hill,evening,2025-08-04,safe + SDOT,860.7113
+First Hill,evening,2025-08-04,safe + cautious,844.2447
+First Hill,evening,2025-08-04,perfect info,732.9491
+First Hill,evening,2025-11-10,ours r=2,723.0105
+First Hill,evening,2025-11-10,ours capped,739.5189
+First Hill,evening,2025-11-10,ours r=1,780.7786
+First Hill,evening,2025-11-10,point forecast,723.0105
+First Hill,evening,2025-11-10,SDOT actual,733.0485
+First Hill,evening,2025-11-10,no change,727.6661
+First Hill,evening,2025-11-10,naive model,1089.7894
+First Hill,evening,2025-11-10,safe + SDOT,733.0485
+First Hill,evening,2025-11-10,safe + cautious,727.6661
+First Hill,evening,2025-11-10,perfect info,574.704
+First Hill,morning,2024-10-15,ours r=2,812.572
+First Hill,morning,2024-10-15,ours capped,825.7901
+First Hill,morning,2024-10-15,ours r=1,812.572
+First Hill,morning,2024-10-15,point forecast,812.572
+First Hill,morning,2024-10-15,SDOT actual,898.5746
+First Hill,morning,2024-10-15,no change,898.5746
+First Hill,morning,2024-10-15,naive model,812.572
+First Hill,morning,2024-10-15,safe + SDOT,898.5746
+First Hill,morning,2024-10-15,safe + cautious,898.5746
+First Hill,morning,2024-10-15,perfect info,718.1108
+First Hill,morning,2025-03-10,ours r=2,800.7268
+First Hill,morning,2025-03-10,ours capped,800.7268
+First Hill,morning,2025-03-10,ours r=1,846.299
+First Hill,morning,2025-03-10,point forecast,942.4575
+First Hill,morning,2025-03-10,SDOT actual,810.2017
+First Hill,morning,2025-03-10,no change,800.7268
+First Hill,morning,2025-03-10,naive model,942.4575
+First Hill,morning,2025-03-10,safe + SDOT,810.2017
+First Hill,morning,2025-03-10,safe + cautious,814.4885
+First Hill,morning,2025-03-10,perfect info,663.6734
+First Hill,morning,2025-08-04,ours r=2,813.0605
+First Hill,morning,2025-08-04,ours capped,813.0605
+First Hill,morning,2025-08-04,ours r=1,897.9106
+First Hill,morning,2025-08-04,point forecast,897.9106
+First Hill,morning,2025-08-04,SDOT actual,829.2839
+First Hill,morning,2025-08-04,no change,813.0605
+First Hill,morning,2025-08-04,naive model,897.9106
+First Hill,morning,2025-08-04,safe + SDOT,829.2839
+First Hill,morning,2025-08-04,safe + cautious,847.9205
+First Hill,morning,2025-08-04,perfect info,677.1048
+First Hill,morning,2025-11-10,ours r=2,766.2193
+First Hill,morning,2025-11-10,ours capped,766.2193
+First Hill,morning,2025-11-10,ours r=1,766.2193
+First Hill,morning,2025-11-10,point forecast,766.2193
+First Hill,morning,2025-11-10,SDOT actual,766.2193
+First Hill,morning,2025-11-10,no change,799.3951
+First Hill,morning,2025-11-10,naive model,766.2193
+First Hill,morning,2025-11-10,safe + SDOT,766.2193
+First Hill,morning,2025-11-10,safe + cautious,893.3662
+First Hill,morning,2025-11-10,perfect info,696.1824
+Pike-Pine,afternoon,2024-10-15,ours r=2,743.7622
+Pike-Pine,afternoon,2024-10-15,ours capped,1577.3997
+Pike-Pine,afternoon,2024-10-15,ours r=1,743.7622
+Pike-Pine,afternoon,2024-10-15,point forecast,743.7622
+Pike-Pine,afternoon,2024-10-15,SDOT actual,1800.9693
+Pike-Pine,afternoon,2024-10-15,no change,1800.9693
+Pike-Pine,afternoon,2024-10-15,naive model,743.7622
+Pike-Pine,afternoon,2024-10-15,safe + SDOT,743.7622
+Pike-Pine,afternoon,2024-10-15,safe + cautious,743.7622
+Pike-Pine,afternoon,2024-10-15,perfect info,685.4909
+Pike-Pine,afternoon,2025-03-10,ours r=2,717.9334
+Pike-Pine,afternoon,2025-03-10,ours capped,1119.7645
+Pike-Pine,afternoon,2025-03-10,ours r=1,717.9334
+Pike-Pine,afternoon,2025-03-10,point forecast,717.9334
+Pike-Pine,afternoon,2025-03-10,SDOT actual,1609.7785
+Pike-Pine,afternoon,2025-03-10,no change,1609.7785
+Pike-Pine,afternoon,2025-03-10,naive model,717.9334
+Pike-Pine,afternoon,2025-03-10,safe + SDOT,717.9334
+Pike-Pine,afternoon,2025-03-10,safe + cautious,717.9334
+Pike-Pine,afternoon,2025-03-10,perfect info,617.9317
+Pike-Pine,afternoon,2025-08-04,ours r=2,745.8122
+Pike-Pine,afternoon,2025-08-04,ours capped,882.1082
+Pike-Pine,afternoon,2025-08-04,ours r=1,745.8122
+Pike-Pine,afternoon,2025-08-04,point forecast,745.8122
+Pike-Pine,afternoon,2025-08-04,SDOT actual,1748.0354
+Pike-Pine,afternoon,2025-08-04,no change,1748.0354
+Pike-Pine,afternoon,2025-08-04,naive model,745.8122
+Pike-Pine,afternoon,2025-08-04,safe + SDOT,745.8122
+Pike-Pine,afternoon,2025-08-04,safe + cautious,745.8122
+Pike-Pine,afternoon,2025-08-04,perfect info,657.4094
+Pike-Pine,afternoon,2025-11-10,ours r=2,702.8004
+Pike-Pine,afternoon,2025-11-10,ours capped,702.8004
+Pike-Pine,afternoon,2025-11-10,ours r=1,702.8004
+Pike-Pine,afternoon,2025-11-10,point forecast,702.8004
+Pike-Pine,afternoon,2025-11-10,SDOT actual,1670.6892
+Pike-Pine,afternoon,2025-11-10,no change,1670.6892
+Pike-Pine,afternoon,2025-11-10,naive model,702.8004
+Pike-Pine,afternoon,2025-11-10,safe + SDOT,702.8004
+Pike-Pine,afternoon,2025-11-10,safe + cautious,702.8004
+Pike-Pine,afternoon,2025-11-10,perfect info,630.5724
+Pike-Pine,evening,2024-10-15,ours r=2,276.9112
+Pike-Pine,evening,2024-10-15,ours capped,276.9112
+Pike-Pine,evening,2024-10-15,ours r=1,298.6142
+Pike-Pine,evening,2024-10-15,point forecast,298.6142
+Pike-Pine,evening,2024-10-15,SDOT actual,297.1163
+Pike-Pine,evening,2024-10-15,no change,286.0259
+Pike-Pine,evening,2024-10-15,naive model,1284.062
+Pike-Pine,evening,2024-10-15,safe + SDOT,297.1163
+Pike-Pine,evening,2024-10-15,safe + cautious,276.9112
+Pike-Pine,evening,2024-10-15,perfect info,143.7742
+Pike-Pine,evening,2025-03-10,ours r=2,286.3205
+Pike-Pine,evening,2025-03-10,ours capped,288.1019
+Pike-Pine,evening,2025-03-10,ours r=1,309.6086
+Pike-Pine,evening,2025-03-10,point forecast,288.1019
+Pike-Pine,evening,2025-03-10,SDOT actual,288.6011
+Pike-Pine,evening,2025-03-10,no change,286.3205
+Pike-Pine,evening,2025-03-10,naive model,1539.153
+Pike-Pine,evening,2025-03-10,safe + SDOT,288.6011
+Pike-Pine,evening,2025-03-10,safe + cautious,295.2361
+Pike-Pine,evening,2025-03-10,perfect info,178.8958
+Pike-Pine,evening,2025-08-04,ours r=2,289.3577
+Pike-Pine,evening,2025-08-04,ours capped,289.3577
+Pike-Pine,evening,2025-08-04,ours r=1,311.3548
+Pike-Pine,evening,2025-08-04,point forecast,311.3548
+Pike-Pine,evening,2025-08-04,SDOT actual,311.8979
+Pike-Pine,evening,2025-08-04,no change,301.7021
+Pike-Pine,evening,2025-08-04,naive model,1458.5444
+Pike-Pine,evening,2025-08-04,safe + SDOT,311.8979
+Pike-Pine,evening,2025-08-04,safe + cautious,296.1023
+Pike-Pine,evening,2025-08-04,perfect info,164.3647
+Pike-Pine,evening,2025-11-10,ours r=2,257.8249
+Pike-Pine,evening,2025-11-10,ours capped,257.8249
+Pike-Pine,evening,2025-11-10,ours r=1,286.1626
+Pike-Pine,evening,2025-11-10,point forecast,266.8227
+Pike-Pine,evening,2025-11-10,SDOT actual,308.282
+Pike-Pine,evening,2025-11-10,no change,294.1495
+Pike-Pine,evening,2025-11-10,naive model,1267.6628
+Pike-Pine,evening,2025-11-10,safe + SDOT,308.282
+Pike-Pine,evening,2025-11-10,safe + cautious,258.6282
+Pike-Pine,evening,2025-11-10,perfect info,132.0331
+Pike-Pine,morning,2024-10-15,ours r=2,1823.8399
+Pike-Pine,morning,2024-10-15,ours capped,1823.8399
+Pike-Pine,morning,2024-10-15,ours r=1,1823.8399
+Pike-Pine,morning,2024-10-15,point forecast,1823.8399
+Pike-Pine,morning,2024-10-15,SDOT actual,1823.8399
+Pike-Pine,morning,2024-10-15,no change,1823.8399
+Pike-Pine,morning,2024-10-15,naive model,1823.8399
+Pike-Pine,morning,2024-10-15,safe + SDOT,1823.8399
+Pike-Pine,morning,2024-10-15,safe + cautious,1823.8399
+Pike-Pine,morning,2024-10-15,perfect info,1823.8399
+Pike-Pine,morning,2025-03-10,ours r=2,1757.032
+Pike-Pine,morning,2025-03-10,ours capped,1757.032
+Pike-Pine,morning,2025-03-10,ours r=1,1757.032
+Pike-Pine,morning,2025-03-10,point forecast,1757.032
+Pike-Pine,morning,2025-03-10,SDOT actual,1757.032
+Pike-Pine,morning,2025-03-10,no change,1757.032
+Pike-Pine,morning,2025-03-10,naive model,1757.032
+Pike-Pine,morning,2025-03-10,safe + SDOT,1757.032
+Pike-Pine,morning,2025-03-10,safe + cautious,1757.032
+Pike-Pine,morning,2025-03-10,perfect info,1757.032
+Pike-Pine,morning,2025-08-04,ours r=2,1840.7905
+Pike-Pine,morning,2025-08-04,ours capped,1840.7905
+Pike-Pine,morning,2025-08-04,ours r=1,1840.7905
+Pike-Pine,morning,2025-08-04,point forecast,1840.7905
+Pike-Pine,morning,2025-08-04,SDOT actual,1840.7905
+Pike-Pine,morning,2025-08-04,no change,1840.7905
+Pike-Pine,morning,2025-08-04,naive model,1840.7905
+Pike-Pine,morning,2025-08-04,safe + SDOT,1840.7905
+Pike-Pine,morning,2025-08-04,safe + cautious,1840.7905
+Pike-Pine,morning,2025-08-04,perfect info,1840.7905
+Pike-Pine,morning,2025-11-10,ours r=2,1723.482
+Pike-Pine,morning,2025-11-10,ours capped,1723.482
+Pike-Pine,morning,2025-11-10,ours r=1,1723.482
+Pike-Pine,morning,2025-11-10,point forecast,1723.482
+Pike-Pine,morning,2025-11-10,SDOT actual,1723.482
+Pike-Pine,morning,2025-11-10,no change,1723.482
+Pike-Pine,morning,2025-11-10,naive model,1723.482
+Pike-Pine,morning,2025-11-10,safe + SDOT,1723.482
+Pike-Pine,morning,2025-11-10,safe + cautious,1723.482
+Pike-Pine,morning,2025-11-10,perfect info,1723.482

@@ -1,0 +1,9 @@
+scenario,shift,max_rhat,min_ess,divergences,minutes
+fewer_pay,-0.45,1.013,206,1,19.0
+headline,-0.15,1.026,125,0,19.6
+more_pay,0.15,1.031,118,0,25.0
+much_fewer_pay,-0.5,1.021,165,0,17.8
+naive,None,1.022,193,0,6.6
+no_change,0.0,1.026,131,0,21.6
+per_area,"{'Commercial Core': 0.23, 'Ballard': -0.48, 'Pike-Pine': -0.31, 'Capitol Hill': -0.28, 'First Hill': 0.03, 'Columbia City': -0.52}",1.017,146,0,9.4
+split_periods,"{'2021': -0.01, '2022': -0.01, '2023': -0.22, '2024': -0.22, '2025': -0.22}",1.051,101,0,20.3

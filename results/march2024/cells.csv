@@ -1,0 +1,45 @@
+group,area,zone,period,weeks_pre,weeks_post,rate_before,rate_after,paid_occ_pre,paid_occ_post
+control,12th Avenue,12th Avenue,afternoon,13,12,2.5,2.5,34.3,33.6
+control,Ballard,Ballard Edge,afternoon,13,12,3.5,3.5,43.0,38.3
+control,Capitol Hill,Capitol Hill South,afternoon,13,12,4.0,4.0,28.7,29.6
+control,Capitol Hill,Capitol Hill South,evening,13,12,5.0,5.0,38.1,42.3
+control,Cherry Hill,Cherry Hill,morning,13,12,2.0,2.0,14.4,15.6
+control,Chinatown/ID,Chinatown/ID,afternoon,13,12,5.0,5.0,31.8,28.7
+control,Chinatown/ID,Chinatown/ID,evening,13,12,5.0,5.0,40.2,41.5
+control,Commercial Core,Commercial Core Waterfront,afternoon,13,12,5.0,5.0,53.4,57.8
+control,Commercial Core,Commercial Core Waterfront,evening,13,12,4.0,4.0,46.2,56.2
+control,Denny Triangle,Denny Triangle North,afternoon,13,12,5.0,5.0,31.6,30.1
+control,Denny Triangle,Denny Triangle North,morning,13,12,1.5,1.5,25.6,27.1
+control,Denny Triangle,Denny Triangle South,afternoon,13,12,5.0,5.0,31.3,30.3
+control,Denny Triangle,Denny Triangle South,evening,13,12,5.0,5.0,31.8,31.5
+control,First Hill,First Hill,afternoon,13,12,5.0,5.0,14.3,14.3
+control,First Hill,First Hill,evening,13,12,4.5,4.5,13.9,15.0
+control,First Hill,First Hill,morning,13,12,2.5,2.5,11.0,12.0
+control,Pike-Pine,Pike-Pine,afternoon,13,12,4.5,4.5,36.6,34.1
+control,Pioneer Square,Pioneer Square Core,afternoon,13,12,4.0,4.0,44.9,44.4
+control,Pioneer Square,Pioneer Square Edge,morning,13,12,1.0,1.0,30.4,30.9
+control,Roosevelt,Roosevelt,evening,13,12,1.5,1.5,40.2,37.9
+control,University District,University District Core,afternoon,13,12,5.0,5.0,28.8,32.0
+control,University District,University District Core,evening,13,12,2.5,2.5,31.7,36.5
+treated,12th Avenue,12th Avenue,morning,13,12,0.5,1.0,23.2,21.6
+treated,15th Avenue E,15th Avenue East,morning,11,12,0.5,1.0,38.9,36.5
+treated,Ballard,Ballard Core,morning,13,12,0.5,1.0,23.3,21.3
+treated,Ballard,Ballard Edge,morning,13,12,0.5,1.0,28.4,26.5
+treated,Belltown,Belltown North,morning,13,12,0.5,1.0,27.2,27.0
+treated,Belltown,Belltown South,morning,13,12,0.5,1.0,24.3,26.2
+treated,Capitol Hill,Capitol Hill North,morning,13,12,0.5,1.0,25.6,25.9
+treated,Capitol Hill,Capitol Hill South,morning,13,12,0.5,1.0,19.3,21.0
+treated,Cherry Hill,Cherry Hill,evening,13,12,0.5,1.0,8.6,10.3
+treated,Chinatown/ID,Chinatown/ID,morning,13,12,0.5,1.0,16.0,14.7
+treated,Columbia City,Columbia City,morning,13,12,0.5,1.0,29.7,29.7
+treated,Commercial Core,Commercial Core Financial,evening,13,12,0.5,1.0,22.7,22.1
+treated,Denny Triangle,Denny Triangle South,morning,13,12,0.5,1.0,26.0,27.8
+treated,Fremont,Fremont,morning,13,12,0.5,1.0,14.2,15.9
+treated,Pike-Pine,Pike-Pine,morning,13,12,0.5,1.0,19.9,19.9
+treated,Pioneer Square,Pioneer Square Core,morning,13,12,0.5,1.0,27.9,27.1
+treated,Roosevelt,Roosevelt,morning,13,12,0.5,1.0,25.1,22.6
+treated,South Lake Union,South Lake Union North,morning,13,12,0.5,1.0,26.3,31.0
+treated,University District,University District Core,morning,13,12,0.5,1.0,20.2,22.4
+treated,Uptown Triangle,Uptown Triangle,morning,13,12,0.5,1.0,41.9,50.7
+treated,Westlake Ave N,Westlake Ave N North,morning,13,12,0.5,1.0,18.7,7.3
+treated,Westlake Ave N,Westlake Ave N South,morning,13,12,0.5,1.0,21.0,11.8

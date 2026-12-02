@@ -1,0 +1,42 @@
+zone,period,cycle,rate,est_occupancy,realized_loss,predicted_loss
+Ballard Core,morning,2024-10-15,1.0,0.2403,629.2031,649.9983
+Ballard Core,morning,2025-03-10,1.0,0.2553,568.0207,600.2272
+Ballard Core,morning,2025-08-04,1.0,0.2974,496.5132,569.9536
+Ballard Core,morning,2025-11-10,1.0,0.3028,457.1476,536.5543
+Ballard Edge,morning,2024-10-15,1.0,0.2941,1381.6502,1317.748
+Ballard Edge,morning,2025-03-10,1.0,0.3291,1261.9135,1281.5409
+Ballard Edge,morning,2025-08-04,1.0,0.3377,1197.1922,1207.8654
+Ballard Edge,morning,2025-11-10,1.0,0.3259,1151.5673,1154.2692
+Capitol Hill North,morning,2024-10-15,1.0,0.4155,253.8355,303.3143
+Capitol Hill North,morning,2025-03-10,1.0,0.4157,259.3767,272.3724
+Capitol Hill North,morning,2025-08-04,1.0,0.3755,300.5717,268.7684
+Capitol Hill North,morning,2025-11-10,1.0,0.3877,269.8368,273.6462
+Capitol Hill South,evening,2025-08-04,4.5,0.7016,69.1632,193.6832
+Capitol Hill South,morning,2024-10-15,1.0,0.3388,739.7996,777.7255
+Capitol Hill South,morning,2025-03-10,1.0,0.3482,707.3696,691.4853
+Capitol Hill South,morning,2025-08-04,1.0,0.3217,755.5525,668.2616
+Capitol Hill South,morning,2025-11-10,1.0,0.3154,716.982,675.4442
+Columbia City,morning,2024-10-15,1.0,0.4212,153.6203,150.6713
+Columbia City,morning,2025-03-10,1.0,0.4522,136.6417,142.4092
+Columbia City,morning,2025-08-04,1.0,0.4461,143.5318,145.9674
+Columbia City,morning,2025-11-10,1.0,0.4387,134.7619,145.8575
+Commercial Core Financial,afternoon,2024-10-15,1.0,0.6533,225.236,538.6905
+Commercial Core Financial,afternoon,2025-03-10,1.0,0.6732,208.5951,453.9024
+Commercial Core Financial,afternoon,2025-08-04,1.0,0.6675,211.2377,468.6553
+Commercial Core Financial,afternoon,2025-11-10,1.0,0.6491,246.6304,516.1987
+Commercial Core Financial,evening,2024-10-15,1.0,0.3926,561.2025,691.2613
+Commercial Core Financial,evening,2025-03-10,1.0,0.4189,511.9993,633.759
+Commercial Core Financial,evening,2025-08-04,1.0,0.4167,527.1602,659.9841
+Commercial Core Financial,evening,2025-11-10,1.0,0.36,600.8846,673.5623
+Commercial Core Financial,morning,2024-10-15,1.0,0.542,316.9092,431.2301
+Commercial Core Financial,morning,2025-03-10,1.0,0.5815,235.8972,357.6147
+Commercial Core Retail,evening,2024-10-15,1.5,0.7743,145.4623,212.9383
+Commercial Core Waterfront,morning,2024-10-15,1.0,0.4822,339.5405,247.1958
+Commercial Core Waterfront,morning,2025-03-10,1.0,0.5565,231.7166,185.6575
+Commercial Core Waterfront,morning,2025-08-04,1.0,0.512,302.1914,199.2263
+Commercial Core Waterfront,morning,2025-11-10,1.0,0.4942,306.943,226.535
+First Hill,morning,2025-11-10,1.0,0.6966,322.7054,766.2193
+Pike-Pine,morning,2024-10-15,1.0,0.2944,1864.3792,1823.8399
+Pike-Pine,morning,2025-03-10,1.0,0.3058,1827.9302,1757.032
+Pike-Pine,morning,2025-08-04,1.0,0.2961,1920.9552,1840.7905
+Pike-Pine,morning,2025-11-10,1.0,0.2691,1897.7921,1723.482

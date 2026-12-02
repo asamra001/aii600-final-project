@@ -1,0 +1,49 @@
+method,level,area,n,mae_pp,bias_pp,coverage90,width_pp
+model: headline,week,Commercial Core,819,4.0028,-1.4672,0.9866,27.8526
+model: headline,week,Ballard,546,6.1062,-1.2725,0.9817,31.4192
+model: headline,week,Pike-Pine,273,2.8226,1.9661,0.9853,22.4569
+model: headline,week,Capitol Hill,546,4.8326,1.0719,0.9853,30.773
+model: headline,week,First Hill,273,1.2171,0.1262,0.9963,10.9632
+model: headline,week,Columbia City,273,4.4448,0.7979,0.9927,30.9043
+naive model,week,Commercial Core,819,4.1276,-0.6885,0.9878,27.9154
+naive model,week,Ballard,546,6.0956,-0.9854,0.9762,30.4438
+naive model,week,Pike-Pine,273,2.7127,1.6975,0.9817,22.3406
+naive model,week,Capitol Hill,546,4.6896,1.2433,0.989,30.8015
+naive model,week,First Hill,273,1.2031,0.1298,0.9963,10.8035
+naive model,week,Columbia City,273,4.532,0.9082,0.9927,30.3386
+last 8 weeks,week,Commercial Core,819,4.0947,-0.7552,,
+last 8 weeks,week,Ballard,546,5.1806,-1.1149,,
+last 8 weeks,week,Pike-Pine,273,2.5176,1.2883,,
+last 8 weeks,week,Capitol Hill,546,4.4863,-1.0781,,
+last 8 weeks,week,First Hill,273,1.6279,-1.1572,,
+last 8 weeks,week,Columbia City,273,4.0116,1.7252,,
+same week 2024,week,Commercial Core,819,3.9398,-0.1165,,
+same week 2024,week,Ballard,546,4.8849,-1.0819,,
+same week 2024,week,Pike-Pine,273,2.9582,2.183,,
+same week 2024,week,Capitol Hill,546,4.4808,1.3413,,
+same week 2024,week,First Hill,273,1.4258,-0.1717,,
+same week 2024,week,Columbia City,273,4.8709,3.0773,,
+model: headline,rate period,Commercial Core,72,3.2651,-1.6526,1.0,20.496
+model: headline,rate period,Ballard,48,5.0072,-1.8783,0.9792,23.5181
+model: headline,rate period,Pike-Pine,24,2.2251,1.72,1.0,17.5054
+model: headline,rate period,Capitol Hill,48,3.7851,0.926,0.9792,21.9791
+model: headline,rate period,First Hill,24,0.7659,-0.0296,1.0,7.8591
+model: headline,rate period,Columbia City,24,2.9741,0.6777,1.0,22.6748
+naive model,rate period,Commercial Core,72,3.1967,-0.8129,1.0,20.8706
+naive model,rate period,Ballard,48,5.0086,-1.6205,0.9792,22.5226
+naive model,rate period,Pike-Pine,24,2.0546,1.428,1.0,17.1384
+naive model,rate period,Capitol Hill,48,3.716,1.1424,1.0,21.8689
+naive model,rate period,First Hill,24,0.7952,-0.013,1.0,7.6913
+naive model,rate period,Columbia City,24,3.1117,0.8105,1.0,22.3237
+last 8 weeks,rate period,Commercial Core,72,3.038,-0.3618,,
+last 8 weeks,rate period,Ballard,48,3.8492,-1.7254,,
+last 8 weeks,rate period,Pike-Pine,24,1.896,1.2947,,
+last 8 weeks,rate period,Capitol Hill,48,3.6189,-0.8873,,
+last 8 weeks,rate period,First Hill,24,1.339,-1.0452,,
+last 8 weeks,rate period,Columbia City,24,2.8898,1.9999,,
+same week 2024,rate period,Commercial Core,72,2.356,-0.0464,,
+same week 2024,rate period,Ballard,48,3.8168,-1.38,,
+same week 2024,rate period,Pike-Pine,24,2.3109,2.1727,,
+same week 2024,rate period,Capitol Hill,48,3.3415,1.2069,,
+same week 2024,rate period,First Hill,24,0.9917,-0.2028,,
+same week 2024,rate period,Columbia City,24,3.0778,3.0778,,

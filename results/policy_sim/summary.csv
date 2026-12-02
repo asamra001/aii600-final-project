@@ -1,0 +1,9 @@
+policy,mean loss per week,"vs SDOT rule, mean %",min %,max %,cities better than SDOT
+perfect info,149.7,-39.2,-51.2,-25.2,6/6
+ours r=2,199.1,-18.5,-27.5,-9.5,6/6
+ours capped,211.9,-13.3,-20.3,-5.9,6/6
+point forecast,210.1,-13.8,-25.2,-5.4,6/6
+ours r=1,214.2,-12.2,-22.9,-5.8,6/6
+naive model,455.6,90.6,24.6,118.2,0/6
+SDOT rule,244.2,0.0,0.0,0.0,0/6
+no change,252.2,3.5,-0.3,7.0,1/6

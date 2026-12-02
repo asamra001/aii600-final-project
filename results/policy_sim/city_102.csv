@@ -1,0 +1,961 @@
+seed,zone,period,cycle,policy,rate,true_loss
+102,Ballard Core,afternoon,2024-10-15,ours r=2,2.5,0.1381992819403933
+102,Ballard Core,afternoon,2024-10-15,ours capped,2.5,0.1381992819403933
+102,Ballard Core,afternoon,2024-10-15,point forecast,1.5,1.3133672779322763
+102,Ballard Core,afternoon,2024-10-15,ours r=1,2.0,0.0
+102,Ballard Core,afternoon,2024-10-15,naive model,1.0,10.525798976975913
+102,Ballard Core,afternoon,2024-10-15,SDOT rule,3.0,1.280323248045792
+102,Ballard Core,afternoon,2024-10-15,no change,3.0,1.280323248045792
+102,Ballard Core,afternoon,2024-10-15,perfect info,2.0,0.0
+102,Ballard Core,afternoon,2025-03-10,ours r=2,2.5,4.258325161316896
+102,Ballard Core,afternoon,2025-03-10,ours capped,2.5,4.258325161316896
+102,Ballard Core,afternoon,2025-03-10,point forecast,2.0,5.428934978324679
+102,Ballard Core,afternoon,2025-03-10,ours r=1,1.5,8.228887719991764
+102,Ballard Core,afternoon,2025-03-10,naive model,1.0,15.472719931091664
+102,Ballard Core,afternoon,2025-03-10,SDOT rule,2.5,4.258325161316896
+102,Ballard Core,afternoon,2025-03-10,no change,3.0,4.073072146381016
+102,Ballard Core,afternoon,2025-03-10,perfect info,3.0,4.073072146381016
+102,Ballard Core,afternoon,2025-08-04,ours r=2,4.0,0.29856528338711374
+102,Ballard Core,afternoon,2025-08-04,ours capped,3.5,1.1650981603155504
+102,Ballard Core,afternoon,2025-08-04,point forecast,2.5,7.224939416431106
+102,Ballard Core,afternoon,2025-08-04,ours r=1,2.5,7.224939416431106
+102,Ballard Core,afternoon,2025-08-04,naive model,1.0,25.854423574987194
+102,Ballard Core,afternoon,2025-08-04,SDOT rule,2.5,7.224939416431106
+102,Ballard Core,afternoon,2025-08-04,no change,2.5,7.224939416431106
+102,Ballard Core,afternoon,2025-08-04,perfect info,4.5,0.11100392744719205
+102,Ballard Core,afternoon,2025-11-10,ours r=2,2.5,0.009257513432298988
+102,Ballard Core,afternoon,2025-11-10,ours capped,2.5,0.009257513432298988
+102,Ballard Core,afternoon,2025-11-10,point forecast,1.5,2.751116431861845
+102,Ballard Core,afternoon,2025-11-10,ours r=1,1.5,2.751116431861845
+102,Ballard Core,afternoon,2025-11-10,naive model,1.0,12.121677774309797
+102,Ballard Core,afternoon,2025-11-10,SDOT rule,3.0,0.9013116618832294
+102,Ballard Core,afternoon,2025-11-10,no change,2.5,0.009257513432298988
+102,Ballard Core,afternoon,2025-11-10,perfect info,2.0,0.0
+102,Ballard Core,evening,2024-10-15,ours r=2,4.0,0.0
+102,Ballard Core,evening,2024-10-15,ours capped,4.0,0.0
+102,Ballard Core,evening,2024-10-15,point forecast,3.0,0.2491838896999074
+102,Ballard Core,evening,2024-10-15,ours r=1,3.0,0.2491838896999074
+102,Ballard Core,evening,2024-10-15,naive model,1.0,19.98674062235346
+102,Ballard Core,evening,2024-10-15,SDOT rule,4.0,0.0
+102,Ballard Core,evening,2024-10-15,no change,4.0,0.0
+102,Ballard Core,evening,2024-10-15,perfect info,3.5,0.0
+102,Ballard Core,evening,2025-03-10,ours r=2,4.0,5.179087094189968
+102,Ballard Core,evening,2025-03-10,ours capped,4.0,5.179087094189968
+102,Ballard Core,evening,2025-03-10,point forecast,3.5,6.5754856223154885
+102,Ballard Core,evening,2025-03-10,ours r=1,3.0,8.294633792467579
+102,Ballard Core,evening,2025-03-10,naive model,1.0,24.718449499110513
+102,Ballard Core,evening,2025-03-10,SDOT rule,4.0,5.179087094189968
+102,Ballard Core,evening,2025-03-10,no change,4.0,5.179087094189968
+102,Ballard Core,evening,2025-03-10,perfect info,7.0,2.962492068052659
+102,Ballard Core,evening,2025-08-04,ours r=2,5.5,12.116511399985995
+102,Ballard Core,evening,2025-08-04,ours capped,5.0,13.57784220272793
+102,Ballard Core,evening,2025-08-04,point forecast,4.5,15.132318522851333
+102,Ballard Core,evening,2025-08-04,ours r=1,4.5,15.132318522851333
+102,Ballard Core,evening,2025-08-04,naive model,1.0,33.18413690781338
+102,Ballard Core,evening,2025-08-04,SDOT rule,4.5,15.132318522851333
+102,Ballard Core,evening,2025-08-04,no change,4.0,16.830640407589467
+102,Ballard Core,evening,2025-08-04,perfect info,8.0,6.818668005176252
+102,Ballard Core,evening,2025-11-10,ours r=2,4.0,0.0
+102,Ballard Core,evening,2025-11-10,ours capped,4.0,0.0
+102,Ballard Core,evening,2025-11-10,point forecast,3.0,1.583719520402018
+102,Ballard Core,evening,2025-11-10,ours r=1,3.0,1.583719520402018
+102,Ballard Core,evening,2025-11-10,naive model,1.0,22.352577254302968
+102,Ballard Core,evening,2025-11-10,SDOT rule,5.5,0.18964971898069627
+102,Ballard Core,evening,2025-11-10,no change,4.5,0.0
+102,Ballard Core,evening,2025-11-10,perfect info,3.5,0.0
+102,Ballard Core,morning,2024-10-15,ours r=2,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,ours capped,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,point forecast,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,ours r=1,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,naive model,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,SDOT rule,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,no change,1.0,6.236756830086102
+102,Ballard Core,morning,2024-10-15,perfect info,1.0,6.236756830086102
+102,Ballard Core,morning,2025-03-10,ours r=2,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,ours capped,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,point forecast,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,ours r=1,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,naive model,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,SDOT rule,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,no change,1.0,6.489936591010209
+102,Ballard Core,morning,2025-03-10,perfect info,1.0,6.489936591010209
+102,Ballard Core,morning,2025-08-04,ours r=2,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,ours capped,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,point forecast,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,ours r=1,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,naive model,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,SDOT rule,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,no change,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-08-04,perfect info,1.0,2.7046686417379484
+102,Ballard Core,morning,2025-11-10,ours r=2,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,ours capped,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,point forecast,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,ours r=1,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,naive model,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,SDOT rule,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,no change,1.0,8.234791253498862
+102,Ballard Core,morning,2025-11-10,perfect info,1.0,8.234791253498862
+102,Ballard Edge,afternoon,2024-10-15,ours r=2,6.0,0.011632201506988293
+102,Ballard Edge,afternoon,2024-10-15,ours capped,5.5,0.069454913134396
+102,Ballard Edge,afternoon,2024-10-15,point forecast,3.5,8.157255796335868
+102,Ballard Edge,afternoon,2024-10-15,ours r=1,4.5,2.073766999138231
+102,Ballard Edge,afternoon,2024-10-15,naive model,1.0,35.55434856672504
+102,Ballard Edge,afternoon,2024-10-15,SDOT rule,5.5,0.069454913134396
+102,Ballard Edge,afternoon,2024-10-15,no change,4.5,2.073766999138231
+102,Ballard Edge,afternoon,2024-10-15,perfect info,6.0,0.011632201506988293
+102,Ballard Edge,afternoon,2025-03-10,ours r=2,6.0,5.534169093550787
+102,Ballard Edge,afternoon,2025-03-10,ours capped,6.0,5.534169093550787
+102,Ballard Edge,afternoon,2025-03-10,point forecast,4.5,2.9521242424934657
+102,Ballard Edge,afternoon,2025-03-10,ours r=1,4.0,2.2802490151452126
+102,Ballard Edge,afternoon,2025-03-10,naive model,1.0,22.659840159482986
+102,Ballard Edge,afternoon,2025-03-10,SDOT rule,5.5,4.7181393482560425
+102,Ballard Edge,afternoon,2025-03-10,no change,5.5,4.7181393482560425
+102,Ballard Edge,afternoon,2025-03-10,perfect info,3.5,2.158458015013435
+102,Ballard Edge,afternoon,2025-08-04,ours r=2,8.0,4.09988589303964
+102,Ballard Edge,afternoon,2025-08-04,ours capped,7.0,2.609673412715988
+102,Ballard Edge,afternoon,2025-08-04,point forecast,6.0,1.3808105781328062
+102,Ballard Edge,afternoon,2025-08-04,ours r=1,6.5,2.0064731824179494
+102,Ballard Edge,afternoon,2025-08-04,naive model,1.0,30.608797212663816
+102,Ballard Edge,afternoon,2025-08-04,SDOT rule,5.5,0.8077535589896195
+102,Ballard Edge,afternoon,2025-08-04,no change,5.5,0.8077535589896195
+102,Ballard Edge,afternoon,2025-08-04,perfect info,4.5,0.5110431006885635
+102,Ballard Edge,afternoon,2025-11-10,ours r=2,5.5,8.333701587344548
+102,Ballard Edge,afternoon,2025-11-10,ours capped,6.0,9.340980602194389
+102,Ballard Edge,afternoon,2025-11-10,point forecast,3.0,1.3222140270289482
+102,Ballard Edge,afternoon,2025-11-10,ours r=1,3.5,2.8457790174405773
+102,Ballard Edge,afternoon,2025-11-10,naive model,1.0,14.457687037243538
+102,Ballard Edge,afternoon,2025-11-10,SDOT rule,5.5,8.333701587344548
+102,Ballard Edge,afternoon,2025-11-10,no change,5.5,8.333701587344548
+102,Ballard Edge,afternoon,2025-11-10,perfect info,2.5,0.20197749896774897
+102,Ballard Edge,evening,2024-10-15,ours r=2,8.0,0.6569765426039785
+102,Ballard Edge,evening,2024-10-15,ours capped,6.5,0.1112173394291649
+102,Ballard Edge,evening,2024-10-15,point forecast,6.0,0.0
+102,Ballard Edge,evening,2024-10-15,ours r=1,7.0,0.3086660025081809
+102,Ballard Edge,evening,2024-10-15,naive model,1.0,33.029873624367085
+102,Ballard Edge,evening,2024-10-15,SDOT rule,6.5,0.1112173394291649
+102,Ballard Edge,evening,2024-10-15,no change,5.5,0.589344952011686
+102,Ballard Edge,evening,2024-10-15,perfect info,6.0,0.0
+102,Ballard Edge,evening,2025-03-10,ours r=2,8.0,5.251025059260591
+102,Ballard Edge,evening,2025-03-10,ours capped,7.5,5.938539616240783
+102,Ballard Edge,evening,2025-03-10,point forecast,7.0,6.905487014137658
+102,Ballard Edge,evening,2025-03-10,ours r=1,6.5,8.259418441143007
+102,Ballard Edge,evening,2025-03-10,naive model,1.0,39.03159418321301
+102,Ballard Edge,evening,2025-03-10,SDOT rule,6.5,8.259418441143007
+102,Ballard Edge,evening,2025-03-10,no change,6.5,8.259418441143007
+102,Ballard Edge,evening,2025-03-10,perfect info,8.0,5.251025059260591
+102,Ballard Edge,evening,2025-08-04,ours r=2,8.0,14.649835762467267
+102,Ballard Edge,evening,2025-08-04,ours capped,8.0,14.649835762467267
+102,Ballard Edge,evening,2025-08-04,point forecast,8.0,14.649835762467267
+102,Ballard Edge,evening,2025-08-04,ours r=1,8.0,14.649835762467267
+102,Ballard Edge,evening,2025-08-04,naive model,1.0,41.53036122353096
+102,Ballard Edge,evening,2025-08-04,SDOT rule,7.0,17.513632073845727
+102,Ballard Edge,evening,2025-08-04,no change,6.5,19.05408886434334
+102,Ballard Edge,evening,2025-08-04,perfect info,8.0,14.649835762467267
+102,Ballard Edge,evening,2025-11-10,ours r=2,8.0,3.2034340716976604
+102,Ballard Edge,evening,2025-11-10,ours capped,8.0,3.2034340716976604
+102,Ballard Edge,evening,2025-11-10,point forecast,6.0,9.701149099193431
+102,Ballard Edge,evening,2025-11-10,ours r=1,6.5,7.729244625956613
+102,Ballard Edge,evening,2025-11-10,naive model,1.0,39.310730631796154
+102,Ballard Edge,evening,2025-11-10,SDOT rule,8.0,3.2034340716976604
+102,Ballard Edge,evening,2025-11-10,no change,7.0,5.906244656509972
+102,Ballard Edge,evening,2025-11-10,perfect info,8.0,3.2034340716976604
+102,Ballard Edge,morning,2024-10-15,ours r=2,1.5,9.083701451835916
+102,Ballard Edge,morning,2024-10-15,ours capped,1.5,9.083701451835916
+102,Ballard Edge,morning,2024-10-15,point forecast,1.0,18.04106423654113
+102,Ballard Edge,morning,2024-10-15,ours r=1,1.0,18.04106423654113
+102,Ballard Edge,morning,2024-10-15,naive model,1.0,18.04106423654113
+102,Ballard Edge,morning,2024-10-15,SDOT rule,1.5,9.083701451835916
+102,Ballard Edge,morning,2024-10-15,no change,1.0,18.04106423654113
+102,Ballard Edge,morning,2024-10-15,perfect info,3.0,0.9769740147221135
+102,Ballard Edge,morning,2025-03-10,ours r=2,1.5,9.281739114206102
+102,Ballard Edge,morning,2025-03-10,ours capped,1.5,9.281739114206102
+102,Ballard Edge,morning,2025-03-10,point forecast,1.0,19.159723584436307
+102,Ballard Edge,morning,2025-03-10,ours r=1,1.0,19.159723584436307
+102,Ballard Edge,morning,2025-03-10,naive model,1.0,19.159723584436307
+102,Ballard Edge,morning,2025-03-10,SDOT rule,2.0,4.500679943792811
+102,Ballard Edge,morning,2025-03-10,no change,1.5,9.281739114206102
+102,Ballard Edge,morning,2025-03-10,perfect info,3.0,1.2766784295109146
+102,Ballard Edge,morning,2025-08-04,ours r=2,2.0,9.65003673316052
+102,Ballard Edge,morning,2025-08-04,ours capped,2.0,9.65003673316052
+102,Ballard Edge,morning,2025-08-04,point forecast,1.5,14.291750652697827
+102,Ballard Edge,morning,2025-08-04,ours r=1,1.5,14.291750652697827
+102,Ballard Edge,morning,2025-08-04,naive model,1.0,21.369382184143607
+102,Ballard Edge,morning,2025-08-04,SDOT rule,2.5,6.860454002275801
+102,Ballard Edge,morning,2025-08-04,no change,2.0,9.65003673316052
+102,Ballard Edge,morning,2025-08-04,perfect info,4.0,2.8985085928871874
+102,Ballard Edge,morning,2025-11-10,ours r=2,1.0,0.5053591342794361
+102,Ballard Edge,morning,2025-11-10,ours capped,1.0,0.5053591342794361
+102,Ballard Edge,morning,2025-11-10,point forecast,1.0,0.5053591342794361
+102,Ballard Edge,morning,2025-11-10,ours r=1,1.0,0.5053591342794361
+102,Ballard Edge,morning,2025-11-10,naive model,1.0,0.5053591342794361
+102,Ballard Edge,morning,2025-11-10,SDOT rule,3.0,8.983466151217112
+102,Ballard Edge,morning,2025-11-10,no change,2.5,6.9636327731619305
+102,Ballard Edge,morning,2025-11-10,perfect info,1.0,0.5053591342794361
+102,Capitol Hill North,afternoon,2024-10-15,ours r=2,5.5,8.391401990212294
+102,Capitol Hill North,afternoon,2024-10-15,ours capped,4.5,6.671778319049606
+102,Capitol Hill North,afternoon,2024-10-15,point forecast,4.5,6.671778319049606
+102,Capitol Hill North,afternoon,2024-10-15,ours r=1,4.0,5.782807367723801
+102,Capitol Hill North,afternoon,2024-10-15,naive model,1.0,4.840290418489911
+102,Capitol Hill North,afternoon,2024-10-15,SDOT rule,3.5,4.92951421720692
+102,Capitol Hill North,afternoon,2024-10-15,no change,3.5,4.92951421720692
+102,Capitol Hill North,afternoon,2024-10-15,perfect info,2.0,2.0483653592527884
+102,Capitol Hill North,afternoon,2025-03-10,ours r=2,8.0,2.411042571111483
+102,Capitol Hill North,afternoon,2025-03-10,ours capped,5.5,0.5471684618446029
+102,Capitol Hill North,afternoon,2025-03-10,point forecast,6.5,1.2037587862342365
+102,Capitol Hill North,afternoon,2025-03-10,ours r=1,5.5,0.5471684618446029
+102,Capitol Hill North,afternoon,2025-03-10,naive model,1.0,20.59477094492408
+102,Capitol Hill North,afternoon,2025-03-10,SDOT rule,3.0,2.648089201069676
+102,Capitol Hill North,afternoon,2025-03-10,no change,3.5,1.2783793243109172
+102,Capitol Hill North,afternoon,2025-03-10,perfect info,4.5,0.20616796590482497
+102,Capitol Hill North,afternoon,2025-08-04,ours r=2,4.5,0.3392052538890706
+102,Capitol Hill North,afternoon,2025-08-04,ours capped,4.5,0.3392052538890706
+102,Capitol Hill North,afternoon,2025-08-04,point forecast,3.0,0.019482781237651386
+102,Capitol Hill North,afternoon,2025-08-04,ours r=1,3.5,0.11461768113100342
+102,Capitol Hill North,afternoon,2025-08-04,naive model,1.0,15.86776733609856
+102,Capitol Hill North,afternoon,2025-08-04,SDOT rule,3.0,0.019482781237651386
+102,Capitol Hill North,afternoon,2025-08-04,no change,3.0,0.019482781237651386
+102,Capitol Hill North,afternoon,2025-08-04,perfect info,3.0,0.019482781237651386
+102,Capitol Hill North,afternoon,2025-11-10,ours r=2,3.0,0.724334322122994
+102,Capitol Hill North,afternoon,2025-11-10,ours capped,3.5,1.6231780542107848
+102,Capitol Hill North,afternoon,2025-11-10,point forecast,2.0,0.0
+102,Capitol Hill North,afternoon,2025-11-10,ours r=1,2.0,0.0
+102,Capitol Hill North,afternoon,2025-11-10,naive model,1.0,7.002999320033095
+102,Capitol Hill North,afternoon,2025-11-10,SDOT rule,3.5,1.6231780542107848
+102,Capitol Hill North,afternoon,2025-11-10,no change,3.0,0.724334322122994
+102,Capitol Hill North,afternoon,2025-11-10,perfect info,2.0,0.0
+102,Capitol Hill North,evening,2024-10-15,ours r=2,8.0,7.2483483502908665
+102,Capitol Hill North,evening,2024-10-15,ours capped,7.5,8.036238534242639
+102,Capitol Hill North,evening,2024-10-15,point forecast,8.0,7.2483483502908665
+102,Capitol Hill North,evening,2024-10-15,ours r=1,8.0,7.2483483502908665
+102,Capitol Hill North,evening,2024-10-15,naive model,1.0,31.272627666689875
+102,Capitol Hill North,evening,2024-10-15,SDOT rule,7.5,8.036238534242639
+102,Capitol Hill North,evening,2024-10-15,no change,6.5,10.001432181870918
+102,Capitol Hill North,evening,2024-10-15,perfect info,8.0,7.2483483502908665
+102,Capitol Hill North,evening,2025-03-10,ours r=2,8.0,10.633641228801595
+102,Capitol Hill North,evening,2025-03-10,ours capped,8.0,10.633641228801595
+102,Capitol Hill North,evening,2025-03-10,point forecast,8.0,10.633641228801595
+102,Capitol Hill North,evening,2025-03-10,ours r=1,8.0,10.633641228801595
+102,Capitol Hill North,evening,2025-03-10,naive model,1.0,33.38230893093259
+102,Capitol Hill North,evening,2025-03-10,SDOT rule,8.0,10.633641228801595
+102,Capitol Hill North,evening,2025-03-10,no change,7.5,11.545427556241984
+102,Capitol Hill North,evening,2025-03-10,perfect info,8.0,10.633641228801595
+102,Capitol Hill North,evening,2025-08-04,ours r=2,8.0,1.2295042216611607
+102,Capitol Hill North,evening,2025-08-04,ours capped,8.0,1.2295042216611607
+102,Capitol Hill North,evening,2025-08-04,point forecast,8.0,1.2295042216611607
+102,Capitol Hill North,evening,2025-08-04,ours r=1,8.0,1.2295042216611607
+102,Capitol Hill North,evening,2025-08-04,naive model,1.0,18.77322009402219
+102,Capitol Hill North,evening,2025-08-04,SDOT rule,8.0,1.2295042216611607
+102,Capitol Hill North,evening,2025-08-04,no change,8.0,1.2295042216611607
+102,Capitol Hill North,evening,2025-08-04,perfect info,6.0,0.6077070937694722
+102,Capitol Hill North,evening,2025-11-10,ours r=2,8.0,6.158795272033465
+102,Capitol Hill North,evening,2025-11-10,ours capped,8.0,6.158795272033465
+102,Capitol Hill North,evening,2025-11-10,point forecast,8.0,6.158795272033465
+102,Capitol Hill North,evening,2025-11-10,ours r=1,8.0,6.158795272033465
+102,Capitol Hill North,evening,2025-11-10,naive model,1.0,6.243655973671454
+102,Capitol Hill North,evening,2025-11-10,SDOT rule,8.0,6.158795272033465
+102,Capitol Hill North,evening,2025-11-10,no change,8.0,6.158795272033465
+102,Capitol Hill North,evening,2025-11-10,perfect info,2.0,0.0
+102,Capitol Hill North,morning,2024-10-15,ours r=2,5.5,8.204187282789706
+102,Capitol Hill North,morning,2024-10-15,ours capped,3.0,3.181016533166754
+102,Capitol Hill North,morning,2024-10-15,point forecast,4.0,5.6364572578398455
+102,Capitol Hill North,morning,2024-10-15,ours r=1,3.0,3.181016533166754
+102,Capitol Hill North,morning,2024-10-15,naive model,1.0,1.1924280100446334
+102,Capitol Hill North,morning,2024-10-15,SDOT rule,2.0,0.9200634905907257
+102,Capitol Hill North,morning,2024-10-15,no change,2.0,0.9200634905907257
+102,Capitol Hill North,morning,2024-10-15,perfect info,1.5,0.16205596506695455
+102,Capitol Hill North,morning,2025-03-10,ours r=2,8.0,5.660616545001209
+102,Capitol Hill North,morning,2025-03-10,ours capped,4.0,1.6603825845977345
+102,Capitol Hill North,morning,2025-03-10,point forecast,6.5,4.217156054169746
+102,Capitol Hill North,morning,2025-03-10,ours r=1,5.5,3.1413989062487992
+102,Capitol Hill North,morning,2025-03-10,naive model,1.0,10.679127741146797
+102,Capitol Hill North,morning,2025-03-10,SDOT rule,1.5,5.464428306285354
+102,Capitol Hill North,morning,2025-03-10,no change,2.0,2.995640184229435
+102,Capitol Hill North,morning,2025-03-10,perfect info,3.0,1.025876336671255
+102,Capitol Hill North,morning,2025-08-04,ours r=2,3.5,7.969401464418187
+102,Capitol Hill North,morning,2025-08-04,ours capped,3.5,7.969401464418187
+102,Capitol Hill North,morning,2025-08-04,point forecast,2.0,3.842083771788836
+102,Capitol Hill North,morning,2025-08-04,ours r=1,2.0,3.842083771788836
+102,Capitol Hill North,morning,2025-08-04,naive model,1.0,1.254244275664189
+102,Capitol Hill North,morning,2025-08-04,SDOT rule,1.5,2.3412352607859304
+102,Capitol Hill North,morning,2025-08-04,no change,1.5,2.3412352607859304
+102,Capitol Hill North,morning,2025-08-04,perfect info,1.0,1.254244275664189
+102,Capitol Hill North,morning,2025-11-10,ours r=2,1.5,11.688144248424395
+102,Capitol Hill North,morning,2025-11-10,ours capped,2.5,15.033002397434961
+102,Capitol Hill North,morning,2025-11-10,point forecast,1.0,8.713329799264793
+102,Capitol Hill North,morning,2025-11-10,ours r=1,1.0,8.713329799264793
+102,Capitol Hill North,morning,2025-11-10,naive model,1.0,8.713329799264793
+102,Capitol Hill North,morning,2025-11-10,SDOT rule,1.0,8.713329799264793
+102,Capitol Hill North,morning,2025-11-10,no change,1.5,11.688144248424395
+102,Capitol Hill North,morning,2025-11-10,perfect info,1.0,8.713329799264793
+102,Capitol Hill South,afternoon,2024-10-15,ours r=2,3.5,5.550498870839665
+102,Capitol Hill South,afternoon,2024-10-15,ours capped,3.5,5.550498870839665
+102,Capitol Hill South,afternoon,2024-10-15,point forecast,3.0,4.525766249441103
+102,Capitol Hill South,afternoon,2024-10-15,ours r=1,2.5,3.3607445983069066
+102,Capitol Hill South,afternoon,2024-10-15,naive model,1.0,5.570302128534513
+102,Capitol Hill South,afternoon,2024-10-15,SDOT rule,2.0,2.7486299142341175
+102,Capitol Hill South,afternoon,2024-10-15,no change,2.5,3.3607445983069066
+102,Capitol Hill South,afternoon,2024-10-15,perfect info,2.0,2.7486299142341175
+102,Capitol Hill South,afternoon,2025-03-10,ours r=2,5.0,3.216637314293191
+102,Capitol Hill South,afternoon,2025-03-10,ours capped,4.5,2.4885283549881665
+102,Capitol Hill South,afternoon,2025-03-10,point forecast,4.0,1.6987040830454938
+102,Capitol Hill South,afternoon,2025-03-10,ours r=1,3.5,0.9709483407037739
+102,Capitol Hill South,afternoon,2025-03-10,naive model,1.0,11.848479708155056
+102,Capitol Hill South,afternoon,2025-03-10,SDOT rule,2.0,1.8014000104956993
+102,Capitol Hill South,afternoon,2025-03-10,no change,2.0,1.8014000104956993
+102,Capitol Hill South,afternoon,2025-03-10,perfect info,3.0,0.4979823775247936
+102,Capitol Hill South,afternoon,2025-08-04,ours r=2,3.0,11.83526112122321
+102,Capitol Hill South,afternoon,2025-08-04,ours capped,3.5,13.165948412206651
+102,Capitol Hill South,afternoon,2025-08-04,point forecast,2.0,8.088595388797321
+102,Capitol Hill South,afternoon,2025-08-04,ours r=1,2.0,8.088595388797321
+102,Capitol Hill South,afternoon,2025-08-04,naive model,1.0,2.5846970538878895
+102,Capitol Hill South,afternoon,2025-08-04,SDOT rule,2.0,8.088595388797321
+102,Capitol Hill South,afternoon,2025-08-04,no change,2.0,8.088595388797321
+102,Capitol Hill South,afternoon,2025-08-04,perfect info,1.0,2.5846970538878895
+102,Capitol Hill South,afternoon,2025-11-10,ours r=2,2.0,15.386664334314858
+102,Capitol Hill South,afternoon,2025-11-10,ours capped,2.5,17.091382458756296
+102,Capitol Hill South,afternoon,2025-11-10,point forecast,1.5,13.021468114630713
+102,Capitol Hill South,afternoon,2025-11-10,ours r=1,1.5,13.021468114630713
+102,Capitol Hill South,afternoon,2025-11-10,naive model,1.0,9.363067977065496
+102,Capitol Hill South,afternoon,2025-11-10,SDOT rule,1.5,13.021468114630713
+102,Capitol Hill South,afternoon,2025-11-10,no change,2.0,15.386664334314858
+102,Capitol Hill South,afternoon,2025-11-10,perfect info,1.0,9.363067977065496
+102,Capitol Hill South,evening,2024-10-15,ours r=2,1.5,6.9960951855293905
+102,Capitol Hill South,evening,2024-10-15,ours capped,1.5,6.9960951855293905
+102,Capitol Hill South,evening,2024-10-15,point forecast,1.0,3.738992058686293
+102,Capitol Hill South,evening,2024-10-15,ours r=1,1.0,3.738992058686293
+102,Capitol Hill South,evening,2024-10-15,naive model,1.0,3.738992058686293
+102,Capitol Hill South,evening,2024-10-15,SDOT rule,1.0,3.738992058686293
+102,Capitol Hill South,evening,2024-10-15,no change,1.5,6.9960951855293905
+102,Capitol Hill South,evening,2024-10-15,perfect info,1.0,3.738992058686293
+102,Capitol Hill South,evening,2025-03-10,ours r=2,2.5,4.836482434594254
+102,Capitol Hill South,evening,2025-03-10,ours capped,2.5,4.836482434594254
+102,Capitol Hill South,evening,2025-03-10,point forecast,2.0,3.5771788918091043
+102,Capitol Hill South,evening,2025-03-10,ours r=1,1.5,2.136713276728262
+102,Capitol Hill South,evening,2025-03-10,naive model,1.0,1.3224424416550569
+102,Capitol Hill South,evening,2025-03-10,SDOT rule,1.0,1.3224424416550569
+102,Capitol Hill South,evening,2025-03-10,no change,1.0,1.3224424416550569
+102,Capitol Hill South,evening,2025-03-10,perfect info,1.0,1.3224424416550569
+102,Capitol Hill South,evening,2025-08-04,ours r=2,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-08-04,ours capped,1.5,14.758743639512273
+102,Capitol Hill South,evening,2025-08-04,point forecast,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-08-04,ours r=1,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-08-04,naive model,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-08-04,SDOT rule,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-08-04,no change,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-08-04,perfect info,1.0,11.9582301521819
+102,Capitol Hill South,evening,2025-11-10,ours r=2,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,ours capped,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,point forecast,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,ours r=1,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,naive model,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,SDOT rule,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,no change,1.0,16.730315605631834
+102,Capitol Hill South,evening,2025-11-10,perfect info,1.0,16.730315605631834
+102,Capitol Hill South,morning,2024-10-15,ours r=2,5.0,8.379011415175238
+102,Capitol Hill South,morning,2024-10-15,ours capped,3.5,5.244671132056812
+102,Capitol Hill South,morning,2024-10-15,point forecast,3.5,5.244671132056812
+102,Capitol Hill South,morning,2024-10-15,ours r=1,3.0,4.222527658573907
+102,Capitol Hill South,morning,2024-10-15,naive model,1.0,3.430329152785803
+102,Capitol Hill South,morning,2024-10-15,SDOT rule,3.0,4.222527658573907
+102,Capitol Hill South,morning,2024-10-15,no change,2.5,3.2981702244457787
+102,Capitol Hill South,morning,2024-10-15,perfect info,1.5,1.3086698521142945
+102,Capitol Hill South,morning,2025-03-10,ours r=2,8.0,10.169001421119555
+102,Capitol Hill South,morning,2025-03-10,ours capped,4.5,5.663076256439468
+102,Capitol Hill South,morning,2025-03-10,point forecast,6.0,7.693185627506409
+102,Capitol Hill South,morning,2025-03-10,ours r=1,4.5,5.663076256439468
+102,Capitol Hill South,morning,2025-03-10,naive model,1.0,6.213675920348305
+102,Capitol Hill South,morning,2025-03-10,SDOT rule,2.5,2.392302532396022
+102,Capitol Hill South,morning,2025-03-10,no change,3.0,3.3371599530624025
+102,Capitol Hill South,morning,2025-03-10,perfect info,2.0,2.322041332985403
+102,Capitol Hill South,morning,2025-08-04,ours r=2,3.0,11.39989708072588
+102,Capitol Hill South,morning,2025-08-04,ours capped,3.5,12.638792642897641
+102,Capitol Hill South,morning,2025-08-04,point forecast,2.0,7.930278955243654
+102,Capitol Hill South,morning,2025-08-04,ours r=1,1.5,5.295412260799962
+102,Capitol Hill South,morning,2025-08-04,naive model,1.0,2.12097651856211
+102,Capitol Hill South,morning,2025-08-04,SDOT rule,2.0,7.930278955243654
+102,Capitol Hill South,morning,2025-08-04,no change,2.5,9.87689656868171
+102,Capitol Hill South,morning,2025-08-04,perfect info,1.0,2.12097651856211
+102,Capitol Hill South,morning,2025-11-10,ours r=2,1.5,13.18114478160515
+102,Capitol Hill South,morning,2025-11-10,ours capped,2.5,16.903680986300312
+102,Capitol Hill South,morning,2025-11-10,point forecast,1.0,9.869599789483848
+102,Capitol Hill South,morning,2025-11-10,ours r=1,1.0,9.869599789483848
+102,Capitol Hill South,morning,2025-11-10,naive model,1.0,9.869599789483848
+102,Capitol Hill South,morning,2025-11-10,SDOT rule,1.5,13.18114478160515
+102,Capitol Hill South,morning,2025-11-10,no change,2.0,15.33858396597408
+102,Capitol Hill South,morning,2025-11-10,perfect info,1.0,9.869599789483848
+102,Columbia City,afternoon,2024-10-15,ours r=2,8.0,0.2629955460078717
+102,Columbia City,afternoon,2024-10-15,ours capped,4.5,11.527916343331768
+102,Columbia City,afternoon,2024-10-15,point forecast,7.0,1.228084147136077
+102,Columbia City,afternoon,2024-10-15,ours r=1,8.0,0.2629955460078717
+102,Columbia City,afternoon,2024-10-15,naive model,1.0,48.67899419650783
+102,Columbia City,afternoon,2024-10-15,SDOT rule,3.5,19.330297585085944
+102,Columbia City,afternoon,2024-10-15,no change,3.5,19.330297585085944
+102,Columbia City,afternoon,2024-10-15,perfect info,8.0,0.2629955460078717
+102,Columbia City,afternoon,2025-03-10,ours r=2,5.0,3.1997326629778806
+102,Columbia City,afternoon,2025-03-10,ours capped,5.0,3.1997326629778806
+102,Columbia City,afternoon,2025-03-10,point forecast,4.0,1.408397147112158
+102,Columbia City,afternoon,2025-03-10,ours r=1,3.5,0.944879084979412
+102,Columbia City,afternoon,2025-03-10,naive model,1.0,23.225031281253848
+102,Columbia City,afternoon,2025-03-10,SDOT rule,4.0,1.408397147112158
+102,Columbia City,afternoon,2025-03-10,no change,3.5,0.944879084979412
+102,Columbia City,afternoon,2025-03-10,perfect info,3.0,0.775871012030469
+102,Columbia City,afternoon,2025-08-04,ours r=2,2.5,3.591381579810861
+102,Columbia City,afternoon,2025-08-04,ours capped,4.0,10.741390288738588
+102,Columbia City,afternoon,2025-08-04,point forecast,2.0,1.0743788254389548
+102,Columbia City,afternoon,2025-08-04,ours r=1,1.5,0.0
+102,Columbia City,afternoon,2025-08-04,naive model,1.0,2.2316247370308866
+102,Columbia City,afternoon,2025-08-04,SDOT rule,3.5,8.673013565249818
+102,Columbia City,afternoon,2025-08-04,no change,4.0,10.741390288738588
+102,Columbia City,afternoon,2025-08-04,perfect info,1.5,0.0
+102,Columbia City,afternoon,2025-11-10,ours r=2,8.0,7.633960488611529
+102,Columbia City,afternoon,2025-11-10,ours capped,5.0,2.959124470346225
+102,Columbia City,afternoon,2025-11-10,point forecast,5.5,3.29410191846285
+102,Columbia City,afternoon,2025-11-10,ours r=1,5.5,3.29410191846285
+102,Columbia City,afternoon,2025-11-10,naive model,1.0,27.312898381095735
+102,Columbia City,afternoon,2025-11-10,SDOT rule,3.0,3.168084027124602
+102,Columbia City,afternoon,2025-11-10,no change,3.5,2.8104246247672258
+102,Columbia City,afternoon,2025-11-10,perfect info,3.5,2.8104246247672258
+102,Columbia City,evening,2024-10-15,ours r=2,8.0,12.570600863227043
+102,Columbia City,evening,2024-10-15,ours capped,2.0,0.0
+102,Columbia City,evening,2024-10-15,point forecast,3.0,1.101684059993053
+102,Columbia City,evening,2024-10-15,ours r=1,4.5,5.102489060900896
+102,Columbia City,evening,2024-10-15,naive model,1.0,6.533879121175732
+102,Columbia City,evening,2024-10-15,SDOT rule,1.0,6.533879121175732
+102,Columbia City,evening,2024-10-15,no change,1.0,6.533879121175732
+102,Columbia City,evening,2024-10-15,perfect info,2.0,0.0
+102,Columbia City,evening,2025-03-10,ours r=2,1.5,2.2194200765748384
+102,Columbia City,evening,2025-03-10,ours capped,1.5,2.2194200765748384
+102,Columbia City,evening,2025-03-10,point forecast,1.0,0.2576697850967429
+102,Columbia City,evening,2025-03-10,ours r=1,1.0,0.2576697850967429
+102,Columbia City,evening,2025-03-10,naive model,1.0,0.2576697850967429
+102,Columbia City,evening,2025-03-10,SDOT rule,1.5,2.2194200765748384
+102,Columbia City,evening,2025-03-10,no change,1.0,0.2576697850967429
+102,Columbia City,evening,2025-03-10,perfect info,1.0,0.2576697850967429
+102,Columbia City,evening,2025-08-04,ours r=2,1.0,13.011972772764025
+102,Columbia City,evening,2025-08-04,ours capped,1.0,13.011972772764025
+102,Columbia City,evening,2025-08-04,point forecast,1.0,13.011972772764025
+102,Columbia City,evening,2025-08-04,ours r=1,1.0,13.011972772764025
+102,Columbia City,evening,2025-08-04,naive model,1.0,13.011972772764025
+102,Columbia City,evening,2025-08-04,SDOT rule,1.5,17.80854165967912
+102,Columbia City,evening,2025-08-04,no change,1.5,17.80854165967912
+102,Columbia City,evening,2025-08-04,perfect info,1.0,13.011972772764025
+102,Columbia City,evening,2025-11-10,ours r=2,3.0,12.10042910566519
+102,Columbia City,evening,2025-11-10,ours capped,2.0,7.069464665108566
+102,Columbia City,evening,2025-11-10,point forecast,1.5,4.354570439720686
+102,Columbia City,evening,2025-11-10,ours r=1,1.5,4.354570439720686
+102,Columbia City,evening,2025-11-10,naive model,1.0,2.2868249384854678
+102,Columbia City,evening,2025-11-10,SDOT rule,1.0,2.2868249384854678
+102,Columbia City,evening,2025-11-10,no change,1.5,4.354570439720686
+102,Columbia City,evening,2025-11-10,perfect info,1.0,2.2868249384854678
+102,Columbia City,morning,2024-10-15,ours r=2,8.0,0.29969280806026893
+102,Columbia City,morning,2024-10-15,ours capped,5.0,9.648732266107347
+102,Columbia City,morning,2024-10-15,point forecast,7.0,1.6776392566988862
+102,Columbia City,morning,2024-10-15,ours r=1,8.0,0.29969280806026893
+102,Columbia City,morning,2024-10-15,naive model,1.0,47.33761868668673
+102,Columbia City,morning,2024-10-15,SDOT rule,3.5,19.890962524290913
+102,Columbia City,morning,2024-10-15,no change,4.0,16.151447351297403
+102,Columbia City,morning,2024-10-15,perfect info,8.0,0.29969280806026893
+102,Columbia City,morning,2025-03-10,ours r=2,5.0,0.20504611897902092
+102,Columbia City,morning,2025-03-10,ours capped,5.0,0.20504611897902092
+102,Columbia City,morning,2025-03-10,point forecast,3.5,0.24775463232390446
+102,Columbia City,morning,2025-03-10,ours r=1,3.5,0.24775463232390446
+102,Columbia City,morning,2025-03-10,naive model,1.0,30.279075006209904
+102,Columbia City,morning,2025-03-10,SDOT rule,4.0,0.0
+102,Columbia City,morning,2025-03-10,no change,3.5,0.24775463232390446
+102,Columbia City,morning,2025-03-10,perfect info,4.0,0.0
+102,Columbia City,morning,2025-08-04,ours r=2,2.0,0.0
+102,Columbia City,morning,2025-08-04,ours capped,4.0,4.404792464170696
+102,Columbia City,morning,2025-08-04,point forecast,1.5,0.5666055777606706
+102,Columbia City,morning,2025-08-04,ours r=1,1.5,0.5666055777606706
+102,Columbia City,morning,2025-08-04,naive model,1.0,8.500340771929562
+102,Columbia City,morning,2025-08-04,SDOT rule,4.0,4.404792464170696
+102,Columbia City,morning,2025-08-04,no change,4.0,4.404792464170696
+102,Columbia City,morning,2025-08-04,perfect info,2.0,0.0
+102,Columbia City,morning,2025-11-10,ours r=2,7.5,1.3063206823540525
+102,Columbia City,morning,2025-11-10,ours capped,5.0,1.7502031669680191
+102,Columbia City,morning,2025-11-10,point forecast,5.5,1.0208052465157673
+102,Columbia City,morning,2025-11-10,ours r=1,5.5,1.0208052465157673
+102,Columbia City,morning,2025-11-10,naive model,1.0,36.2265167970939
+102,Columbia City,morning,2025-11-10,SDOT rule,3.5,6.44647477081686
+102,Columbia City,morning,2025-11-10,no change,4.0,4.4738842868995095
+102,Columbia City,morning,2025-11-10,perfect info,6.0,0.6246511793159475
+102,Commercial Core Financial,afternoon,2024-10-15,ours r=2,8.0,0.6849091883809605
+102,Commercial Core Financial,afternoon,2024-10-15,ours capped,6.5,0.36939707257733684
+102,Commercial Core Financial,afternoon,2024-10-15,point forecast,7.0,0.3433792131861002
+102,Commercial Core Financial,afternoon,2024-10-15,ours r=1,6.5,0.36939707257733684
+102,Commercial Core Financial,afternoon,2024-10-15,naive model,1.0,22.2211107187294
+102,Commercial Core Financial,afternoon,2024-10-15,SDOT rule,6.5,0.36939707257733684
+102,Commercial Core Financial,afternoon,2024-10-15,no change,5.5,1.2998592557077484
+102,Commercial Core Financial,afternoon,2024-10-15,perfect info,7.0,0.3433792131861002
+102,Commercial Core Financial,afternoon,2025-03-10,ours r=2,8.0,12.046157773176768
+102,Commercial Core Financial,afternoon,2025-03-10,ours capped,7.5,12.949842436544808
+102,Commercial Core Financial,afternoon,2025-03-10,point forecast,8.0,12.046157773176768
+102,Commercial Core Financial,afternoon,2025-03-10,ours r=1,8.0,12.046157773176768
+102,Commercial Core Financial,afternoon,2025-03-10,naive model,1.0,29.88906927898173
+102,Commercial Core Financial,afternoon,2025-03-10,SDOT rule,6.0,15.958980003076148
+102,Commercial Core Financial,afternoon,2025-03-10,no change,6.5,14.875350917986976
+102,Commercial Core Financial,afternoon,2025-03-10,perfect info,8.0,12.046157773176768
+102,Commercial Core Financial,afternoon,2025-08-04,ours r=2,8.0,7.701830240609294
+102,Commercial Core Financial,afternoon,2025-08-04,ours capped,8.0,7.701830240609294
+102,Commercial Core Financial,afternoon,2025-08-04,point forecast,8.0,7.701830240609294
+102,Commercial Core Financial,afternoon,2025-08-04,ours r=1,8.0,7.701830240609294
+102,Commercial Core Financial,afternoon,2025-08-04,naive model,1.0,29.18225062879937
+102,Commercial Core Financial,afternoon,2025-08-04,SDOT rule,7.0,9.862546285278986
+102,Commercial Core Financial,afternoon,2025-08-04,no change,6.0,12.262777761296581
+102,Commercial Core Financial,afternoon,2025-08-04,perfect info,8.0,7.701830240609294
+102,Commercial Core Financial,afternoon,2025-11-10,ours r=2,8.0,0.15257457812933223
+102,Commercial Core Financial,afternoon,2025-11-10,ours capped,8.0,0.15257457812933223
+102,Commercial Core Financial,afternoon,2025-11-10,point forecast,6.5,0.09195175741171646
+102,Commercial Core Financial,afternoon,2025-11-10,ours r=1,7.5,0.03858091307806394
+102,Commercial Core Financial,afternoon,2025-11-10,naive model,1.0,22.896689032675113
+102,Commercial Core Financial,afternoon,2025-11-10,SDOT rule,7.5,0.03858091307806394
+102,Commercial Core Financial,afternoon,2025-11-10,no change,7.0,0.0
+102,Commercial Core Financial,afternoon,2025-11-10,perfect info,7.0,0.0
+102,Commercial Core Financial,evening,2024-10-15,ours r=2,8.0,6.489970727364844
+102,Commercial Core Financial,evening,2024-10-15,ours capped,8.0,6.489970727364844
+102,Commercial Core Financial,evening,2024-10-15,point forecast,8.0,6.489970727364844
+102,Commercial Core Financial,evening,2024-10-15,ours r=1,8.0,6.489970727364844
+102,Commercial Core Financial,evening,2024-10-15,naive model,1.0,27.221159256771966
+102,Commercial Core Financial,evening,2024-10-15,SDOT rule,8.0,6.489970727364844
+102,Commercial Core Financial,evening,2024-10-15,no change,7.0,8.34358607398186
+102,Commercial Core Financial,evening,2024-10-15,perfect info,8.0,6.489970727364844
+102,Commercial Core Financial,evening,2025-03-10,ours r=2,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-03-10,ours capped,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-03-10,point forecast,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-03-10,ours r=1,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-03-10,naive model,4.0,26.88380731349195
+102,Commercial Core Financial,evening,2025-03-10,SDOT rule,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-03-10,no change,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-03-10,perfect info,8.0,22.058316950916936
+102,Commercial Core Financial,evening,2025-08-04,ours r=2,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-08-04,ours capped,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-08-04,point forecast,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-08-04,ours r=1,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-08-04,naive model,1.0,28.117229918885258
+102,Commercial Core Financial,evening,2025-08-04,SDOT rule,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-08-04,no change,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-08-04,perfect info,8.0,9.392552768845169
+102,Commercial Core Financial,evening,2025-11-10,ours r=2,8.0,3.5645754887042016
+102,Commercial Core Financial,evening,2025-11-10,ours capped,8.0,3.5645754887042016
+102,Commercial Core Financial,evening,2025-11-10,point forecast,8.0,3.5645754887042016
+102,Commercial Core Financial,evening,2025-11-10,ours r=1,8.0,3.5645754887042016
+102,Commercial Core Financial,evening,2025-11-10,naive model,1.0,25.946317192669028
+102,Commercial Core Financial,evening,2025-11-10,SDOT rule,8.0,3.5645754887042016
+102,Commercial Core Financial,evening,2025-11-10,no change,8.0,3.5645754887042016
+102,Commercial Core Financial,evening,2025-11-10,perfect info,8.0,3.5645754887042016
+102,Commercial Core Financial,morning,2024-10-15,ours r=2,3.5,1.0294893144215425
+102,Commercial Core Financial,morning,2024-10-15,ours capped,3.5,1.0294893144215425
+102,Commercial Core Financial,morning,2024-10-15,point forecast,2.0,1.6863889307523234
+102,Commercial Core Financial,morning,2024-10-15,ours r=1,2.0,1.6863889307523234
+102,Commercial Core Financial,morning,2024-10-15,naive model,1.0,8.515334354370346
+102,Commercial Core Financial,morning,2024-10-15,SDOT rule,3.0,0.6467823234004412
+102,Commercial Core Financial,morning,2024-10-15,no change,3.0,0.6467823234004412
+102,Commercial Core Financial,morning,2024-10-15,perfect info,3.0,0.6467823234004412
+102,Commercial Core Financial,morning,2025-03-10,ours r=2,8.0,8.983399285050043
+102,Commercial Core Financial,morning,2025-03-10,ours capped,4.5,16.80339055207045
+102,Commercial Core Financial,morning,2025-03-10,point forecast,8.0,8.983399285050043
+102,Commercial Core Financial,morning,2025-03-10,ours r=1,8.0,8.983399285050043
+102,Commercial Core Financial,morning,2025-03-10,naive model,1.0,28.77904581645457
+102,Commercial Core Financial,morning,2025-03-10,SDOT rule,2.5,23.02953850668834
+102,Commercial Core Financial,morning,2025-03-10,no change,3.0,21.31574257128965
+102,Commercial Core Financial,morning,2025-03-10,perfect info,8.0,8.983399285050043
+102,Commercial Core Financial,morning,2025-08-04,ours r=2,8.0,3.935561464114889
+102,Commercial Core Financial,morning,2025-08-04,ours capped,5.5,9.325656629579198
+102,Commercial Core Financial,morning,2025-08-04,point forecast,4.0,13.866858674270162
+102,Commercial Core Financial,morning,2025-08-04,ours r=1,5.0,10.727820331432527
+102,Commercial Core Financial,morning,2025-08-04,naive model,1.0,27.22281570275337
+102,Commercial Core Financial,morning,2025-08-04,SDOT rule,3.5,15.634863298931071
+102,Commercial Core Financial,morning,2025-08-04,no change,2.5,19.665282507274
+102,Commercial Core Financial,morning,2025-08-04,perfect info,8.0,3.935561464114889
+102,Commercial Core Financial,morning,2025-11-10,ours r=2,4.5,0.0
+102,Commercial Core Financial,morning,2025-11-10,ours capped,4.5,0.0
+102,Commercial Core Financial,morning,2025-11-10,point forecast,3.0,2.5823413484555053
+102,Commercial Core Financial,morning,2025-11-10,ours r=1,2.5,4.8280722956209665
+102,Commercial Core Financial,morning,2025-11-10,naive model,1.0,17.548152475506637
+102,Commercial Core Financial,morning,2025-11-10,SDOT rule,4.5,0.0
+102,Commercial Core Financial,morning,2025-11-10,no change,3.5,0.969077735272163
+102,Commercial Core Financial,morning,2025-11-10,perfect info,4.5,0.0
+102,Commercial Core Retail,afternoon,2024-10-15,ours r=2,8.0,1.8631340705832224
+102,Commercial Core Retail,afternoon,2024-10-15,ours capped,7.0,2.514783941977016
+102,Commercial Core Retail,afternoon,2024-10-15,point forecast,8.0,1.8631340705832224
+102,Commercial Core Retail,afternoon,2024-10-15,ours r=1,8.0,1.8631340705832224
+102,Commercial Core Retail,afternoon,2024-10-15,naive model,1.0,12.906698170918322
+102,Commercial Core Retail,afternoon,2024-10-15,SDOT rule,7.0,2.514783941977016
+102,Commercial Core Retail,afternoon,2024-10-15,no change,6.0,3.4064586481138415
+102,Commercial Core Retail,afternoon,2024-10-15,perfect info,8.0,1.8631340705832224
+102,Commercial Core Retail,afternoon,2025-03-10,ours r=2,8.0,11.0688203484907
+102,Commercial Core Retail,afternoon,2025-03-10,ours capped,8.0,11.0688203484907
+102,Commercial Core Retail,afternoon,2025-03-10,point forecast,8.0,11.0688203484907
+102,Commercial Core Retail,afternoon,2025-03-10,ours r=1,8.0,11.0688203484907
+102,Commercial Core Retail,afternoon,2025-03-10,naive model,2.5,14.362267843027247
+102,Commercial Core Retail,afternoon,2025-03-10,SDOT rule,7.5,11.345709180134298
+102,Commercial Core Retail,afternoon,2025-03-10,no change,7.0,11.62838380392447
+102,Commercial Core Retail,afternoon,2025-03-10,perfect info,8.0,11.0688203484907
+102,Commercial Core Retail,afternoon,2025-08-04,ours r=2,8.0,5.73326481875779
+102,Commercial Core Retail,afternoon,2025-08-04,ours capped,8.0,5.73326481875779
+102,Commercial Core Retail,afternoon,2025-08-04,point forecast,8.0,5.73326481875779
+102,Commercial Core Retail,afternoon,2025-08-04,ours r=1,8.0,5.73326481875779
+102,Commercial Core Retail,afternoon,2025-08-04,naive model,1.0,14.371244909742012
+102,Commercial Core Retail,afternoon,2025-08-04,SDOT rule,8.0,5.73326481875779
+102,Commercial Core Retail,afternoon,2025-08-04,no change,7.5,6.174467053982834
+102,Commercial Core Retail,afternoon,2025-08-04,perfect info,8.0,5.73326481875779
+102,Commercial Core Retail,afternoon,2025-11-10,ours r=2,8.0,6.189646699469752
+102,Commercial Core Retail,afternoon,2025-11-10,ours capped,8.0,6.189646699469752
+102,Commercial Core Retail,afternoon,2025-11-10,point forecast,8.0,6.189646699469752
+102,Commercial Core Retail,afternoon,2025-11-10,ours r=1,8.0,6.189646699469752
+102,Commercial Core Retail,afternoon,2025-11-10,naive model,1.0,14.47771949364902
+102,Commercial Core Retail,afternoon,2025-11-10,SDOT rule,8.0,6.189646699469752
+102,Commercial Core Retail,afternoon,2025-11-10,no change,8.0,6.189646699469752
+102,Commercial Core Retail,afternoon,2025-11-10,perfect info,8.0,6.189646699469752
+102,Commercial Core Retail,evening,2024-10-15,ours r=2,8.0,3.2828387389446636
+102,Commercial Core Retail,evening,2024-10-15,ours capped,6.5,4.548901650199767
+102,Commercial Core Retail,evening,2024-10-15,point forecast,8.0,3.2828387389446636
+102,Commercial Core Retail,evening,2024-10-15,ours r=1,8.0,3.2828387389446636
+102,Commercial Core Retail,evening,2024-10-15,naive model,1.0,12.800540418439034
+102,Commercial Core Retail,evening,2024-10-15,SDOT rule,6.5,4.548901650199767
+102,Commercial Core Retail,evening,2024-10-15,no change,5.5,5.532344738547375
+102,Commercial Core Retail,evening,2024-10-15,perfect info,8.0,3.2828387389446636
+102,Commercial Core Retail,evening,2025-03-10,ours r=2,8.0,12.10757108568177
+102,Commercial Core Retail,evening,2025-03-10,ours capped,7.5,12.295963327795222
+102,Commercial Core Retail,evening,2025-03-10,point forecast,8.0,12.10757108568177
+102,Commercial Core Retail,evening,2025-03-10,ours r=1,8.0,12.10757108568177
+102,Commercial Core Retail,evening,2025-03-10,naive model,1.0,15.112443501211658
+102,Commercial Core Retail,evening,2025-03-10,SDOT rule,7.0,12.488749015305622
+102,Commercial Core Retail,evening,2025-03-10,no change,6.5,12.686071538689914
+102,Commercial Core Retail,evening,2025-03-10,perfect info,8.0,12.10757108568177
+102,Commercial Core Retail,evening,2025-08-04,ours r=2,8.0,7.024339045157554
+102,Commercial Core Retail,evening,2025-08-04,ours capped,8.0,7.024339045157554
+102,Commercial Core Retail,evening,2025-08-04,point forecast,8.0,7.024339045157554
+102,Commercial Core Retail,evening,2025-08-04,ours r=1,8.0,7.024339045157554
+102,Commercial Core Retail,evening,2025-08-04,naive model,1.0,14.054391753113464
+102,Commercial Core Retail,evening,2025-08-04,SDOT rule,8.0,7.024339045157554
+102,Commercial Core Retail,evening,2025-08-04,no change,7.0,7.71882314704495
+102,Commercial Core Retail,evening,2025-08-04,perfect info,8.0,7.024339045157554
+102,Commercial Core Retail,evening,2025-11-10,ours r=2,8.0,0.008435986178707333
+102,Commercial Core Retail,evening,2025-11-10,ours capped,8.0,0.008435986178707333
+102,Commercial Core Retail,evening,2025-11-10,point forecast,8.0,0.008435986178707333
+102,Commercial Core Retail,evening,2025-11-10,ours r=1,8.0,0.008435986178707333
+102,Commercial Core Retail,evening,2025-11-10,naive model,1.0,9.950619548781722
+102,Commercial Core Retail,evening,2025-11-10,SDOT rule,8.0,0.008435986178707333
+102,Commercial Core Retail,evening,2025-11-10,no change,8.0,0.008435986178707333
+102,Commercial Core Retail,evening,2025-11-10,perfect info,8.0,0.008435986178707333
+102,Commercial Core Retail,morning,2024-10-15,ours r=2,6.5,1.056315786026879
+102,Commercial Core Retail,morning,2024-10-15,ours capped,6.5,1.056315786026879
+102,Commercial Core Retail,morning,2024-10-15,point forecast,4.0,0.24815911914558678
+102,Commercial Core Retail,morning,2024-10-15,ours r=1,3.5,0.1896979172472535
+102,Commercial Core Retail,morning,2024-10-15,naive model,1.0,5.792708758230942
+102,Commercial Core Retail,morning,2024-10-15,SDOT rule,6.0,0.9157064228191631
+102,Commercial Core Retail,morning,2024-10-15,no change,5.5,0.7603376237883477
+102,Commercial Core Retail,morning,2024-10-15,perfect info,3.5,0.1896979172472535
+102,Commercial Core Retail,morning,2025-03-10,ours r=2,8.0,2.6329670586514102
+102,Commercial Core Retail,morning,2025-03-10,ours capped,7.5,3.0793539147809916
+102,Commercial Core Retail,morning,2025-03-10,point forecast,8.0,2.6329670586514102
+102,Commercial Core Retail,morning,2025-03-10,ours r=1,8.0,2.6329670586514102
+102,Commercial Core Retail,morning,2025-03-10,naive model,1.0,13.09038986908061
+102,Commercial Core Retail,morning,2025-03-10,SDOT rule,5.5,5.157290594851949
+102,Commercial Core Retail,morning,2025-03-10,no change,6.0,4.587203715180348
+102,Commercial Core Retail,morning,2025-03-10,perfect info,8.0,2.6329670586514102
+102,Commercial Core Retail,morning,2025-08-04,ours r=2,8.0,0.0
+102,Commercial Core Retail,morning,2025-08-04,ours capped,8.0,0.0
+102,Commercial Core Retail,morning,2025-08-04,point forecast,7.0,0.0673997654668157
+102,Commercial Core Retail,morning,2025-08-04,ours r=1,8.0,0.0
+102,Commercial Core Retail,morning,2025-08-04,naive model,1.0,10.918040343594454
+102,Commercial Core Retail,morning,2025-08-04,SDOT rule,5.5,0.8039955041700887
+102,Commercial Core Retail,morning,2025-08-04,no change,5.5,0.8039955041700887
+102,Commercial Core Retail,morning,2025-08-04,perfect info,8.0,0.0
+102,Commercial Core Retail,morning,2025-11-10,ours r=2,7.5,0.6320149361399912
+102,Commercial Core Retail,morning,2025-11-10,ours capped,7.5,0.6320149361399912
+102,Commercial Core Retail,morning,2025-11-10,point forecast,4.0,0.0
+102,Commercial Core Retail,morning,2025-11-10,ours r=1,4.5,0.0
+102,Commercial Core Retail,morning,2025-11-10,naive model,1.0,7.28201475903684
+102,Commercial Core Retail,morning,2025-11-10,SDOT rule,5.5,0.0668797833041389
+102,Commercial Core Retail,morning,2025-11-10,no change,5.5,0.0668797833041389
+102,Commercial Core Retail,morning,2025-11-10,perfect info,4.0,0.0
+102,Commercial Core Waterfront,afternoon,2024-10-15,ours r=2,8.0,2.4697787030305705
+102,Commercial Core Waterfront,afternoon,2024-10-15,ours capped,7.0,1.8268473624716834
+102,Commercial Core Waterfront,afternoon,2024-10-15,point forecast,7.5,2.150807612876926
+102,Commercial Core Waterfront,afternoon,2024-10-15,ours r=1,7.0,1.8268473624716834
+102,Commercial Core Waterfront,afternoon,2024-10-15,naive model,1.0,8.34058514306728
+102,Commercial Core Waterfront,afternoon,2024-10-15,SDOT rule,6.0,1.1920444171871427
+102,Commercial Core Waterfront,afternoon,2024-10-15,no change,6.0,1.1920444171871427
+102,Commercial Core Waterfront,afternoon,2024-10-15,perfect info,3.5,0.27162242733545344
+102,Commercial Core Waterfront,afternoon,2025-03-10,ours r=2,8.0,5.794861095643095
+102,Commercial Core Waterfront,afternoon,2025-03-10,ours capped,8.0,5.794861095643095
+102,Commercial Core Waterfront,afternoon,2025-03-10,point forecast,8.0,5.794861095643095
+102,Commercial Core Waterfront,afternoon,2025-03-10,ours r=1,8.0,5.794861095643095
+102,Commercial Core Waterfront,afternoon,2025-03-10,naive model,1.0,18.20070226256087
+102,Commercial Core Waterfront,afternoon,2025-03-10,SDOT rule,5.5,8.830075238819614
+102,Commercial Core Waterfront,afternoon,2025-03-10,no change,6.0,8.125111908431473
+102,Commercial Core Waterfront,afternoon,2025-03-10,perfect info,8.0,5.794861095643095
+102,Commercial Core Waterfront,afternoon,2025-08-04,ours r=2,8.0,5.0941194631381626
+102,Commercial Core Waterfront,afternoon,2025-08-04,ours capped,8.0,5.0941194631381626
+102,Commercial Core Waterfront,afternoon,2025-08-04,point forecast,8.0,5.0941194631381626
+102,Commercial Core Waterfront,afternoon,2025-08-04,ours r=1,8.0,5.0941194631381626
+102,Commercial Core Waterfront,afternoon,2025-08-04,naive model,1.0,18.20327677700444
+102,Commercial Core Waterfront,afternoon,2025-08-04,SDOT rule,6.0,7.777379852701412
+102,Commercial Core Waterfront,afternoon,2025-08-04,no change,5.5,8.539778795290157
+102,Commercial Core Waterfront,afternoon,2025-08-04,perfect info,8.0,5.0941194631381626
+102,Commercial Core Waterfront,afternoon,2025-11-10,ours r=2,8.0,0.0
+102,Commercial Core Waterfront,afternoon,2025-11-10,ours capped,8.0,0.0
+102,Commercial Core Waterfront,afternoon,2025-11-10,point forecast,7.5,0.0800145810818876
+102,Commercial Core Waterfront,afternoon,2025-11-10,ours r=1,8.0,0.0
+102,Commercial Core Waterfront,afternoon,2025-11-10,naive model,1.0,14.807919752133563
+102,Commercial Core Waterfront,afternoon,2025-11-10,SDOT rule,6.5,0.5021475700980184
+102,Commercial Core Waterfront,afternoon,2025-11-10,no change,6.0,0.925066775566997
+102,Commercial Core Waterfront,afternoon,2025-11-10,perfect info,8.0,0.0
+102,Commercial Core Waterfront,evening,2024-10-15,ours r=2,6.5,1.5419509695794653
+102,Commercial Core Waterfront,evening,2024-10-15,ours capped,4.0,0.3965137646880988
+102,Commercial Core Waterfront,evening,2024-10-15,point forecast,2.5,0.9154542169982839
+102,Commercial Core Waterfront,evening,2024-10-15,ours r=1,2.5,0.9154542169982839
+102,Commercial Core Waterfront,evening,2024-10-15,naive model,1.0,5.996965228008626
+102,Commercial Core Waterfront,evening,2024-10-15,SDOT rule,3.5,0.38890045230537734
+102,Commercial Core Waterfront,evening,2024-10-15,no change,3.0,0.5714425434078731
+102,Commercial Core Waterfront,evening,2024-10-15,perfect info,3.5,0.38890045230537734
+102,Commercial Core Waterfront,evening,2025-03-10,ours r=2,8.0,0.028830889437157767
+102,Commercial Core Waterfront,evening,2025-03-10,ours capped,5.0,1.2051734079488494
+102,Commercial Core Waterfront,evening,2025-03-10,point forecast,8.0,0.028830889437157767
+102,Commercial Core Waterfront,evening,2025-03-10,ours r=1,8.0,0.028830889437157767
+102,Commercial Core Waterfront,evening,2025-03-10,naive model,1.0,12.368757445632074
+102,Commercial Core Waterfront,evening,2025-03-10,SDOT rule,3.0,4.633108484260491
+102,Commercial Core Waterfront,evening,2025-03-10,no change,3.5,3.5221870424181474
+102,Commercial Core Waterfront,evening,2025-03-10,perfect info,7.5,0.0029424327710252385
+102,Commercial Core Waterfront,evening,2025-08-04,ours r=2,8.0,1.0871246476492151
+102,Commercial Core Waterfront,evening,2025-08-04,ours capped,6.0,2.234989933542366
+102,Commercial Core Waterfront,evening,2025-08-04,point forecast,8.0,1.0871246476492151
+102,Commercial Core Waterfront,evening,2025-08-04,ours r=1,8.0,1.0871246476492151
+102,Commercial Core Waterfront,evening,2025-08-04,naive model,1.0,12.929736179450734
+102,Commercial Core Waterfront,evening,2025-08-04,SDOT rule,4.0,3.983817674789266
+102,Commercial Core Waterfront,evening,2025-08-04,no change,3.0,5.696956806553594
+102,Commercial Core Waterfront,evening,2025-08-04,perfect info,8.0,1.0871246476492151
+102,Commercial Core Waterfront,evening,2025-11-10,ours r=2,8.0,0.1799692134421836
+102,Commercial Core Waterfront,evening,2025-11-10,ours capped,7.0,0.0
+102,Commercial Core Waterfront,evening,2025-11-10,point forecast,3.0,2.69261555339029
+102,Commercial Core Waterfront,evening,2025-11-10,ours r=1,3.0,2.69261555339029
+102,Commercial Core Waterfront,evening,2025-11-10,naive model,1.0,10.871936967946937
+102,Commercial Core Waterfront,evening,2025-11-10,SDOT rule,4.0,1.3857756590222794
+102,Commercial Core Waterfront,evening,2025-11-10,no change,4.0,1.3857756590222794
+102,Commercial Core Waterfront,evening,2025-11-10,perfect info,6.5,0.0
+102,Commercial Core Waterfront,morning,2024-10-15,ours r=2,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2024-10-15,ours capped,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2024-10-15,point forecast,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2024-10-15,ours r=1,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2024-10-15,naive model,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2024-10-15,SDOT rule,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2024-10-15,no change,1.5,10.043969765335646
+102,Commercial Core Waterfront,morning,2024-10-15,perfect info,1.0,8.752605208852327
+102,Commercial Core Waterfront,morning,2025-03-10,ours r=2,1.5,1.10116416983273
+102,Commercial Core Waterfront,morning,2025-03-10,ours capped,1.5,1.10116416983273
+102,Commercial Core Waterfront,morning,2025-03-10,point forecast,1.0,0.45730995577308914
+102,Commercial Core Waterfront,morning,2025-03-10,ours r=1,1.0,0.45730995577308914
+102,Commercial Core Waterfront,morning,2025-03-10,naive model,1.0,0.45730995577308914
+102,Commercial Core Waterfront,morning,2025-03-10,SDOT rule,1.0,0.45730995577308914
+102,Commercial Core Waterfront,morning,2025-03-10,no change,1.0,0.45730995577308914
+102,Commercial Core Waterfront,morning,2025-03-10,perfect info,1.0,0.45730995577308914
+102,Commercial Core Waterfront,morning,2025-08-04,ours r=2,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,ours capped,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,point forecast,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,ours r=1,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,naive model,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,SDOT rule,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,no change,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-08-04,perfect info,1.0,2.409950952647492
+102,Commercial Core Waterfront,morning,2025-11-10,ours r=2,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,ours capped,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,point forecast,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,ours r=1,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,naive model,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,SDOT rule,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,no change,1.0,3.923548926276172
+102,Commercial Core Waterfront,morning,2025-11-10,perfect info,1.0,3.923548926276172
+102,First Hill,afternoon,2024-10-15,ours r=2,1.5,19.601113370436956
+102,First Hill,afternoon,2024-10-15,ours capped,1.5,19.601113370436956
+102,First Hill,afternoon,2024-10-15,point forecast,1.0,30.620837381849256
+102,First Hill,afternoon,2024-10-15,ours r=1,1.0,30.620837381849256
+102,First Hill,afternoon,2024-10-15,naive model,1.0,30.620837381849256
+102,First Hill,afternoon,2024-10-15,SDOT rule,1.0,30.620837381849256
+102,First Hill,afternoon,2024-10-15,no change,1.0,30.620837381849256
+102,First Hill,afternoon,2024-10-15,perfect info,4.5,6.181801859436214
+102,First Hill,afternoon,2025-03-10,ours r=2,1.5,19.5083734003828
+102,First Hill,afternoon,2025-03-10,ours capped,1.5,19.5083734003828
+102,First Hill,afternoon,2025-03-10,point forecast,1.0,32.98164399102973
+102,First Hill,afternoon,2025-03-10,ours r=1,1.0,32.98164399102973
+102,First Hill,afternoon,2025-03-10,naive model,1.0,32.98164399102973
+102,First Hill,afternoon,2025-03-10,SDOT rule,1.5,19.5083734003828
+102,First Hill,afternoon,2025-03-10,no change,1.0,32.98164399102973
+102,First Hill,afternoon,2025-03-10,perfect info,4.0,7.403427363639603
+102,First Hill,afternoon,2025-08-04,ours r=2,1.0,32.76482171478145
+102,First Hill,afternoon,2025-08-04,ours capped,1.0,32.76482171478145
+102,First Hill,afternoon,2025-08-04,point forecast,1.0,32.76482171478145
+102,First Hill,afternoon,2025-08-04,ours r=1,1.0,32.76482171478145
+102,First Hill,afternoon,2025-08-04,naive model,1.0,32.76482171478145
+102,First Hill,afternoon,2025-08-04,SDOT rule,2.0,7.675150285980344
+102,First Hill,afternoon,2025-08-04,no change,1.5,17.819339905699916
+102,First Hill,afternoon,2025-08-04,perfect info,3.0,0.08599940871284745
+102,First Hill,afternoon,2025-11-10,ours r=2,1.0,0.48776124275240323
+102,First Hill,afternoon,2025-11-10,ours capped,1.0,0.48776124275240323
+102,First Hill,afternoon,2025-11-10,point forecast,1.0,0.48776124275240323
+102,First Hill,afternoon,2025-11-10,ours r=1,1.0,0.48776124275240323
+102,First Hill,afternoon,2025-11-10,naive model,1.0,0.48776124275240323
+102,First Hill,afternoon,2025-11-10,SDOT rule,2.5,9.183424416503808
+102,First Hill,afternoon,2025-11-10,no change,2.0,4.823909283654654
+102,First Hill,afternoon,2025-11-10,perfect info,1.0,0.48776124275240323
+102,First Hill,evening,2024-10-15,ours r=2,1.5,5.388020151632265
+102,First Hill,evening,2024-10-15,ours capped,1.5,5.388020151632265
+102,First Hill,evening,2024-10-15,point forecast,1.0,10.87971939863447
+102,First Hill,evening,2024-10-15,ours r=1,1.0,10.87971939863447
+102,First Hill,evening,2024-10-15,naive model,1.0,10.87971939863447
+102,First Hill,evening,2024-10-15,SDOT rule,1.0,10.87971939863447
+102,First Hill,evening,2024-10-15,no change,1.0,10.87971939863447
+102,First Hill,evening,2024-10-15,perfect info,2.0,4.452994094464113
+102,First Hill,evening,2025-03-10,ours r=2,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,ours capped,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,point forecast,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,ours r=1,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,naive model,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,SDOT rule,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,no change,1.0,18.61215574259156
+102,First Hill,evening,2025-03-10,perfect info,3.5,14.26461265937257
+102,First Hill,evening,2025-08-04,ours r=2,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,ours capped,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,point forecast,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,ours r=1,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,naive model,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,SDOT rule,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,no change,1.0,0.12013134797892183
+102,First Hill,evening,2025-08-04,perfect info,1.0,0.12013134797892183
+102,First Hill,evening,2025-11-10,ours r=2,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,ours capped,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,point forecast,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,ours r=1,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,naive model,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,SDOT rule,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,no change,1.0,10.484031671525408
+102,First Hill,evening,2025-11-10,perfect info,1.0,10.484031671525408
+102,First Hill,morning,2024-10-15,ours r=2,2.0,2.475599704707586
+102,First Hill,morning,2024-10-15,ours capped,2.0,2.475599704707586
+102,First Hill,morning,2024-10-15,point forecast,1.5,4.066598943986711
+102,First Hill,morning,2024-10-15,ours r=1,1.5,4.066598943986711
+102,First Hill,morning,2024-10-15,naive model,1.0,10.439316383943394
+102,First Hill,morning,2024-10-15,SDOT rule,1.0,10.439316383943394
+102,First Hill,morning,2024-10-15,no change,1.0,10.439316383943394
+102,First Hill,morning,2024-10-15,perfect info,2.0,2.475599704707586
+102,First Hill,morning,2025-03-10,ours r=2,1.5,7.0607880799117115
+102,First Hill,morning,2025-03-10,ours capped,1.5,7.0607880799117115
+102,First Hill,morning,2025-03-10,point forecast,1.5,7.0607880799117115
+102,First Hill,morning,2025-03-10,ours r=1,1.0,10.618899248138115
+102,First Hill,morning,2025-03-10,naive model,1.0,10.618899248138115
+102,First Hill,morning,2025-03-10,SDOT rule,1.0,10.618899248138115
+102,First Hill,morning,2025-03-10,no change,1.0,10.618899248138115
+102,First Hill,morning,2025-03-10,perfect info,2.0,6.730850388125788
+102,First Hill,morning,2025-08-04,ours r=2,1.5,2.4174741788626544
+102,First Hill,morning,2025-08-04,ours capped,1.5,2.4174741788626544
+102,First Hill,morning,2025-08-04,point forecast,1.0,9.947361424029932
+102,First Hill,morning,2025-08-04,ours r=1,1.0,9.947361424029932
+102,First Hill,morning,2025-08-04,naive model,1.0,9.947361424029932
+102,First Hill,morning,2025-08-04,SDOT rule,1.0,9.947361424029932
+102,First Hill,morning,2025-08-04,no change,1.0,9.947361424029932
+102,First Hill,morning,2025-08-04,perfect info,2.0,2.3922793607148196
+102,First Hill,morning,2025-11-10,ours r=2,1.0,8.83824846138244
+102,First Hill,morning,2025-11-10,ours capped,1.0,8.83824846138244
+102,First Hill,morning,2025-11-10,point forecast,1.0,8.83824846138244
+102,First Hill,morning,2025-11-10,ours r=1,1.0,8.83824846138244
+102,First Hill,morning,2025-11-10,naive model,1.0,8.83824846138244
+102,First Hill,morning,2025-11-10,SDOT rule,1.5,16.061265409860805
+102,First Hill,morning,2025-11-10,no change,1.0,8.83824846138244
+102,First Hill,morning,2025-11-10,perfect info,1.0,8.83824846138244
+102,Pike-Pine,afternoon,2024-10-15,ours r=2,8.0,3.7252654074847777
+102,Pike-Pine,afternoon,2024-10-15,ours capped,6.5,1.7030052897647385
+102,Pike-Pine,afternoon,2024-10-15,point forecast,8.0,3.7252654074847777
+102,Pike-Pine,afternoon,2024-10-15,ours r=1,8.0,3.7252654074847777
+102,Pike-Pine,afternoon,2024-10-15,naive model,6.0,1.30063513510221
+102,Pike-Pine,afternoon,2024-10-15,SDOT rule,5.0,0.38930893813278594
+102,Pike-Pine,afternoon,2024-10-15,no change,5.5,0.8563395483861674
+102,Pike-Pine,afternoon,2024-10-15,perfect info,5.0,0.38930893813278594
+102,Pike-Pine,afternoon,2025-03-10,ours r=2,8.0,20.943412223526607
+102,Pike-Pine,afternoon,2025-03-10,ours capped,7.5,20.82488846965337
+102,Pike-Pine,afternoon,2025-03-10,point forecast,8.0,20.943412223526607
+102,Pike-Pine,afternoon,2025-03-10,ours r=1,5.5,20.862051080294766
+102,Pike-Pine,afternoon,2025-03-10,naive model,4.0,21.262511041039268
+102,Pike-Pine,afternoon,2025-03-10,SDOT rule,5.0,20.82481654641138
+102,Pike-Pine,afternoon,2025-03-10,no change,5.0,20.82481654641138
+102,Pike-Pine,afternoon,2025-03-10,perfect info,7.0,20.755689606537633
+102,Pike-Pine,afternoon,2025-08-04,ours r=2,5.5,17.35065136673428
+102,Pike-Pine,afternoon,2025-08-04,ours capped,6.5,17.439078911018303
+102,Pike-Pine,afternoon,2025-08-04,point forecast,5.0,17.240793927008834
+102,Pike-Pine,afternoon,2025-08-04,ours r=1,3.5,17.50985444627977
+102,Pike-Pine,afternoon,2025-08-04,naive model,2.0,21.966373979160583
+102,Pike-Pine,afternoon,2025-08-04,SDOT rule,5.0,17.240793927008834
+102,Pike-Pine,afternoon,2025-08-04,no change,5.0,17.240793927008834
+102,Pike-Pine,afternoon,2025-08-04,perfect info,4.0,17.221450117919403
+102,Pike-Pine,afternoon,2025-11-10,ours r=2,8.0,23.090545640807917
+102,Pike-Pine,afternoon,2025-11-10,ours capped,7.5,21.90945632566702
+102,Pike-Pine,afternoon,2025-11-10,point forecast,6.5,19.207400723774697
+102,Pike-Pine,afternoon,2025-11-10,ours r=1,5.5,15.910587883770747
+102,Pike-Pine,afternoon,2025-11-10,naive model,2.5,3.6529166069294448
+102,Pike-Pine,afternoon,2025-11-10,SDOT rule,4.5,11.75672151016927
+102,Pike-Pine,afternoon,2025-11-10,no change,5.0,13.963159654069123
+102,Pike-Pine,afternoon,2025-11-10,perfect info,2.0,3.5113482078345917
+102,Pike-Pine,evening,2024-10-15,ours r=2,5.5,12.331127370564927
+102,Pike-Pine,evening,2024-10-15,ours capped,3.5,21.810715048369374
+102,Pike-Pine,evening,2024-10-15,point forecast,3.5,21.810715048369374
+102,Pike-Pine,evening,2024-10-15,ours r=1,3.5,21.810715048369374
+102,Pike-Pine,evening,2024-10-15,naive model,1.5,41.652189356447856
+102,Pike-Pine,evening,2024-10-15,SDOT rule,2.5,29.359065597286637
+102,Pike-Pine,evening,2024-10-15,no change,2.5,29.359065597286637
+102,Pike-Pine,evening,2024-10-15,perfect info,8.0,6.671273842554675
+102,Pike-Pine,evening,2025-03-10,ours r=2,3.5,21.19360128750656
+102,Pike-Pine,evening,2025-03-10,ours capped,3.5,21.19360128750656
+102,Pike-Pine,evening,2025-03-10,point forecast,3.5,21.19360128750656
+102,Pike-Pine,evening,2025-03-10,ours r=1,2.0,25.998167068496276
+102,Pike-Pine,evening,2025-03-10,naive model,1.0,37.029504697021174
+102,Pike-Pine,evening,2025-03-10,SDOT rule,3.5,21.19360128750656
+102,Pike-Pine,evening,2025-03-10,no change,2.5,23.581316193893652
+102,Pike-Pine,evening,2025-03-10,perfect info,8.0,16.846342252528462
+102,Pike-Pine,evening,2025-08-04,ours r=2,2.0,11.334894367939254
+102,Pike-Pine,evening,2025-08-04,ours capped,2.5,11.70407686156905
+102,Pike-Pine,evening,2025-08-04,point forecast,1.5,11.378344265046062
+102,Pike-Pine,evening,2025-08-04,ours r=1,1.0,13.990668145161878
+102,Pike-Pine,evening,2025-08-04,naive model,1.0,13.990668145161878
+102,Pike-Pine,evening,2025-08-04,SDOT rule,4.0,14.794603897492129
+102,Pike-Pine,evening,2025-08-04,no change,3.5,13.570008253028236
+102,Pike-Pine,evening,2025-08-04,perfect info,2.0,11.334894367939254
+102,Pike-Pine,evening,2025-11-10,ours r=2,2.5,3.1211924017871833
+102,Pike-Pine,evening,2025-11-10,ours capped,2.5,3.1211924017871833
+102,Pike-Pine,evening,2025-11-10,point forecast,2.0,5.61521691585796
+102,Pike-Pine,evening,2025-11-10,ours r=1,1.5,11.046740455600693
+102,Pike-Pine,evening,2025-11-10,naive model,1.0,22.012368927252595
+102,Pike-Pine,evening,2025-11-10,SDOT rule,3.5,3.409954272958723
+102,Pike-Pine,evening,2025-11-10,no change,4.0,4.676739343786568
+102,Pike-Pine,evening,2025-11-10,perfect info,3.0,2.309358364623099
+102,Pike-Pine,morning,2024-10-15,ours r=2,8.0,16.181736574518425
+102,Pike-Pine,morning,2024-10-15,ours capped,7.5,18.216958068762462
+102,Pike-Pine,morning,2024-10-15,point forecast,8.0,16.181736574518425
+102,Pike-Pine,morning,2024-10-15,ours r=1,8.0,16.181736574518425
+102,Pike-Pine,morning,2024-10-15,naive model,8.0,16.181736574518425
+102,Pike-Pine,morning,2024-10-15,SDOT rule,7.0,20.603954662428357
+102,Pike-Pine,morning,2024-10-15,no change,6.5,23.211069834826283
+102,Pike-Pine,morning,2024-10-15,perfect info,8.0,16.181736574518425
+102,Pike-Pine,morning,2025-03-10,ours r=2,8.0,17.15435634834587
+102,Pike-Pine,morning,2025-03-10,ours capped,8.0,17.15435634834587
+102,Pike-Pine,morning,2025-03-10,point forecast,8.0,17.15435634834587
+102,Pike-Pine,morning,2025-03-10,ours r=1,8.0,17.15435634834587
+102,Pike-Pine,morning,2025-03-10,naive model,8.0,17.15435634834587
+102,Pike-Pine,morning,2025-03-10,SDOT rule,7.5,17.587159385455994
+102,Pike-Pine,morning,2025-03-10,no change,7.0,18.01502640542391
+102,Pike-Pine,morning,2025-03-10,perfect info,8.0,17.15435634834587
+102,Pike-Pine,morning,2025-08-04,ours r=2,8.0,12.328396036126781
+102,Pike-Pine,morning,2025-08-04,ours capped,8.0,12.328396036126781
+102,Pike-Pine,morning,2025-08-04,point forecast,8.0,12.328396036126781
+102,Pike-Pine,morning,2025-08-04,ours r=1,6.5,12.517073934622116
+102,Pike-Pine,morning,2025-08-04,naive model,2.5,21.62524900307454
+102,Pike-Pine,morning,2025-08-04,SDOT rule,8.0,12.328396036126781
+102,Pike-Pine,morning,2025-08-04,no change,7.5,12.259355670360423
+102,Pike-Pine,morning,2025-08-04,perfect info,7.0,12.237639871443164
+102,Pike-Pine,morning,2025-11-10,ours r=2,8.0,6.413511123464933
+102,Pike-Pine,morning,2025-11-10,ours capped,8.0,6.413511123464933
+102,Pike-Pine,morning,2025-11-10,point forecast,8.0,6.413511123464933
+102,Pike-Pine,morning,2025-11-10,ours r=1,8.0,6.413511123464933
+102,Pike-Pine,morning,2025-11-10,naive model,4.5,21.660121709779393
+102,Pike-Pine,morning,2025-11-10,SDOT rule,7.5,7.1823843613116365
+102,Pike-Pine,morning,2025-11-10,no change,8.0,6.413511123464933
+102,Pike-Pine,morning,2025-11-10,perfect info,8.0,6.413511123464933

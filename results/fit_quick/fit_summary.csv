@@ -1,0 +1,37 @@
+scenario,param,area,mean,sd,lo90,hi90,r_hat,ess
+headline,beta,Commercial Core,-0.132,0.0092,-0.1454,-0.1172,0.9822,114.1542
+headline,beta,Ballard,-0.0874,0.0124,-0.1051,-0.0658,0.9973,71.3006
+headline,beta,Pike-Pine,-0.1785,0.0141,-0.203,-0.1581,0.9947,66.4729
+headline,beta,Capitol Hill,-0.1332,0.011,-0.147,-0.1145,1.0099,55.3903
+headline,beta,First Hill,-0.0773,0.0206,-0.1131,-0.0479,0.9826,171.709
+headline,beta,Columbia City,-0.0706,0.013,-0.0901,-0.0526,0.9899,109.1895
+headline,beta0,all,-0.1085,0.0338,-0.1574,-0.0648,1.0428,54.3228
+headline,tau,all,0.0613,0.0295,0.025,0.1023,1.0206,84.2759
+headline,rho,Commercial Core,0.3507,0.0072,0.3404,0.3641,0.9833,94.8873
+headline,rho,Ballard,0.1502,0.0068,0.1389,0.1615,0.9824,107.0945
+headline,rho,Pike-Pine,0.2027,0.0056,0.194,0.212,0.9979,92.3804
+headline,rho,Capitol Hill,0.1946,0.0067,0.1849,0.2071,1.0022,60.4849
+headline,rho,First Hill,0.4301,0.005,0.4218,0.4381,1.0009,86.9294
+headline,rho,Columbia City,0.1312,0.0117,0.1146,0.1507,1.0181,68.0744
+headline,psi_pre,Commercial Core,1.0042,0.0183,0.9748,1.0308,0.9803,106.3692
+headline,psi_pre,Ballard,1.128,0.0222,1.0898,1.1604,0.987,88.997
+headline,psi_pre,Pike-Pine,0.9364,0.0197,0.9041,0.9625,0.9843,98.6043
+headline,psi_pre,Capitol Hill,0.8653,0.0266,0.8371,0.9192,0.9894,86.6765
+headline,psi_pre,First Hill,0.3574,0.0068,0.3471,0.3689,0.9908,90.7016
+headline,psi_pre,Columbia City,0.8267,0.0376,0.7493,0.8748,0.9991,76.4537
+headline,theta_post,Commercial Core,0.5611,0.0074,0.5478,0.5723,0.9899,100.5928
+headline,theta_post,Ballard,0.8249,0.0155,0.8008,0.853,0.9922,103.1597
+headline,theta_post,Pike-Pine,0.6425,0.0122,0.6268,0.6648,0.983,96.9814
+headline,theta_post,Capitol Hill,0.5998,0.017,0.5736,0.628,0.9919,107.7439
+headline,theta_post,First Hill,0.1753,0.0027,0.17,0.1788,1.0028,58.7978
+headline,theta_post,Columbia City,0.6181,0.0286,0.5672,0.6651,1.0059,70.6221
+headline,phi_d,all,40.6609,13.1456,21.0227,60.7803,1.0197,27.2179
+headline,phi_y,all,1.5247,0.0302,1.4773,1.5677,0.9992,82.0941
+naive,beta,Commercial Core,-0.0493,0.0065,-0.0571,-0.0375,0.9814,81.7324
+naive,beta,Ballard,-0.0761,0.0092,-0.0899,-0.0632,0.9992,224.3925
+naive,beta,Pike-Pine,-0.1283,0.0113,-0.1431,-0.1078,1.0158,61.8496
+naive,beta,Capitol Hill,-0.1072,0.0097,-0.1257,-0.0937,1.0006,223.3465
+naive,beta,First Hill,-0.023,0.016,-0.0561,-0.0049,0.9888,50.4625
+naive,beta,Columbia City,-0.0648,0.0103,-0.0803,-0.0469,1.0005,77.5127
+naive,beta0,all,-0.0646,0.0175,-0.0889,-0.0349,1.1694,11.5441
+naive,tau,all,0.0576,0.0254,0.0226,0.0956,1.2203,8.6022

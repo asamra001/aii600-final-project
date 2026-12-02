@@ -1,0 +1,9 @@
+method,level,n,mae_pp,bias_pp,coverage90,width_pp
+model: headline,week,2730,4.2371,-0.1912,0.9868,27.2266
+naive model,week,2730,4.2401,0.1186,0.9864,26.972
+last 8 weeks,week,2730,3.9775,-0.4795,,
+same week 2024,week,2730,3.9805,0.5258,,
+model: headline,rate period,240,3.3345,-0.4494,0.9917,20.0522
+naive model,rate period,240,3.3001,-0.117,0.9958,19.8548
+last 8 weeks,rate period,240,3.0175,-0.4062,,
+same week 2024,rate period,240,2.7765,0.4562,,

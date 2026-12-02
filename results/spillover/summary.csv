@@ -1,0 +1,4 @@
+effect,estimate,lo90,hi90
+own price,-0.159,-0.356,-0.063
+neighbours' price (spillover),0.099,-0.042,0.326
+fake neighbours' price (placebo),-0.05,-0.156,0.036

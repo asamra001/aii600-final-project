@@ -1,0 +1,17 @@
+zone,period,cycle,rate_now,assumed_paying_pct,best_at_assumed,to_8_if_paying_at_most_pct,raise_if_paying_below_pct,lower_if_paying_above_pct,to_1_if_paying_at_least_pct
+Ballard Core,afternoon,2025-11-10,6.0,82.5317,1.0,59.0,61.0,63.0,77.0
+Ballard Core,evening,2025-11-10,6.0,82.5317,1.5,68.0,69.0,71.0,86.0
+Ballard Edge,afternoon,2025-11-10,3.0,82.5317,1.0,52.0,59.0,61.0,68.0
+Ballard Edge,evening,2025-11-10,3.5,82.5317,1.0,57.0,62.0,64.0,73.0
+Capitol Hill North,evening,2025-11-10,4.0,56.3088,8.0,61.0,70.0,73.0,93.0
+Capitol Hill South,evening,2025-11-10,4.5,56.3088,3.0,45.0,50.0,53.0,69.0
+Columbia City,afternoon,2025-11-10,6.5,57.9091,1.0,45.0,46.0,47.0,56.0
+Columbia City,evening,2025-11-10,6.0,57.9091,2.5,51.0,52.0,53.0,63.0
+Commercial Core Retail,afternoon,2025-11-10,5.0,58.2546,8.0,58.0,61.0,63.0,76.0
+Commercial Core Retail,evening,2025-11-10,2.0,58.2546,1.5,46.0,54.0,57.0,60.0
+Commercial Core Waterfront,afternoon,2025-11-10,7.0,58.2546,8.0,77.0,78.0,80.0,
+Commercial Core Waterfront,evening,2025-11-10,5.5,58.2546,8.0,67.0,69.0,71.0,85.0
+First Hill,afternoon,2025-11-10,6.0,17.8914,5.5,17.0,17.0,18.0,23.0
+First Hill,evening,2025-11-10,5.5,17.8914,4.5,16.0,17.0,18.0,22.0
+First Hill,morning,2025-11-10,1.5,17.8914,1.0,13.0,16.0,18.0,18.0
+Pike-Pine,evening,2025-11-10,7.5,63.9232,5.5,58.0,58.0,60.0,91.0

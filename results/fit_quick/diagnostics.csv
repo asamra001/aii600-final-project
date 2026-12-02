@@ -1,0 +1,3 @@
+scenario,shift,max_rhat,min_ess,divergences,minutes
+headline,-0.15,1.083,9,0,0.8
+naive,None,2.728,1,0,0.1

@@ -1,0 +1,721 @@
+zone,period,cycle,r,rate
+Ballard Core,afternoon,2024-10-15,0.5,1.0
+Ballard Core,afternoon,2024-10-15,1.0,1.0
+Ballard Core,afternoon,2024-10-15,1.5,1.0
+Ballard Core,afternoon,2024-10-15,2.0,1.0
+Ballard Core,afternoon,2024-10-15,3.0,1.0
+Ballard Core,afternoon,2024-10-15,4.0,1.0
+Ballard Core,afternoon,2025-03-10,0.5,1.0
+Ballard Core,afternoon,2025-03-10,1.0,1.0
+Ballard Core,afternoon,2025-03-10,1.5,1.0
+Ballard Core,afternoon,2025-03-10,2.0,1.0
+Ballard Core,afternoon,2025-03-10,3.0,1.0
+Ballard Core,afternoon,2025-03-10,4.0,1.0
+Ballard Core,afternoon,2025-08-04,0.5,1.0
+Ballard Core,afternoon,2025-08-04,1.0,1.0
+Ballard Core,afternoon,2025-08-04,1.5,1.0
+Ballard Core,afternoon,2025-08-04,2.0,1.0
+Ballard Core,afternoon,2025-08-04,3.0,1.0
+Ballard Core,afternoon,2025-08-04,4.0,1.5
+Ballard Core,afternoon,2025-11-10,0.5,1.0
+Ballard Core,afternoon,2025-11-10,1.0,1.0
+Ballard Core,afternoon,2025-11-10,1.5,1.0
+Ballard Core,afternoon,2025-11-10,2.0,1.0
+Ballard Core,afternoon,2025-11-10,3.0,1.0
+Ballard Core,afternoon,2025-11-10,4.0,1.0
+Ballard Core,evening,2024-10-15,0.5,1.0
+Ballard Core,evening,2024-10-15,1.0,1.0
+Ballard Core,evening,2024-10-15,1.5,1.0
+Ballard Core,evening,2024-10-15,2.0,1.5
+Ballard Core,evening,2024-10-15,3.0,1.5
+Ballard Core,evening,2024-10-15,4.0,2.0
+Ballard Core,evening,2025-03-10,0.5,1.0
+Ballard Core,evening,2025-03-10,1.0,1.0
+Ballard Core,evening,2025-03-10,1.5,1.5
+Ballard Core,evening,2025-03-10,2.0,1.5
+Ballard Core,evening,2025-03-10,3.0,2.0
+Ballard Core,evening,2025-03-10,4.0,2.5
+Ballard Core,evening,2025-08-04,0.5,1.0
+Ballard Core,evening,2025-08-04,1.0,1.5
+Ballard Core,evening,2025-08-04,1.5,2.0
+Ballard Core,evening,2025-08-04,2.0,2.0
+Ballard Core,evening,2025-08-04,3.0,2.5
+Ballard Core,evening,2025-08-04,4.0,3.0
+Ballard Core,evening,2025-11-10,0.5,1.0
+Ballard Core,evening,2025-11-10,1.0,1.0
+Ballard Core,evening,2025-11-10,1.5,1.5
+Ballard Core,evening,2025-11-10,2.0,1.5
+Ballard Core,evening,2025-11-10,3.0,2.0
+Ballard Core,evening,2025-11-10,4.0,2.5
+Ballard Core,morning,2024-10-15,0.5,1.0
+Ballard Core,morning,2024-10-15,1.0,1.0
+Ballard Core,morning,2024-10-15,1.5,1.0
+Ballard Core,morning,2024-10-15,2.0,1.0
+Ballard Core,morning,2024-10-15,3.0,1.0
+Ballard Core,morning,2024-10-15,4.0,1.0
+Ballard Core,morning,2025-03-10,0.5,1.0
+Ballard Core,morning,2025-03-10,1.0,1.0
+Ballard Core,morning,2025-03-10,1.5,1.0
+Ballard Core,morning,2025-03-10,2.0,1.0
+Ballard Core,morning,2025-03-10,3.0,1.0
+Ballard Core,morning,2025-03-10,4.0,1.0
+Ballard Core,morning,2025-08-04,0.5,1.0
+Ballard Core,morning,2025-08-04,1.0,1.0
+Ballard Core,morning,2025-08-04,1.5,1.0
+Ballard Core,morning,2025-08-04,2.0,1.0
+Ballard Core,morning,2025-08-04,3.0,1.0
+Ballard Core,morning,2025-08-04,4.0,1.0
+Ballard Core,morning,2025-11-10,0.5,1.0
+Ballard Core,morning,2025-11-10,1.0,1.0
+Ballard Core,morning,2025-11-10,1.5,1.0
+Ballard Core,morning,2025-11-10,2.0,1.0
+Ballard Core,morning,2025-11-10,3.0,1.0
+Ballard Core,morning,2025-11-10,4.0,1.0
+Ballard Edge,afternoon,2024-10-15,0.5,1.0
+Ballard Edge,afternoon,2024-10-15,1.0,1.0
+Ballard Edge,afternoon,2024-10-15,1.5,1.0
+Ballard Edge,afternoon,2024-10-15,2.0,1.0
+Ballard Edge,afternoon,2024-10-15,3.0,1.0
+Ballard Edge,afternoon,2024-10-15,4.0,1.0
+Ballard Edge,afternoon,2025-03-10,0.5,1.0
+Ballard Edge,afternoon,2025-03-10,1.0,1.0
+Ballard Edge,afternoon,2025-03-10,1.5,1.0
+Ballard Edge,afternoon,2025-03-10,2.0,1.0
+Ballard Edge,afternoon,2025-03-10,3.0,1.0
+Ballard Edge,afternoon,2025-03-10,4.0,1.0
+Ballard Edge,afternoon,2025-08-04,0.5,1.0
+Ballard Edge,afternoon,2025-08-04,1.0,1.0
+Ballard Edge,afternoon,2025-08-04,1.5,1.0
+Ballard Edge,afternoon,2025-08-04,2.0,1.0
+Ballard Edge,afternoon,2025-08-04,3.0,1.0
+Ballard Edge,afternoon,2025-08-04,4.0,1.0
+Ballard Edge,afternoon,2025-11-10,0.5,1.0
+Ballard Edge,afternoon,2025-11-10,1.0,1.0
+Ballard Edge,afternoon,2025-11-10,1.5,1.0
+Ballard Edge,afternoon,2025-11-10,2.0,1.0
+Ballard Edge,afternoon,2025-11-10,3.0,1.0
+Ballard Edge,afternoon,2025-11-10,4.0,1.0
+Ballard Edge,evening,2024-10-15,0.5,1.0
+Ballard Edge,evening,2024-10-15,1.0,1.0
+Ballard Edge,evening,2024-10-15,1.5,1.0
+Ballard Edge,evening,2024-10-15,2.0,1.0
+Ballard Edge,evening,2024-10-15,3.0,1.0
+Ballard Edge,evening,2024-10-15,4.0,1.0
+Ballard Edge,evening,2025-03-10,0.5,1.0
+Ballard Edge,evening,2025-03-10,1.0,1.0
+Ballard Edge,evening,2025-03-10,1.5,1.0
+Ballard Edge,evening,2025-03-10,2.0,1.0
+Ballard Edge,evening,2025-03-10,3.0,1.0
+Ballard Edge,evening,2025-03-10,4.0,1.0
+Ballard Edge,evening,2025-08-04,0.5,1.0
+Ballard Edge,evening,2025-08-04,1.0,1.0
+Ballard Edge,evening,2025-08-04,1.5,1.0
+Ballard Edge,evening,2025-08-04,2.0,1.0
+Ballard Edge,evening,2025-08-04,3.0,1.0
+Ballard Edge,evening,2025-08-04,4.0,1.0
+Ballard Edge,evening,2025-11-10,0.5,1.0
+Ballard Edge,evening,2025-11-10,1.0,1.0
+Ballard Edge,evening,2025-11-10,1.5,1.0
+Ballard Edge,evening,2025-11-10,2.0,1.0
+Ballard Edge,evening,2025-11-10,3.0,1.0
+Ballard Edge,evening,2025-11-10,4.0,1.0
+Ballard Edge,morning,2024-10-15,0.5,1.0
+Ballard Edge,morning,2024-10-15,1.0,1.0
+Ballard Edge,morning,2024-10-15,1.5,1.0
+Ballard Edge,morning,2024-10-15,2.0,1.0
+Ballard Edge,morning,2024-10-15,3.0,1.0
+Ballard Edge,morning,2024-10-15,4.0,1.0
+Ballard Edge,morning,2025-03-10,0.5,1.0
+Ballard Edge,morning,2025-03-10,1.0,1.0
+Ballard Edge,morning,2025-03-10,1.5,1.0
+Ballard Edge,morning,2025-03-10,2.0,1.0
+Ballard Edge,morning,2025-03-10,3.0,1.0
+Ballard Edge,morning,2025-03-10,4.0,1.0
+Ballard Edge,morning,2025-08-04,0.5,1.0
+Ballard Edge,morning,2025-08-04,1.0,1.0
+Ballard Edge,morning,2025-08-04,1.5,1.0
+Ballard Edge,morning,2025-08-04,2.0,1.0
+Ballard Edge,morning,2025-08-04,3.0,1.0
+Ballard Edge,morning,2025-08-04,4.0,1.0
+Ballard Edge,morning,2025-11-10,0.5,1.0
+Ballard Edge,morning,2025-11-10,1.0,1.0
+Ballard Edge,morning,2025-11-10,1.5,1.0
+Ballard Edge,morning,2025-11-10,2.0,1.0
+Ballard Edge,morning,2025-11-10,3.0,1.0
+Ballard Edge,morning,2025-11-10,4.0,1.0
+Capitol Hill North,afternoon,2024-10-15,0.5,1.0
+Capitol Hill North,afternoon,2024-10-15,1.0,1.0
+Capitol Hill North,afternoon,2024-10-15,1.5,1.5
+Capitol Hill North,afternoon,2024-10-15,2.0,1.5
+Capitol Hill North,afternoon,2024-10-15,3.0,2.0
+Capitol Hill North,afternoon,2024-10-15,4.0,2.5
+Capitol Hill North,afternoon,2025-03-10,0.5,1.5
+Capitol Hill North,afternoon,2025-03-10,1.0,2.0
+Capitol Hill North,afternoon,2025-03-10,1.5,2.5
+Capitol Hill North,afternoon,2025-03-10,2.0,2.5
+Capitol Hill North,afternoon,2025-03-10,3.0,3.5
+Capitol Hill North,afternoon,2025-03-10,4.0,4.0
+Capitol Hill North,afternoon,2025-08-04,0.5,1.5
+Capitol Hill North,afternoon,2025-08-04,1.0,2.0
+Capitol Hill North,afternoon,2025-08-04,1.5,2.5
+Capitol Hill North,afternoon,2025-08-04,2.0,3.0
+Capitol Hill North,afternoon,2025-08-04,3.0,3.5
+Capitol Hill North,afternoon,2025-08-04,4.0,4.0
+Capitol Hill North,afternoon,2025-11-10,0.5,1.0
+Capitol Hill North,afternoon,2025-11-10,1.0,1.5
+Capitol Hill North,afternoon,2025-11-10,1.5,2.0
+Capitol Hill North,afternoon,2025-11-10,2.0,2.0
+Capitol Hill North,afternoon,2025-11-10,3.0,2.5
+Capitol Hill North,afternoon,2025-11-10,4.0,3.0
+Capitol Hill North,evening,2024-10-15,0.5,5.0
+Capitol Hill North,evening,2024-10-15,1.0,7.0
+Capitol Hill North,evening,2024-10-15,1.5,8.0
+Capitol Hill North,evening,2024-10-15,2.0,8.0
+Capitol Hill North,evening,2024-10-15,3.0,8.0
+Capitol Hill North,evening,2024-10-15,4.0,8.0
+Capitol Hill North,evening,2025-03-10,0.5,8.0
+Capitol Hill North,evening,2025-03-10,1.0,8.0
+Capitol Hill North,evening,2025-03-10,1.5,8.0
+Capitol Hill North,evening,2025-03-10,2.0,8.0
+Capitol Hill North,evening,2025-03-10,3.0,8.0
+Capitol Hill North,evening,2025-03-10,4.0,8.0
+Capitol Hill North,evening,2025-08-04,0.5,8.0
+Capitol Hill North,evening,2025-08-04,1.0,8.0
+Capitol Hill North,evening,2025-08-04,1.5,8.0
+Capitol Hill North,evening,2025-08-04,2.0,8.0
+Capitol Hill North,evening,2025-08-04,3.0,8.0
+Capitol Hill North,evening,2025-08-04,4.0,8.0
+Capitol Hill North,evening,2025-11-10,0.5,6.5
+Capitol Hill North,evening,2025-11-10,1.0,8.0
+Capitol Hill North,evening,2025-11-10,1.5,8.0
+Capitol Hill North,evening,2025-11-10,2.0,8.0
+Capitol Hill North,evening,2025-11-10,3.0,8.0
+Capitol Hill North,evening,2025-11-10,4.0,8.0
+Capitol Hill North,morning,2024-10-15,0.5,1.0
+Capitol Hill North,morning,2024-10-15,1.0,1.0
+Capitol Hill North,morning,2024-10-15,1.5,1.0
+Capitol Hill North,morning,2024-10-15,2.0,1.0
+Capitol Hill North,morning,2024-10-15,3.0,1.0
+Capitol Hill North,morning,2024-10-15,4.0,1.0
+Capitol Hill North,morning,2025-03-10,0.5,1.0
+Capitol Hill North,morning,2025-03-10,1.0,1.0
+Capitol Hill North,morning,2025-03-10,1.5,1.0
+Capitol Hill North,morning,2025-03-10,2.0,1.0
+Capitol Hill North,morning,2025-03-10,3.0,1.0
+Capitol Hill North,morning,2025-03-10,4.0,1.0
+Capitol Hill North,morning,2025-08-04,0.5,1.0
+Capitol Hill North,morning,2025-08-04,1.0,1.0
+Capitol Hill North,morning,2025-08-04,1.5,1.0
+Capitol Hill North,morning,2025-08-04,2.0,1.0
+Capitol Hill North,morning,2025-08-04,3.0,1.0
+Capitol Hill North,morning,2025-08-04,4.0,1.0
+Capitol Hill North,morning,2025-11-10,0.5,1.0
+Capitol Hill North,morning,2025-11-10,1.0,1.0
+Capitol Hill North,morning,2025-11-10,1.5,1.0
+Capitol Hill North,morning,2025-11-10,2.0,1.0
+Capitol Hill North,morning,2025-11-10,3.0,1.0
+Capitol Hill North,morning,2025-11-10,4.0,1.0
+Capitol Hill South,afternoon,2024-10-15,0.5,1.0
+Capitol Hill South,afternoon,2024-10-15,1.0,1.0
+Capitol Hill South,afternoon,2024-10-15,1.5,1.0
+Capitol Hill South,afternoon,2024-10-15,2.0,1.0
+Capitol Hill South,afternoon,2024-10-15,3.0,1.0
+Capitol Hill South,afternoon,2024-10-15,4.0,1.0
+Capitol Hill South,afternoon,2025-03-10,0.5,1.0
+Capitol Hill South,afternoon,2025-03-10,1.0,1.0
+Capitol Hill South,afternoon,2025-03-10,1.5,1.0
+Capitol Hill South,afternoon,2025-03-10,2.0,1.0
+Capitol Hill South,afternoon,2025-03-10,3.0,1.5
+Capitol Hill South,afternoon,2025-03-10,4.0,1.5
+Capitol Hill South,afternoon,2025-08-04,0.5,1.0
+Capitol Hill South,afternoon,2025-08-04,1.0,1.0
+Capitol Hill South,afternoon,2025-08-04,1.5,1.0
+Capitol Hill South,afternoon,2025-08-04,2.0,1.0
+Capitol Hill South,afternoon,2025-08-04,3.0,1.5
+Capitol Hill South,afternoon,2025-08-04,4.0,1.5
+Capitol Hill South,afternoon,2025-11-10,0.5,1.0
+Capitol Hill South,afternoon,2025-11-10,1.0,1.0
+Capitol Hill South,afternoon,2025-11-10,1.5,1.0
+Capitol Hill South,afternoon,2025-11-10,2.0,1.0
+Capitol Hill South,afternoon,2025-11-10,3.0,1.0
+Capitol Hill South,afternoon,2025-11-10,4.0,1.0
+Capitol Hill South,evening,2024-10-15,0.5,1.0
+Capitol Hill South,evening,2024-10-15,1.0,1.5
+Capitol Hill South,evening,2024-10-15,1.5,2.0
+Capitol Hill South,evening,2024-10-15,2.0,2.5
+Capitol Hill South,evening,2024-10-15,3.0,3.0
+Capitol Hill South,evening,2024-10-15,4.0,3.5
+Capitol Hill South,evening,2025-03-10,0.5,2.0
+Capitol Hill South,evening,2025-03-10,1.0,3.0
+Capitol Hill South,evening,2025-03-10,1.5,3.5
+Capitol Hill South,evening,2025-03-10,2.0,4.0
+Capitol Hill South,evening,2025-03-10,3.0,5.0
+Capitol Hill South,evening,2025-03-10,4.0,5.5
+Capitol Hill South,evening,2025-08-04,0.5,2.0
+Capitol Hill South,evening,2025-08-04,1.0,3.0
+Capitol Hill South,evening,2025-08-04,1.5,3.5
+Capitol Hill South,evening,2025-08-04,2.0,4.5
+Capitol Hill South,evening,2025-08-04,3.0,5.5
+Capitol Hill South,evening,2025-08-04,4.0,6.0
+Capitol Hill South,evening,2025-11-10,0.5,1.5
+Capitol Hill South,evening,2025-11-10,1.0,2.0
+Capitol Hill South,evening,2025-11-10,1.5,2.5
+Capitol Hill South,evening,2025-11-10,2.0,3.0
+Capitol Hill South,evening,2025-11-10,3.0,4.0
+Capitol Hill South,evening,2025-11-10,4.0,4.5
+Capitol Hill South,morning,2024-10-15,0.5,1.0
+Capitol Hill South,morning,2024-10-15,1.0,1.0
+Capitol Hill South,morning,2024-10-15,1.5,1.0
+Capitol Hill South,morning,2024-10-15,2.0,1.0
+Capitol Hill South,morning,2024-10-15,3.0,1.0
+Capitol Hill South,morning,2024-10-15,4.0,1.0
+Capitol Hill South,morning,2025-03-10,0.5,1.0
+Capitol Hill South,morning,2025-03-10,1.0,1.0
+Capitol Hill South,morning,2025-03-10,1.5,1.0
+Capitol Hill South,morning,2025-03-10,2.0,1.0
+Capitol Hill South,morning,2025-03-10,3.0,1.0
+Capitol Hill South,morning,2025-03-10,4.0,1.0
+Capitol Hill South,morning,2025-08-04,0.5,1.0
+Capitol Hill South,morning,2025-08-04,1.0,1.0
+Capitol Hill South,morning,2025-08-04,1.5,1.0
+Capitol Hill South,morning,2025-08-04,2.0,1.0
+Capitol Hill South,morning,2025-08-04,3.0,1.0
+Capitol Hill South,morning,2025-08-04,4.0,1.0
+Capitol Hill South,morning,2025-11-10,0.5,1.0
+Capitol Hill South,morning,2025-11-10,1.0,1.0
+Capitol Hill South,morning,2025-11-10,1.5,1.0
+Capitol Hill South,morning,2025-11-10,2.0,1.0
+Capitol Hill South,morning,2025-11-10,3.0,1.0
+Capitol Hill South,morning,2025-11-10,4.0,1.0
+Columbia City,afternoon,2024-10-15,0.5,1.0
+Columbia City,afternoon,2024-10-15,1.0,1.0
+Columbia City,afternoon,2024-10-15,1.5,1.0
+Columbia City,afternoon,2024-10-15,2.0,1.0
+Columbia City,afternoon,2024-10-15,3.0,1.5
+Columbia City,afternoon,2024-10-15,4.0,2.0
+Columbia City,afternoon,2025-03-10,0.5,1.0
+Columbia City,afternoon,2025-03-10,1.0,1.0
+Columbia City,afternoon,2025-03-10,1.5,1.5
+Columbia City,afternoon,2025-03-10,2.0,1.5
+Columbia City,afternoon,2025-03-10,3.0,2.5
+Columbia City,afternoon,2025-03-10,4.0,3.5
+Columbia City,afternoon,2025-08-04,0.5,1.0
+Columbia City,afternoon,2025-08-04,1.0,1.0
+Columbia City,afternoon,2025-08-04,1.5,1.0
+Columbia City,afternoon,2025-08-04,2.0,1.5
+Columbia City,afternoon,2025-08-04,3.0,2.0
+Columbia City,afternoon,2025-08-04,4.0,3.0
+Columbia City,afternoon,2025-11-10,0.5,1.0
+Columbia City,afternoon,2025-11-10,1.0,1.0
+Columbia City,afternoon,2025-11-10,1.5,1.0
+Columbia City,afternoon,2025-11-10,2.0,1.0
+Columbia City,afternoon,2025-11-10,3.0,1.5
+Columbia City,afternoon,2025-11-10,4.0,2.0
+Columbia City,evening,2024-10-15,0.5,1.0
+Columbia City,evening,2024-10-15,1.0,1.5
+Columbia City,evening,2024-10-15,1.5,2.0
+Columbia City,evening,2024-10-15,2.0,3.0
+Columbia City,evening,2024-10-15,3.0,4.0
+Columbia City,evening,2024-10-15,4.0,5.5
+Columbia City,evening,2025-03-10,0.5,1.0
+Columbia City,evening,2025-03-10,1.0,2.5
+Columbia City,evening,2025-03-10,1.5,3.5
+Columbia City,evening,2025-03-10,2.0,4.5
+Columbia City,evening,2025-03-10,3.0,7.0
+Columbia City,evening,2025-03-10,4.0,8.0
+Columbia City,evening,2025-08-04,0.5,1.0
+Columbia City,evening,2025-08-04,1.0,2.0
+Columbia City,evening,2025-08-04,1.5,3.0
+Columbia City,evening,2025-08-04,2.0,4.0
+Columbia City,evening,2025-08-04,3.0,5.5
+Columbia City,evening,2025-08-04,4.0,8.0
+Columbia City,evening,2025-11-10,0.5,1.0
+Columbia City,evening,2025-11-10,1.0,1.5
+Columbia City,evening,2025-11-10,1.5,2.0
+Columbia City,evening,2025-11-10,2.0,2.5
+Columbia City,evening,2025-11-10,3.0,3.5
+Columbia City,evening,2025-11-10,4.0,4.5
+Columbia City,morning,2024-10-15,0.5,1.0
+Columbia City,morning,2024-10-15,1.0,1.0
+Columbia City,morning,2024-10-15,1.5,1.0
+Columbia City,morning,2024-10-15,2.0,1.0
+Columbia City,morning,2024-10-15,3.0,1.0
+Columbia City,morning,2024-10-15,4.0,1.0
+Columbia City,morning,2025-03-10,0.5,1.0
+Columbia City,morning,2025-03-10,1.0,1.0
+Columbia City,morning,2025-03-10,1.5,1.0
+Columbia City,morning,2025-03-10,2.0,1.0
+Columbia City,morning,2025-03-10,3.0,1.0
+Columbia City,morning,2025-03-10,4.0,1.0
+Columbia City,morning,2025-08-04,0.5,1.0
+Columbia City,morning,2025-08-04,1.0,1.0
+Columbia City,morning,2025-08-04,1.5,1.0
+Columbia City,morning,2025-08-04,2.0,1.0
+Columbia City,morning,2025-08-04,3.0,1.0
+Columbia City,morning,2025-08-04,4.0,1.0
+Columbia City,morning,2025-11-10,0.5,1.0
+Columbia City,morning,2025-11-10,1.0,1.0
+Columbia City,morning,2025-11-10,1.5,1.0
+Columbia City,morning,2025-11-10,2.0,1.0
+Columbia City,morning,2025-11-10,3.0,1.0
+Columbia City,morning,2025-11-10,4.0,1.0
+Commercial Core Financial,afternoon,2024-10-15,0.5,1.0
+Commercial Core Financial,afternoon,2024-10-15,1.0,1.0
+Commercial Core Financial,afternoon,2024-10-15,1.5,1.0
+Commercial Core Financial,afternoon,2024-10-15,2.0,1.0
+Commercial Core Financial,afternoon,2024-10-15,3.0,1.0
+Commercial Core Financial,afternoon,2024-10-15,4.0,1.0
+Commercial Core Financial,afternoon,2025-03-10,0.5,1.0
+Commercial Core Financial,afternoon,2025-03-10,1.0,1.0
+Commercial Core Financial,afternoon,2025-03-10,1.5,1.0
+Commercial Core Financial,afternoon,2025-03-10,2.0,1.0
+Commercial Core Financial,afternoon,2025-03-10,3.0,1.0
+Commercial Core Financial,afternoon,2025-03-10,4.0,1.0
+Commercial Core Financial,afternoon,2025-08-04,0.5,1.0
+Commercial Core Financial,afternoon,2025-08-04,1.0,1.0
+Commercial Core Financial,afternoon,2025-08-04,1.5,1.0
+Commercial Core Financial,afternoon,2025-08-04,2.0,1.0
+Commercial Core Financial,afternoon,2025-08-04,3.0,1.0
+Commercial Core Financial,afternoon,2025-08-04,4.0,1.0
+Commercial Core Financial,afternoon,2025-11-10,0.5,1.0
+Commercial Core Financial,afternoon,2025-11-10,1.0,1.0
+Commercial Core Financial,afternoon,2025-11-10,1.5,1.0
+Commercial Core Financial,afternoon,2025-11-10,2.0,1.0
+Commercial Core Financial,afternoon,2025-11-10,3.0,1.0
+Commercial Core Financial,afternoon,2025-11-10,4.0,1.0
+Commercial Core Financial,evening,2024-10-15,0.5,1.0
+Commercial Core Financial,evening,2024-10-15,1.0,1.0
+Commercial Core Financial,evening,2024-10-15,1.5,1.0
+Commercial Core Financial,evening,2024-10-15,2.0,1.0
+Commercial Core Financial,evening,2024-10-15,3.0,1.0
+Commercial Core Financial,evening,2024-10-15,4.0,1.0
+Commercial Core Financial,evening,2025-03-10,0.5,1.0
+Commercial Core Financial,evening,2025-03-10,1.0,1.0
+Commercial Core Financial,evening,2025-03-10,1.5,1.0
+Commercial Core Financial,evening,2025-03-10,2.0,1.0
+Commercial Core Financial,evening,2025-03-10,3.0,1.0
+Commercial Core Financial,evening,2025-03-10,4.0,1.0
+Commercial Core Financial,evening,2025-08-04,0.5,1.0
+Commercial Core Financial,evening,2025-08-04,1.0,1.0
+Commercial Core Financial,evening,2025-08-04,1.5,1.0
+Commercial Core Financial,evening,2025-08-04,2.0,1.0
+Commercial Core Financial,evening,2025-08-04,3.0,1.0
+Commercial Core Financial,evening,2025-08-04,4.0,1.0
+Commercial Core Financial,evening,2025-11-10,0.5,1.0
+Commercial Core Financial,evening,2025-11-10,1.0,1.0
+Commercial Core Financial,evening,2025-11-10,1.5,1.0
+Commercial Core Financial,evening,2025-11-10,2.0,1.0
+Commercial Core Financial,evening,2025-11-10,3.0,1.0
+Commercial Core Financial,evening,2025-11-10,4.0,1.0
+Commercial Core Financial,morning,2024-10-15,0.5,1.0
+Commercial Core Financial,morning,2024-10-15,1.0,1.0
+Commercial Core Financial,morning,2024-10-15,1.5,1.0
+Commercial Core Financial,morning,2024-10-15,2.0,1.0
+Commercial Core Financial,morning,2024-10-15,3.0,1.0
+Commercial Core Financial,morning,2024-10-15,4.0,1.0
+Commercial Core Financial,morning,2025-03-10,0.5,1.0
+Commercial Core Financial,morning,2025-03-10,1.0,1.0
+Commercial Core Financial,morning,2025-03-10,1.5,1.0
+Commercial Core Financial,morning,2025-03-10,2.0,1.0
+Commercial Core Financial,morning,2025-03-10,3.0,1.0
+Commercial Core Financial,morning,2025-03-10,4.0,1.0
+Commercial Core Financial,morning,2025-08-04,0.5,1.0
+Commercial Core Financial,morning,2025-08-04,1.0,1.0
+Commercial Core Financial,morning,2025-08-04,1.5,1.0
+Commercial Core Financial,morning,2025-08-04,2.0,1.0
+Commercial Core Financial,morning,2025-08-04,3.0,1.0
+Commercial Core Financial,morning,2025-08-04,4.0,1.0
+Commercial Core Financial,morning,2025-11-10,0.5,1.0
+Commercial Core Financial,morning,2025-11-10,1.0,1.0
+Commercial Core Financial,morning,2025-11-10,1.5,1.0
+Commercial Core Financial,morning,2025-11-10,2.0,1.0
+Commercial Core Financial,morning,2025-11-10,3.0,1.0
+Commercial Core Financial,morning,2025-11-10,4.0,1.0
+Commercial Core Retail,afternoon,2024-10-15,0.5,3.0
+Commercial Core Retail,afternoon,2024-10-15,1.0,5.0
+Commercial Core Retail,afternoon,2024-10-15,1.5,6.5
+Commercial Core Retail,afternoon,2024-10-15,2.0,8.0
+Commercial Core Retail,afternoon,2024-10-15,3.0,8.0
+Commercial Core Retail,afternoon,2024-10-15,4.0,8.0
+Commercial Core Retail,afternoon,2025-03-10,0.5,6.0
+Commercial Core Retail,afternoon,2025-03-10,1.0,8.0
+Commercial Core Retail,afternoon,2025-03-10,1.5,8.0
+Commercial Core Retail,afternoon,2025-03-10,2.0,8.0
+Commercial Core Retail,afternoon,2025-03-10,3.0,8.0
+Commercial Core Retail,afternoon,2025-03-10,4.0,8.0
+Commercial Core Retail,afternoon,2025-08-04,0.5,5.0
+Commercial Core Retail,afternoon,2025-08-04,1.0,8.0
+Commercial Core Retail,afternoon,2025-08-04,1.5,8.0
+Commercial Core Retail,afternoon,2025-08-04,2.0,8.0
+Commercial Core Retail,afternoon,2025-08-04,3.0,8.0
+Commercial Core Retail,afternoon,2025-08-04,4.0,8.0
+Commercial Core Retail,afternoon,2025-11-10,0.5,3.0
+Commercial Core Retail,afternoon,2025-11-10,1.0,5.0
+Commercial Core Retail,afternoon,2025-11-10,1.5,6.5
+Commercial Core Retail,afternoon,2025-11-10,2.0,8.0
+Commercial Core Retail,afternoon,2025-11-10,3.0,8.0
+Commercial Core Retail,afternoon,2025-11-10,4.0,8.0
+Commercial Core Retail,evening,2024-10-15,0.5,1.0
+Commercial Core Retail,evening,2024-10-15,1.0,1.0
+Commercial Core Retail,evening,2024-10-15,1.5,1.0
+Commercial Core Retail,evening,2024-10-15,2.0,1.5
+Commercial Core Retail,evening,2024-10-15,3.0,3.0
+Commercial Core Retail,evening,2024-10-15,4.0,4.5
+Commercial Core Retail,evening,2025-03-10,0.5,1.0
+Commercial Core Retail,evening,2025-03-10,1.0,1.5
+Commercial Core Retail,evening,2025-03-10,1.5,2.5
+Commercial Core Retail,evening,2025-03-10,2.0,4.0
+Commercial Core Retail,evening,2025-03-10,3.0,7.0
+Commercial Core Retail,evening,2025-03-10,4.0,8.0
+Commercial Core Retail,evening,2025-08-04,0.5,1.0
+Commercial Core Retail,evening,2025-08-04,1.0,1.5
+Commercial Core Retail,evening,2025-08-04,1.5,2.0
+Commercial Core Retail,evening,2025-08-04,2.0,2.5
+Commercial Core Retail,evening,2025-08-04,3.0,4.5
+Commercial Core Retail,evening,2025-08-04,4.0,7.0
+Commercial Core Retail,evening,2025-11-10,0.5,1.0
+Commercial Core Retail,evening,2025-11-10,1.0,1.0
+Commercial Core Retail,evening,2025-11-10,1.5,1.0
+Commercial Core Retail,evening,2025-11-10,2.0,1.5
+Commercial Core Retail,evening,2025-11-10,3.0,2.0
+Commercial Core Retail,evening,2025-11-10,4.0,3.0
+Commercial Core Retail,morning,2024-10-15,0.5,1.0
+Commercial Core Retail,morning,2024-10-15,1.0,1.0
+Commercial Core Retail,morning,2024-10-15,1.5,1.0
+Commercial Core Retail,morning,2024-10-15,2.0,1.0
+Commercial Core Retail,morning,2024-10-15,3.0,1.0
+Commercial Core Retail,morning,2024-10-15,4.0,1.0
+Commercial Core Retail,morning,2025-03-10,0.5,1.0
+Commercial Core Retail,morning,2025-03-10,1.0,1.0
+Commercial Core Retail,morning,2025-03-10,1.5,1.0
+Commercial Core Retail,morning,2025-03-10,2.0,1.0
+Commercial Core Retail,morning,2025-03-10,3.0,1.0
+Commercial Core Retail,morning,2025-03-10,4.0,1.0
+Commercial Core Retail,morning,2025-08-04,0.5,1.0
+Commercial Core Retail,morning,2025-08-04,1.0,1.0
+Commercial Core Retail,morning,2025-08-04,1.5,1.0
+Commercial Core Retail,morning,2025-08-04,2.0,1.0
+Commercial Core Retail,morning,2025-08-04,3.0,1.0
+Commercial Core Retail,morning,2025-08-04,4.0,1.0
+Commercial Core Retail,morning,2025-11-10,0.5,1.0
+Commercial Core Retail,morning,2025-11-10,1.0,1.0
+Commercial Core Retail,morning,2025-11-10,1.5,1.0
+Commercial Core Retail,morning,2025-11-10,2.0,1.0
+Commercial Core Retail,morning,2025-11-10,3.0,1.0
+Commercial Core Retail,morning,2025-11-10,4.0,1.0
+Commercial Core Waterfront,afternoon,2024-10-15,0.5,8.0
+Commercial Core Waterfront,afternoon,2024-10-15,1.0,8.0
+Commercial Core Waterfront,afternoon,2024-10-15,1.5,8.0
+Commercial Core Waterfront,afternoon,2024-10-15,2.0,8.0
+Commercial Core Waterfront,afternoon,2024-10-15,3.0,8.0
+Commercial Core Waterfront,afternoon,2024-10-15,4.0,8.0
+Commercial Core Waterfront,afternoon,2025-03-10,0.5,8.0
+Commercial Core Waterfront,afternoon,2025-03-10,1.0,8.0
+Commercial Core Waterfront,afternoon,2025-03-10,1.5,8.0
+Commercial Core Waterfront,afternoon,2025-03-10,2.0,8.0
+Commercial Core Waterfront,afternoon,2025-03-10,3.0,8.0
+Commercial Core Waterfront,afternoon,2025-03-10,4.0,8.0
+Commercial Core Waterfront,afternoon,2025-08-04,0.5,8.0
+Commercial Core Waterfront,afternoon,2025-08-04,1.0,8.0
+Commercial Core Waterfront,afternoon,2025-08-04,1.5,8.0
+Commercial Core Waterfront,afternoon,2025-08-04,2.0,8.0
+Commercial Core Waterfront,afternoon,2025-08-04,3.0,8.0
+Commercial Core Waterfront,afternoon,2025-08-04,4.0,8.0
+Commercial Core Waterfront,afternoon,2025-11-10,0.5,8.0
+Commercial Core Waterfront,afternoon,2025-11-10,1.0,8.0
+Commercial Core Waterfront,afternoon,2025-11-10,1.5,8.0
+Commercial Core Waterfront,afternoon,2025-11-10,2.0,8.0
+Commercial Core Waterfront,afternoon,2025-11-10,3.0,8.0
+Commercial Core Waterfront,afternoon,2025-11-10,4.0,8.0
+Commercial Core Waterfront,evening,2024-10-15,0.5,6.5
+Commercial Core Waterfront,evening,2024-10-15,1.0,8.0
+Commercial Core Waterfront,evening,2024-10-15,1.5,8.0
+Commercial Core Waterfront,evening,2024-10-15,2.0,8.0
+Commercial Core Waterfront,evening,2024-10-15,3.0,8.0
+Commercial Core Waterfront,evening,2024-10-15,4.0,8.0
+Commercial Core Waterfront,evening,2025-03-10,0.5,8.0
+Commercial Core Waterfront,evening,2025-03-10,1.0,8.0
+Commercial Core Waterfront,evening,2025-03-10,1.5,8.0
+Commercial Core Waterfront,evening,2025-03-10,2.0,8.0
+Commercial Core Waterfront,evening,2025-03-10,3.0,8.0
+Commercial Core Waterfront,evening,2025-03-10,4.0,8.0
+Commercial Core Waterfront,evening,2025-08-04,0.5,8.0
+Commercial Core Waterfront,evening,2025-08-04,1.0,8.0
+Commercial Core Waterfront,evening,2025-08-04,1.5,8.0
+Commercial Core Waterfront,evening,2025-08-04,2.0,8.0
+Commercial Core Waterfront,evening,2025-08-04,3.0,8.0
+Commercial Core Waterfront,evening,2025-08-04,4.0,8.0
+Commercial Core Waterfront,evening,2025-11-10,0.5,7.0
+Commercial Core Waterfront,evening,2025-11-10,1.0,8.0
+Commercial Core Waterfront,evening,2025-11-10,1.5,8.0
+Commercial Core Waterfront,evening,2025-11-10,2.0,8.0
+Commercial Core Waterfront,evening,2025-11-10,3.0,8.0
+Commercial Core Waterfront,evening,2025-11-10,4.0,8.0
+Commercial Core Waterfront,morning,2024-10-15,0.5,1.0
+Commercial Core Waterfront,morning,2024-10-15,1.0,1.0
+Commercial Core Waterfront,morning,2024-10-15,1.5,1.0
+Commercial Core Waterfront,morning,2024-10-15,2.0,1.0
+Commercial Core Waterfront,morning,2024-10-15,3.0,1.0
+Commercial Core Waterfront,morning,2024-10-15,4.0,1.0
+Commercial Core Waterfront,morning,2025-03-10,0.5,1.0
+Commercial Core Waterfront,morning,2025-03-10,1.0,1.0
+Commercial Core Waterfront,morning,2025-03-10,1.5,1.0
+Commercial Core Waterfront,morning,2025-03-10,2.0,1.0
+Commercial Core Waterfront,morning,2025-03-10,3.0,1.0
+Commercial Core Waterfront,morning,2025-03-10,4.0,1.0
+Commercial Core Waterfront,morning,2025-08-04,0.5,1.0
+Commercial Core Waterfront,morning,2025-08-04,1.0,1.0
+Commercial Core Waterfront,morning,2025-08-04,1.5,1.0
+Commercial Core Waterfront,morning,2025-08-04,2.0,1.0
+Commercial Core Waterfront,morning,2025-08-04,3.0,1.0
+Commercial Core Waterfront,morning,2025-08-04,4.0,1.0
+Commercial Core Waterfront,morning,2025-11-10,0.5,1.0
+Commercial Core Waterfront,morning,2025-11-10,1.0,1.0
+Commercial Core Waterfront,morning,2025-11-10,1.5,1.0
+Commercial Core Waterfront,morning,2025-11-10,2.0,1.0
+Commercial Core Waterfront,morning,2025-11-10,3.0,1.0
+Commercial Core Waterfront,morning,2025-11-10,4.0,1.0
+First Hill,afternoon,2024-10-15,0.5,2.5
+First Hill,afternoon,2024-10-15,1.0,4.0
+First Hill,afternoon,2024-10-15,1.5,5.0
+First Hill,afternoon,2024-10-15,2.0,6.0
+First Hill,afternoon,2024-10-15,3.0,8.0
+First Hill,afternoon,2024-10-15,4.0,8.0
+First Hill,afternoon,2025-03-10,0.5,5.0
+First Hill,afternoon,2025-03-10,1.0,8.0
+First Hill,afternoon,2025-03-10,1.5,8.0
+First Hill,afternoon,2025-03-10,2.0,8.0
+First Hill,afternoon,2025-03-10,3.0,8.0
+First Hill,afternoon,2025-03-10,4.0,8.0
+First Hill,afternoon,2025-08-04,0.5,4.5
+First Hill,afternoon,2025-08-04,1.0,7.0
+First Hill,afternoon,2025-08-04,1.5,8.0
+First Hill,afternoon,2025-08-04,2.0,8.0
+First Hill,afternoon,2025-08-04,3.0,8.0
+First Hill,afternoon,2025-08-04,4.0,8.0
+First Hill,afternoon,2025-11-10,0.5,2.0
+First Hill,afternoon,2025-11-10,1.0,3.5
+First Hill,afternoon,2025-11-10,1.5,4.5
+First Hill,afternoon,2025-11-10,2.0,5.5
+First Hill,afternoon,2025-11-10,3.0,7.0
+First Hill,afternoon,2025-11-10,4.0,8.0
+First Hill,evening,2024-10-15,0.5,1.5
+First Hill,evening,2024-10-15,1.0,3.0
+First Hill,evening,2024-10-15,1.5,4.5
+First Hill,evening,2024-10-15,2.0,5.5
+First Hill,evening,2024-10-15,3.0,8.0
+First Hill,evening,2024-10-15,4.0,8.0
+First Hill,evening,2025-03-10,0.5,4.0
+First Hill,evening,2025-03-10,1.0,7.0
+First Hill,evening,2025-03-10,1.5,8.0
+First Hill,evening,2025-03-10,2.0,8.0
+First Hill,evening,2025-03-10,3.0,8.0
+First Hill,evening,2025-03-10,4.0,8.0
+First Hill,evening,2025-08-04,0.5,3.0
+First Hill,evening,2025-08-04,1.0,5.5
+First Hill,evening,2025-08-04,1.5,8.0
+First Hill,evening,2025-08-04,2.0,8.0
+First Hill,evening,2025-08-04,3.0,8.0
+First Hill,evening,2025-08-04,4.0,8.0
+First Hill,evening,2025-11-10,0.5,1.5
+First Hill,evening,2025-11-10,1.0,2.5
+First Hill,evening,2025-11-10,1.5,3.5
+First Hill,evening,2025-11-10,2.0,4.5
+First Hill,evening,2025-11-10,3.0,6.5
+First Hill,evening,2025-11-10,4.0,8.0
+First Hill,morning,2024-10-15,0.5,1.0
+First Hill,morning,2024-10-15,1.0,1.0
+First Hill,morning,2024-10-15,1.5,1.0
+First Hill,morning,2024-10-15,2.0,1.0
+First Hill,morning,2024-10-15,3.0,1.5
+First Hill,morning,2024-10-15,4.0,2.0
+First Hill,morning,2025-03-10,0.5,1.0
+First Hill,morning,2025-03-10,1.0,1.5
+First Hill,morning,2025-03-10,1.5,2.0
+First Hill,morning,2025-03-10,2.0,2.5
+First Hill,morning,2025-03-10,3.0,3.5
+First Hill,morning,2025-03-10,4.0,4.5
+First Hill,morning,2025-08-04,0.5,1.0
+First Hill,morning,2025-08-04,1.0,1.0
+First Hill,morning,2025-08-04,1.5,1.5
+First Hill,morning,2025-08-04,2.0,2.0
+First Hill,morning,2025-08-04,3.0,3.0
+First Hill,morning,2025-08-04,4.0,3.5
+First Hill,morning,2025-11-10,0.5,1.0
+First Hill,morning,2025-11-10,1.0,1.0
+First Hill,morning,2025-11-10,1.5,1.0
+First Hill,morning,2025-11-10,2.0,1.0
+First Hill,morning,2025-11-10,3.0,1.5
+First Hill,morning,2025-11-10,4.0,1.5
+Pike-Pine,afternoon,2024-10-15,0.5,1.0
+Pike-Pine,afternoon,2024-10-15,1.0,1.0
+Pike-Pine,afternoon,2024-10-15,1.5,1.0
+Pike-Pine,afternoon,2024-10-15,2.0,1.0
+Pike-Pine,afternoon,2024-10-15,3.0,1.0
+Pike-Pine,afternoon,2024-10-15,4.0,1.0
+Pike-Pine,afternoon,2025-03-10,0.5,1.0
+Pike-Pine,afternoon,2025-03-10,1.0,1.0
+Pike-Pine,afternoon,2025-03-10,1.5,1.0
+Pike-Pine,afternoon,2025-03-10,2.0,1.0
+Pike-Pine,afternoon,2025-03-10,3.0,1.0
+Pike-Pine,afternoon,2025-03-10,4.0,1.5
+Pike-Pine,afternoon,2025-08-04,0.5,1.0
+Pike-Pine,afternoon,2025-08-04,1.0,1.0
+Pike-Pine,afternoon,2025-08-04,1.5,1.0
+Pike-Pine,afternoon,2025-08-04,2.0,1.0
+Pike-Pine,afternoon,2025-08-04,3.0,1.0
+Pike-Pine,afternoon,2025-08-04,4.0,1.5
+Pike-Pine,afternoon,2025-11-10,0.5,1.0
+Pike-Pine,afternoon,2025-11-10,1.0,1.0
+Pike-Pine,afternoon,2025-11-10,1.5,1.0
+Pike-Pine,afternoon,2025-11-10,2.0,1.0
+Pike-Pine,afternoon,2025-11-10,3.0,1.0
+Pike-Pine,afternoon,2025-11-10,4.0,1.0
+Pike-Pine,evening,2024-10-15,0.5,3.0
+Pike-Pine,evening,2024-10-15,1.0,4.0
+Pike-Pine,evening,2024-10-15,1.5,4.5
+Pike-Pine,evening,2024-10-15,2.0,5.0
+Pike-Pine,evening,2024-10-15,3.0,6.0
+Pike-Pine,evening,2024-10-15,4.0,6.5
+Pike-Pine,evening,2025-03-10,0.5,4.0
+Pike-Pine,evening,2025-03-10,1.0,5.0
+Pike-Pine,evening,2025-03-10,1.5,6.0
+Pike-Pine,evening,2025-03-10,2.0,6.5
+Pike-Pine,evening,2025-03-10,3.0,7.5
+Pike-Pine,evening,2025-03-10,4.0,8.0
+Pike-Pine,evening,2025-08-04,0.5,3.5
+Pike-Pine,evening,2025-08-04,1.0,4.5
+Pike-Pine,evening,2025-08-04,1.5,5.0
+Pike-Pine,evening,2025-08-04,2.0,6.0
+Pike-Pine,evening,2025-08-04,3.0,6.5
+Pike-Pine,evening,2025-08-04,4.0,7.5
+Pike-Pine,evening,2025-11-10,0.5,3.5
+Pike-Pine,evening,2025-11-10,1.0,4.0
+Pike-Pine,evening,2025-11-10,1.5,5.0
+Pike-Pine,evening,2025-11-10,2.0,5.5
+Pike-Pine,evening,2025-11-10,3.0,6.0
+Pike-Pine,evening,2025-11-10,4.0,7.0
+Pike-Pine,morning,2024-10-15,0.5,1.0
+Pike-Pine,morning,2024-10-15,1.0,1.0
+Pike-Pine,morning,2024-10-15,1.5,1.0
+Pike-Pine,morning,2024-10-15,2.0,1.0
+Pike-Pine,morning,2024-10-15,3.0,1.0
+Pike-Pine,morning,2024-10-15,4.0,1.0
+Pike-Pine,morning,2025-03-10,0.5,1.0
+Pike-Pine,morning,2025-03-10,1.0,1.0
+Pike-Pine,morning,2025-03-10,1.5,1.0
+Pike-Pine,morning,2025-03-10,2.0,1.0
+Pike-Pine,morning,2025-03-10,3.0,1.0
+Pike-Pine,morning,2025-03-10,4.0,1.0
+Pike-Pine,morning,2025-08-04,0.5,1.0
+Pike-Pine,morning,2025-08-04,1.0,1.0
+Pike-Pine,morning,2025-08-04,1.5,1.0
+Pike-Pine,morning,2025-08-04,2.0,1.0
+Pike-Pine,morning,2025-08-04,3.0,1.0
+Pike-Pine,morning,2025-08-04,4.0,1.0
+Pike-Pine,morning,2025-11-10,0.5,1.0
+Pike-Pine,morning,2025-11-10,1.0,1.0
+Pike-Pine,morning,2025-11-10,1.5,1.0
+Pike-Pine,morning,2025-11-10,2.0,1.0
+Pike-Pine,morning,2025-11-10,3.0,1.0
+Pike-Pine,morning,2025-11-10,4.0,1.0
