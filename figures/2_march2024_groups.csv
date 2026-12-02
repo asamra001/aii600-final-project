@@ -1,0 +1,19 @@
+area,period,group,zones,new_rate
+Ballard,afternoon,other,"Ballard Core, Ballard Edge","$5.50, $3.50"
+Ballard,evening,other,"Ballard Core, Ballard Edge","$5.00, $4.50"
+Ballard,morning,treated,"Ballard Core, Ballard Edge","$1.00, $1.00"
+Capitol Hill,afternoon,other,"Capitol Hill North, Capitol Hill South","$3.50, $4.00"
+Capitol Hill,evening,other,"Capitol Hill North, Capitol Hill South","$3.00, $5.00"
+Capitol Hill,morning,treated,"Capitol Hill North, Capitol Hill South","$1.00, $1.00"
+Columbia City,afternoon,other,Columbia City,$4.50
+Columbia City,evening,other,Columbia City,$5.00
+Columbia City,morning,treated,Columbia City,$1.00
+Commercial Core,afternoon,other,"Commercial Core Financial, Commercial Core Retail, Commercial Core Waterfront","$2.00, $3.50, $5.00"
+Commercial Core,evening,other,"Commercial Core Financial, Commercial Core Retail, Commercial Core Waterfront","$1.00, $1.50, $4.00"
+Commercial Core,morning,other,"Commercial Core Financial, Commercial Core Retail, Commercial Core Waterfront","$1.00, $2.00, $1.50"
+First Hill,afternoon,unchanged,First Hill,$5.00
+First Hill,evening,unchanged,First Hill,$4.50
+First Hill,morning,unchanged,First Hill,$2.50
+Pike-Pine,afternoon,unchanged,Pike-Pine,$4.50
+Pike-Pine,evening,other,Pike-Pine,$5.50
+Pike-Pine,morning,treated,Pike-Pine,$1.00

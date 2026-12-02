@@ -1,0 +1,103 @@
+group,n_cells,shift,lo90,hi90,median_cell,sd_cells,window,weekdays
+all reviews,120,-0.165,-0.188,-0.136,-0.179,0.406,main (8-4 wk before),Mon-Fri
+2021,30,-0.009,-0.031,0.02,0.119,0.408,main (8-4 wk before),Mon-Fri
+2024,90,-0.217,-0.24,-0.188,-0.234,0.394,main (8-4 wk before),Mon-Fri
+confirmed only (2021),30,-0.009,-0.031,0.02,0.119,0.408,main (8-4 wk before),Mon-Fri
+review 2021-06,30,-0.009,-0.031,0.02,0.119,0.408,main (8-4 wk before),Mon-Fri
+review 2024-03,30,-0.132,-0.156,-0.103,-0.14,0.426,main (8-4 wk before),Mon-Fri
+review 2024-07,30,-0.259,-0.283,-0.231,-0.32,0.395,main (8-4 wk before),Mon-Fri
+review 2024-10,30,-0.259,-0.282,-0.23,-0.284,0.357,main (8-4 wk before),Mon-Fri
+area Commercial Core,36,0.232,0.182,0.294,0.148,0.357,main (8-4 wk before),Mon-Fri
+area Ballard,24,-0.485,-0.517,-0.451,-0.514,0.194,main (8-4 wk before),Mon-Fri
+area Pike-Pine,12,-0.311,-0.352,-0.268,-0.478,0.324,main (8-4 wk before),Mon-Fri
+area Capitol Hill,24,-0.284,-0.341,-0.205,-0.303,0.264,main (8-4 wk before),Mon-Fri
+area First Hill,12,0.027,-0.037,0.092,0.016,0.14,main (8-4 wk before),Mon-Fri
+area Columbia City,12,-0.521,-0.607,-0.433,-0.49,0.233,main (8-4 wk before),Mon-Fri
+period morning,40,-0.065,-0.114,-0.008,-0.101,0.43,main (8-4 wk before),Mon-Fri
+period afternoon,40,-0.229,-0.261,-0.189,-0.261,0.413,main (8-4 wk before),Mon-Fri
+period evening,40,-0.2,-0.235,-0.162,-0.226,0.363,main (8-4 wk before),Mon-Fri
+all reviews,120,-0.158,-0.181,-0.133,-0.18,0.381,main (8-4 wk before),Mon-Sat
+2021,30,-0.02,-0.044,0.006,0.12,0.394,main (8-4 wk before),Mon-Sat
+2024,90,-0.204,-0.227,-0.179,-0.23,0.367,main (8-4 wk before),Mon-Sat
+confirmed only (2021),30,-0.02,-0.044,0.006,0.12,0.394,main (8-4 wk before),Mon-Sat
+review 2021-06,30,-0.02,-0.044,0.006,0.12,0.394,main (8-4 wk before),Mon-Sat
+review 2024-03,30,-0.109,-0.133,-0.082,-0.126,0.393,main (8-4 wk before),Mon-Sat
+review 2024-07,30,-0.251,-0.275,-0.225,-0.296,0.365,main (8-4 wk before),Mon-Sat
+review 2024-10,30,-0.253,-0.277,-0.226,-0.269,0.333,main (8-4 wk before),Mon-Sat
+area Commercial Core,36,0.204,0.151,0.254,0.139,0.331,main (8-4 wk before),Mon-Sat
+area Ballard,24,-0.476,-0.504,-0.449,-0.52,0.183,main (8-4 wk before),Mon-Sat
+area Pike-Pine,12,-0.28,-0.323,-0.239,-0.439,0.322,main (8-4 wk before),Mon-Sat
+area Capitol Hill,24,-0.247,-0.306,-0.17,-0.233,0.256,main (8-4 wk before),Mon-Sat
+area First Hill,12,0.014,-0.051,0.081,-0.013,0.134,main (8-4 wk before),Mon-Sat
+area Columbia City,12,-0.481,-0.563,-0.39,-0.485,0.253,main (8-4 wk before),Mon-Sat
+period morning,40,-0.082,-0.132,-0.03,-0.126,0.404,main (8-4 wk before),Mon-Sat
+period afternoon,40,-0.211,-0.244,-0.173,-0.21,0.379,main (8-4 wk before),Mon-Sat
+period evening,40,-0.181,-0.217,-0.142,-0.219,0.356,main (8-4 wk before),Mon-Sat
+all reviews,120,-0.157,-0.18,-0.131,-0.168,0.412,early (6-2 wk),Mon-Fri
+2021,30,0.03,0.006,0.057,0.145,0.4,early (6-2 wk),Mon-Fri
+2024,90,-0.219,-0.242,-0.193,-0.198,0.399,early (6-2 wk),Mon-Fri
+confirmed only (2021),30,0.03,0.006,0.057,0.145,0.4,early (6-2 wk),Mon-Fri
+review 2021-06,30,0.03,0.006,0.057,0.145,0.4,early (6-2 wk),Mon-Fri
+review 2024-03,30,-0.125,-0.149,-0.098,-0.137,0.427,early (6-2 wk),Mon-Fri
+review 2024-07,30,-0.259,-0.284,-0.233,-0.34,0.39,early (6-2 wk),Mon-Fri
+review 2024-10,30,-0.272,-0.296,-0.245,-0.26,0.374,early (6-2 wk),Mon-Fri
+area Commercial Core,36,0.233,0.178,0.288,0.145,0.355,early (6-2 wk),Mon-Fri
+area Ballard,24,-0.486,-0.518,-0.454,-0.527,0.2,early (6-2 wk),Mon-Fri
+area Pike-Pine,12,-0.303,-0.345,-0.26,-0.487,0.346,early (6-2 wk),Mon-Fri
+area Capitol Hill,24,-0.254,-0.315,-0.18,-0.262,0.302,early (6-2 wk),Mon-Fri
+area First Hill,12,0.03,-0.034,0.094,-0.002,0.153,early (6-2 wk),Mon-Fri
+area Columbia City,12,-0.514,-0.593,-0.43,-0.529,0.246,early (6-2 wk),Mon-Fri
+period morning,40,-0.055,-0.102,0.001,-0.105,0.436,early (6-2 wk),Mon-Fri
+period afternoon,40,-0.219,-0.254,-0.181,-0.242,0.421,early (6-2 wk),Mon-Fri
+period evening,40,-0.197,-0.234,-0.158,-0.182,0.366,early (6-2 wk),Mon-Fri
+all reviews,120,-0.152,-0.174,-0.124,-0.165,0.391,early (6-2 wk),Mon-Sat
+2021,30,0.02,-0.003,0.047,0.137,0.386,early (6-2 wk),Mon-Sat
+2024,90,-0.21,-0.232,-0.182,-0.214,0.378,early (6-2 wk),Mon-Sat
+confirmed only (2021),30,0.02,-0.003,0.047,0.137,0.386,early (6-2 wk),Mon-Sat
+review 2021-06,30,0.02,-0.003,0.047,0.137,0.386,early (6-2 wk),Mon-Sat
+review 2024-03,30,-0.107,-0.13,-0.077,-0.127,0.4,early (6-2 wk),Mon-Sat
+review 2024-07,30,-0.255,-0.278,-0.225,-0.307,0.368,early (6-2 wk),Mon-Sat
+review 2024-10,30,-0.268,-0.291,-0.24,-0.297,0.354,early (6-2 wk),Mon-Sat
+area Commercial Core,36,0.206,0.161,0.258,0.142,0.334,early (6-2 wk),Mon-Sat
+area Ballard,24,-0.481,-0.507,-0.455,-0.523,0.185,early (6-2 wk),Mon-Sat
+area Pike-Pine,12,-0.274,-0.316,-0.226,-0.45,0.346,early (6-2 wk),Mon-Sat
+area Capitol Hill,24,-0.223,-0.284,-0.149,-0.191,0.299,early (6-2 wk),Mon-Sat
+area First Hill,12,0.02,-0.041,0.086,-0.027,0.143,early (6-2 wk),Mon-Sat
+area Columbia City,12,-0.48,-0.559,-0.392,-0.489,0.26,early (6-2 wk),Mon-Sat
+period morning,40,-0.075,-0.121,-0.017,-0.127,0.414,early (6-2 wk),Mon-Sat
+period afternoon,40,-0.204,-0.239,-0.167,-0.22,0.391,early (6-2 wk),Mon-Sat
+period evening,40,-0.178,-0.21,-0.141,-0.169,0.364,early (6-2 wk),Mon-Sat
+all reviews,120,-0.183,-0.205,-0.155,-0.203,0.4,late (10-6 wk),Mon-Fri
+2021,30,-0.053,-0.077,-0.025,0.043,0.419,late (10-6 wk),Mon-Fri
+2024,90,-0.226,-0.249,-0.199,-0.274,0.387,late (10-6 wk),Mon-Fri
+confirmed only (2021),30,-0.053,-0.077,-0.025,0.043,0.419,late (10-6 wk),Mon-Fri
+review 2021-06,30,-0.053,-0.077,-0.025,0.043,0.419,late (10-6 wk),Mon-Fri
+review 2024-03,30,-0.164,-0.189,-0.135,-0.184,0.425,late (10-6 wk),Mon-Fri
+review 2024-07,30,-0.276,-0.299,-0.247,-0.328,0.381,late (10-6 wk),Mon-Fri
+review 2024-10,30,-0.237,-0.261,-0.209,-0.288,0.356,late (10-6 wk),Mon-Fri
+area Commercial Core,36,0.217,0.166,0.278,0.125,0.354,late (10-6 wk),Mon-Fri
+area Ballard,24,-0.495,-0.525,-0.462,-0.516,0.187,late (10-6 wk),Mon-Fri
+area Pike-Pine,12,-0.327,-0.369,-0.283,-0.479,0.297,late (10-6 wk),Mon-Fri
+area Capitol Hill,24,-0.312,-0.369,-0.236,-0.319,0.244,late (10-6 wk),Mon-Fri
+area First Hill,12,0.004,-0.06,0.07,0.0,0.143,late (10-6 wk),Mon-Fri
+area Columbia City,12,-0.543,-0.626,-0.456,-0.559,0.234,late (10-6 wk),Mon-Fri
+period morning,40,-0.088,-0.138,-0.029,-0.148,0.43,late (10-6 wk),Mon-Fri
+period afternoon,40,-0.241,-0.278,-0.202,-0.221,0.407,late (10-6 wk),Mon-Fri
+period evening,40,-0.219,-0.253,-0.178,-0.288,0.353,late (10-6 wk),Mon-Fri
+all reviews,120,-0.176,-0.199,-0.15,-0.199,0.374,late (10-6 wk),Mon-Sat
+2021,30,-0.064,-0.088,-0.037,0.055,0.405,late (10-6 wk),Mon-Sat
+2024,90,-0.213,-0.237,-0.187,-0.224,0.358,late (10-6 wk),Mon-Sat
+confirmed only (2021),30,-0.064,-0.088,-0.037,0.055,0.405,late (10-6 wk),Mon-Sat
+review 2021-06,30,-0.064,-0.088,-0.037,0.055,0.405,late (10-6 wk),Mon-Sat
+review 2024-03,30,-0.138,-0.163,-0.109,-0.171,0.389,late (10-6 wk),Mon-Sat
+review 2024-07,30,-0.266,-0.292,-0.238,-0.321,0.352,late (10-6 wk),Mon-Sat
+review 2024-10,30,-0.236,-0.26,-0.208,-0.261,0.332,late (10-6 wk),Mon-Sat
+area Commercial Core,36,0.19,0.139,0.243,0.136,0.326,late (10-6 wk),Mon-Sat
+area Ballard,24,-0.485,-0.513,-0.457,-0.514,0.18,late (10-6 wk),Mon-Sat
+area Pike-Pine,12,-0.294,-0.336,-0.249,-0.448,0.294,late (10-6 wk),Mon-Sat
+area Capitol Hill,24,-0.28,-0.34,-0.203,-0.289,0.232,late (10-6 wk),Mon-Sat
+area First Hill,12,-0.007,-0.065,0.056,-0.029,0.132,late (10-6 wk),Mon-Sat
+area Columbia City,12,-0.5,-0.584,-0.413,-0.543,0.248,late (10-6 wk),Mon-Sat
+period morning,40,-0.105,-0.152,-0.048,-0.176,0.404,late (10-6 wk),Mon-Sat
+period afternoon,40,-0.224,-0.259,-0.191,-0.199,0.37,late (10-6 wk),Mon-Sat
+period evening,40,-0.199,-0.231,-0.16,-0.261,0.345,late (10-6 wk),Mon-Sat

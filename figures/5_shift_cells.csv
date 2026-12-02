@@ -1,0 +1,721 @@
+window,weekdays,review,year,zone,area,period,verification,sdot_pct,paid_pct,paid_share_after,paid_share_before,shift,n_days_after,n_block_days_before
+main (8-4 wk before),Mon-Fri,2021-06,2021,Ballard Core,Ballard,morning,confirmed,26,11.5,0.442,0.718,-0.486,20,34
+main (8-4 wk before),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,morning,confirmed,50,27.8,0.556,0.873,-0.451,20,67
+main (8-4 wk before),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,morning,confirmed,37,21.8,0.588,0.591,-0.005,20,23
+main (8-4 wk before),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,morning,confirmed,42,18.0,0.427,0.452,-0.056,20,36
+main (8-4 wk before),Mon-Fri,2021-06,2021,Columbia City,Columbia City,morning,confirmed,49,18.3,0.373,0.609,-0.491,20,19
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,morning,confirmed,82,35.6,0.434,0.376,0.142,20,27
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,morning,confirmed,30,46.3,1.543,0.481,1.165,20,39
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,morning,confirmed,121,36.8,0.305,0.423,-0.329,20,57
+main (8-4 wk before),Mon-Fri,2021-06,2021,First Hill,First Hill,morning,confirmed,93,17.8,0.192,0.148,0.257,20,251
+main (8-4 wk before),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,morning,confirmed,33,23.7,0.719,0.539,0.288,20,171
+main (8-4 wk before),Mon-Fri,2024-03,2024,Ballard Core,Ballard,morning,single_source,36,23.4,0.65,0.718,-0.1,19,34
+main (8-4 wk before),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,morning,single_source,36,30.8,0.855,0.873,-0.022,19,67
+main (8-4 wk before),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,morning,single_source,50,24.7,0.494,0.591,-0.178,19,23
+main (8-4 wk before),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,morning,single_source,54,20.1,0.372,0.452,-0.196,19,36
+main (8-4 wk before),Mon-Fri,2024-03,2024,Columbia City,Columbia City,morning,single_source,43,25.1,0.584,0.609,-0.042,19,19
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,morning,single_source,34,34.0,1.001,0.376,0.978,19,27
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,morning,single_source,62,29.9,0.481,0.481,0.001,19,39
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,41,26.3,0.64,0.423,0.414,19,57
+main (8-4 wk before),Mon-Fri,2024-03,2024,First Hill,First Hill,morning,single_source,73,11.7,0.16,0.148,0.076,19,251
+main (8-4 wk before),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,morning,single_source,45,20.3,0.45,0.539,-0.18,19,171
+main (8-4 wk before),Mon-Fri,2024-07,2024,Ballard Core,Ballard,morning,single_source,51,21.7,0.425,0.718,-0.525,19,34
+main (8-4 wk before),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,morning,single_source,41,28.3,0.691,0.873,-0.234,19,67
+main (8-4 wk before),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,morning,single_source,64,25.3,0.396,0.591,-0.4,19,23
+main (8-4 wk before),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,morning,single_source,62,20.5,0.331,0.452,-0.312,19,36
+main (8-4 wk before),Mon-Fri,2024-07,2024,Columbia City,Columbia City,morning,single_source,61,27.7,0.454,0.609,-0.293,19,19
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,morning,single_source,48,38.3,0.797,0.376,0.75,19,27
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,morning,single_source,76,32.2,0.424,0.481,-0.126,19,39
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,68,32.4,0.477,0.423,0.119,19,57
+main (8-4 wk before),Mon-Fri,2024-07,2024,First Hill,First Hill,morning,single_source,81,13.5,0.167,0.148,0.117,19,251
+main (8-4 wk before),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,morning,single_source,62,20.2,0.326,0.539,-0.501,19,171
+main (8-4 wk before),Mon-Fri,2024-10,2024,Ballard Core,Ballard,morning,single_source,50,20.7,0.414,0.718,-0.551,19,34
+main (8-4 wk before),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,morning,single_source,63,29.7,0.471,0.873,-0.618,19,67
+main (8-4 wk before),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,morning,single_source,73,23.2,0.318,0.591,-0.619,19,23
+main (8-4 wk before),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,morning,single_source,28,14.9,0.531,0.452,0.161,19,36
+main (8-4 wk before),Mon-Fri,2024-10,2024,Columbia City,Columbia City,morning,single_source,72,27.4,0.38,0.609,-0.472,19,19
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,morning,single_source,49,38.0,0.776,0.376,0.724,19,27
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,morning,single_source,79,34.4,0.435,0.481,-0.101,19,39
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,71,32.2,0.454,0.423,0.071,19,57
+main (8-4 wk before),Mon-Fri,2024-10,2024,First Hill,First Hill,morning,single_source,83,13.1,0.158,0.148,0.062,19,251
+main (8-4 wk before),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,morning,single_source,62,17.7,0.285,0.539,-0.636,19,171
+main (8-4 wk before),Mon-Fri,2021-06,2021,Ballard Core,Ballard,afternoon,confirmed,76,43.2,0.569,0.879,-0.436,20,36
+main (8-4 wk before),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,afternoon,confirmed,84,50.1,0.596,0.986,-0.503,20,67
+main (8-4 wk before),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,afternoon,confirmed,51,40.2,0.788,0.711,0.103,20,23
+main (8-4 wk before),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,afternoon,confirmed,59,29.0,0.492,0.481,0.022,20,36
+main (8-4 wk before),Mon-Fri,2021-06,2021,Columbia City,Columbia City,afternoon,confirmed,88,30.6,0.347,0.704,-0.707,20,19
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,afternoon,confirmed,88,46.3,0.526,0.449,0.159,20,27
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,afternoon,confirmed,66,62.0,0.939,0.568,0.503,20,39
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,afternoon,confirmed,85,61.4,0.723,0.619,0.155,20,57
+main (8-4 wk before),Mon-Fri,2021-06,2021,First Hill,First Hill,afternoon,confirmed,97,21.2,0.218,0.188,0.146,20,251
+main (8-4 wk before),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,afternoon,confirmed,54,42.1,0.779,0.67,0.15,20,171
+main (8-4 wk before),Mon-Fri,2024-03,2024,Ballard Core,Ballard,afternoon,single_source,102,48.1,0.471,0.879,-0.624,19,36
+main (8-4 wk before),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,afternoon,single_source,76,39.7,0.522,0.986,-0.636,19,67
+main (8-4 wk before),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,88,37.6,0.427,0.711,-0.51,19,23
+main (8-4 wk before),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,70,24.1,0.344,0.481,-0.336,19,36
+main (8-4 wk before),Mon-Fri,2024-03,2024,Columbia City,Columbia City,afternoon,single_source,107,35.9,0.335,0.704,-0.743,19,19
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,37,34.9,0.942,0.449,0.742,19,27
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,69,41.5,0.601,0.568,0.057,19,39
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,76,46.5,0.612,0.619,-0.011,19,57
+main (8-4 wk before),Mon-Fri,2024-03,2024,First Hill,First Hill,afternoon,single_source,78,13.7,0.176,0.188,-0.067,19,251
+main (8-4 wk before),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,afternoon,single_source,74,32.6,0.441,0.67,-0.419,19,171
+main (8-4 wk before),Mon-Fri,2024-07,2024,Ballard Core,Ballard,afternoon,single_source,82,46.3,0.565,0.879,-0.443,19,36
+main (8-4 wk before),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,afternoon,single_source,87,38.1,0.438,0.986,-0.813,19,67
+main (8-4 wk before),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,103,38.5,0.374,0.711,-0.643,19,23
+main (8-4 wk before),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,89,26.7,0.3,0.481,-0.474,19,36
+main (8-4 wk before),Mon-Fri,2024-07,2024,Columbia City,Columbia City,afternoon,single_source,133,37.2,0.28,0.704,-0.923,19,19
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,48,38.2,0.796,0.449,0.573,19,27
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,86,45.1,0.525,0.568,-0.079,19,39
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,88,56.7,0.645,0.619,0.04,19,57
+main (8-4 wk before),Mon-Fri,2024-07,2024,First Hill,First Hill,afternoon,single_source,84,15.0,0.178,0.188,-0.056,19,251
+main (8-4 wk before),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,afternoon,single_source,79,32.7,0.414,0.67,-0.482,19,171
+main (8-4 wk before),Mon-Fri,2024-10,2024,Ballard Core,Ballard,afternoon,single_source,86,46.3,0.538,0.879,-0.491,19,36
+main (8-4 wk before),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,afternoon,single_source,71,39.7,0.559,0.986,-0.568,19,67
+main (8-4 wk before),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,99,36.2,0.366,0.711,-0.664,19,23
+main (8-4 wk before),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,56,22.4,0.4,0.481,-0.186,19,36
+main (8-4 wk before),Mon-Fri,2024-10,2024,Columbia City,Columbia City,afternoon,single_source,98,36.6,0.373,0.704,-0.635,19,19
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,55,40.6,0.738,0.449,0.498,19,27
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,98,48.2,0.492,0.568,-0.143,19,39
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,97,58.8,0.606,0.619,-0.021,19,57
+main (8-4 wk before),Mon-Fri,2024-10,2024,First Hill,First Hill,afternoon,single_source,87,14.7,0.17,0.188,-0.106,19,251
+main (8-4 wk before),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,afternoon,single_source,78,29.0,0.372,0.67,-0.589,19,171
+main (8-4 wk before),Mon-Fri,2021-06,2021,Ballard Core,Ballard,evening,confirmed,74,54.1,0.731,0.908,-0.217,20,36
+main (8-4 wk before),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,evening,confirmed,82,45.8,0.558,0.977,-0.559,20,68
+main (8-4 wk before),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,evening,confirmed,58,56.9,0.982,0.806,0.197,20,26
+main (8-4 wk before),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,evening,confirmed,65,33.7,0.518,0.645,-0.218,20,37
+main (8-4 wk before),Mon-Fri,2021-06,2021,Columbia City,Columbia City,evening,confirmed,76,29.6,0.389,0.622,-0.468,20,19
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,evening,confirmed,34,24.0,0.707,0.558,0.237,20,27
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,evening,confirmed,38,45.3,1.193,0.639,0.625,20,41
+main (8-4 wk before),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,evening,confirmed,74,59.4,0.803,0.67,0.18,20,57
+main (8-4 wk before),Mon-Fri,2021-06,2021,First Hill,First Hill,evening,confirmed,74,17.5,0.236,0.194,0.195,20,251
+main (8-4 wk before),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,evening,confirmed,59,54.9,0.931,0.814,0.134,20,177
+main (8-4 wk before),Mon-Fri,2024-03,2024,Ballard Core,Ballard,evening,single_source,124,62.3,0.502,0.908,-0.592,19,36
+main (8-4 wk before),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,evening,single_source,88,44.3,0.503,0.977,-0.663,19,68
+main (8-4 wk before),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,evening,single_source,105,54.4,0.518,0.806,-0.442,19,26
+main (8-4 wk before),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,evening,single_source,75,36.0,0.48,0.645,-0.294,19,37
+main (8-4 wk before),Mon-Fri,2024-03,2024,Columbia City,Columbia City,evening,single_source,113,43.0,0.381,0.622,-0.49,19,19
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,evening,single_source,22,23.6,1.074,0.558,0.655,19,27
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,evening,single_source,50,43.0,0.861,0.639,0.299,19,41
+main (8-4 wk before),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,73,44.2,0.605,0.67,-0.102,19,57
+main (8-4 wk before),Mon-Fri,2024-03,2024,First Hill,First Hill,evening,single_source,77,14.4,0.186,0.194,-0.041,19,251
+main (8-4 wk before),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,evening,single_source,100,49.5,0.495,0.814,-0.496,19,177
+main (8-4 wk before),Mon-Fri,2024-07,2024,Ballard Core,Ballard,evening,single_source,90,58.9,0.655,0.908,-0.328,19,36
+main (8-4 wk before),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,evening,single_source,94,40.7,0.433,0.977,-0.815,19,68
+main (8-4 wk before),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,evening,single_source,115,50.6,0.44,0.806,-0.604,19,26
+main (8-4 wk before),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,evening,single_source,100,42.1,0.421,0.645,-0.426,19,37
+main (8-4 wk before),Mon-Fri,2024-07,2024,Columbia City,Columbia City,evening,single_source,129,41.9,0.325,0.622,-0.649,19,19
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,evening,single_source,30,23.6,0.788,0.558,0.345,19,27
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,evening,single_source,70,40.9,0.585,0.639,-0.088,19,41
+main (8-4 wk before),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,86,57.1,0.664,0.67,-0.01,19,57
+main (8-4 wk before),Mon-Fri,2024-07,2024,First Hill,First Hill,evening,single_source,85,16.0,0.188,0.194,-0.031,19,251
+main (8-4 wk before),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,evening,single_source,95,48.1,0.506,0.814,-0.474,19,177
+main (8-4 wk before),Mon-Fri,2024-10,2024,Ballard Core,Ballard,evening,single_source,91,52.7,0.58,0.908,-0.449,19,36
+main (8-4 wk before),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,evening,single_source,68,39.2,0.576,0.977,-0.528,19,68
+main (8-4 wk before),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,evening,single_source,113,49.2,0.435,0.806,-0.616,19,26
+main (8-4 wk before),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,evening,single_source,67,37.9,0.566,0.645,-0.131,19,37
+main (8-4 wk before),Mon-Fri,2024-10,2024,Columbia City,Columbia City,evening,single_source,90,40.1,0.445,0.622,-0.334,19,19
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,evening,single_source,34,22.1,0.651,0.558,0.154,19,27
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,evening,single_source,82,45.2,0.551,0.639,-0.148,19,41
+main (8-4 wk before),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,95,59.5,0.626,0.67,-0.069,19,57
+main (8-4 wk before),Mon-Fri,2024-10,2024,First Hill,First Hill,evening,single_source,84,12.9,0.154,0.194,-0.234,19,251
+main (8-4 wk before),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,evening,single_source,91,43.8,0.482,0.814,-0.524,19,177
+main (8-4 wk before),Mon-Sat,2021-06,2021,Ballard Core,Ballard,morning,confirmed,26,11.5,0.442,0.744,-0.522,20,46
+main (8-4 wk before),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,morning,confirmed,50,27.6,0.553,0.873,-0.457,23,83
+main (8-4 wk before),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,morning,confirmed,37,21.8,0.588,0.591,-0.005,20,23
+main (8-4 wk before),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,morning,confirmed,42,17.9,0.427,0.452,-0.057,21,36
+main (8-4 wk before),Mon-Sat,2021-06,2021,Columbia City,Columbia City,morning,confirmed,49,18.1,0.369,0.609,-0.502,22,19
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,morning,confirmed,82,35.5,0.434,0.376,0.141,21,27
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,morning,confirmed,30,45.6,1.52,0.534,1.045,24,58
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,morning,confirmed,121,36.4,0.3,0.423,-0.342,24,57
+main (8-4 wk before),Mon-Sat,2021-06,2021,First Hill,First Hill,morning,confirmed,93,17.8,0.191,0.148,0.256,22,251
+main (8-4 wk before),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,morning,confirmed,33,23.9,0.725,0.539,0.297,24,171
+main (8-4 wk before),Mon-Sat,2024-03,2024,Ballard Core,Ballard,morning,single_source,36,24.2,0.673,0.744,-0.101,23,46
+main (8-4 wk before),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,morning,single_source,36,29.8,0.828,0.873,-0.053,23,83
+main (8-4 wk before),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,morning,single_source,50,26.1,0.521,0.591,-0.125,23,23
+main (8-4 wk before),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,morning,single_source,54,20.6,0.382,0.452,-0.168,23,36
+main (8-4 wk before),Mon-Sat,2024-03,2024,Columbia City,Columbia City,morning,single_source,43,28.5,0.663,0.609,0.084,23,19
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,morning,single_source,34,29.9,0.88,0.376,0.85,23,27
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,morning,single_source,62,29.2,0.471,0.534,-0.126,23,58
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,41,27.1,0.661,0.423,0.446,23,57
+main (8-4 wk before),Mon-Sat,2024-03,2024,First Hill,First Hill,morning,single_source,73,11.0,0.151,0.148,0.017,23,251
+main (8-4 wk before),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,morning,single_source,45,20.4,0.454,0.539,-0.17,23,171
+main (8-4 wk before),Mon-Sat,2024-07,2024,Ballard Core,Ballard,morning,single_source,51,22.0,0.432,0.744,-0.545,23,46
+main (8-4 wk before),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,morning,single_source,41,27.0,0.659,0.873,-0.282,23,83
+main (8-4 wk before),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,morning,single_source,64,26.1,0.407,0.591,-0.372,23,23
+main (8-4 wk before),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,morning,single_source,62,20.9,0.336,0.452,-0.296,23,36
+main (8-4 wk before),Mon-Sat,2024-07,2024,Columbia City,Columbia City,morning,single_source,61,29.8,0.488,0.609,-0.221,23,19
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,morning,single_source,48,34.0,0.708,0.376,0.632,23,27
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,morning,single_source,76,32.2,0.423,0.534,-0.233,23,58
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,68,32.6,0.479,0.423,0.124,23,57
+main (8-4 wk before),Mon-Sat,2024-07,2024,First Hill,First Hill,morning,single_source,81,12.7,0.157,0.148,0.06,23,251
+main (8-4 wk before),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,morning,single_source,62,20.4,0.329,0.539,-0.495,23,171
+main (8-4 wk before),Mon-Sat,2024-10,2024,Ballard Core,Ballard,morning,single_source,50,21.3,0.425,0.744,-0.56,23,46
+main (8-4 wk before),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,morning,single_source,63,28.6,0.453,0.873,-0.655,23,83
+main (8-4 wk before),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,morning,single_source,73,24.0,0.328,0.591,-0.587,23,23
+main (8-4 wk before),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,morning,single_source,28,15.6,0.558,0.452,0.21,23,36
+main (8-4 wk before),Mon-Sat,2024-10,2024,Columbia City,Columbia City,morning,single_source,72,29.2,0.406,0.609,-0.406,23,19
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,morning,single_source,49,33.6,0.687,0.376,0.601,23,27
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,morning,single_source,79,33.5,0.424,0.534,-0.232,23,58
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,71,33.3,0.469,0.423,0.103,23,57
+main (8-4 wk before),Mon-Sat,2024-10,2024,First Hill,First Hill,morning,single_source,83,12.1,0.145,0.148,-0.02,23,251
+main (8-4 wk before),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,morning,single_source,62,17.8,0.287,0.539,-0.631,23,171
+main (8-4 wk before),Mon-Sat,2021-06,2021,Ballard Core,Ballard,afternoon,confirmed,76,43.2,0.569,0.892,-0.45,20,48
+main (8-4 wk before),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,afternoon,confirmed,84,49.7,0.592,0.993,-0.518,23,83
+main (8-4 wk before),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,afternoon,confirmed,51,40.2,0.788,0.711,0.103,20,23
+main (8-4 wk before),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,afternoon,confirmed,59,29.0,0.491,0.481,0.021,21,36
+main (8-4 wk before),Mon-Sat,2021-06,2021,Columbia City,Columbia City,afternoon,confirmed,88,30.1,0.342,0.704,-0.722,22,19
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,afternoon,confirmed,88,46.2,0.525,0.449,0.157,21,27
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,afternoon,confirmed,66,60.9,0.922,0.643,0.36,24,58
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,afternoon,confirmed,85,60.3,0.71,0.619,0.137,24,57
+main (8-4 wk before),Mon-Sat,2021-06,2021,First Hill,First Hill,afternoon,confirmed,97,21.1,0.218,0.188,0.144,22,251
+main (8-4 wk before),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,afternoon,confirmed,54,44.4,0.822,0.67,0.204,24,171
+main (8-4 wk before),Mon-Sat,2024-03,2024,Ballard Core,Ballard,afternoon,single_source,102,51.4,0.504,0.892,-0.571,23,48
+main (8-4 wk before),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,afternoon,single_source,76,42.0,0.553,0.993,-0.586,23,83
+main (8-4 wk before),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,88,40.5,0.46,0.711,-0.435,23,23
+main (8-4 wk before),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,70,27.8,0.398,0.481,-0.191,23,36
+main (8-4 wk before),Mon-Sat,2024-03,2024,Columbia City,Columbia City,afternoon,single_source,107,38.6,0.36,0.704,-0.67,23,19
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,37,32.2,0.87,0.449,0.662,23,27
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,69,44.9,0.651,0.643,0.012,23,58
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,76,49.9,0.657,0.619,0.06,23,57
+main (8-4 wk before),Mon-Sat,2024-03,2024,First Hill,First Hill,afternoon,single_source,78,14.2,0.182,0.188,-0.035,23,251
+main (8-4 wk before),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,afternoon,single_source,74,35.4,0.478,0.67,-0.338,23,171
+main (8-4 wk before),Mon-Sat,2024-07,2024,Ballard Core,Ballard,afternoon,single_source,82,49.2,0.6,0.892,-0.396,23,48
+main (8-4 wk before),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,afternoon,single_source,87,39.2,0.451,0.993,-0.79,23,83
+main (8-4 wk before),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,103,40.7,0.395,0.711,-0.588,23,23
+main (8-4 wk before),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,89,30.2,0.339,0.481,-0.351,23,36
+main (8-4 wk before),Mon-Sat,2024-07,2024,Columbia City,Columbia City,afternoon,single_source,133,39.2,0.294,0.704,-0.872,23,19
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,48,34.8,0.725,0.449,0.48,23,27
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,86,47.5,0.552,0.643,-0.153,23,58
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,88,59.6,0.678,0.619,0.09,23,57
+main (8-4 wk before),Mon-Sat,2024-07,2024,First Hill,First Hill,afternoon,single_source,84,15.0,0.179,0.188,-0.053,23,251
+main (8-4 wk before),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,afternoon,single_source,79,34.6,0.438,0.67,-0.425,23,171
+main (8-4 wk before),Mon-Sat,2024-10,2024,Ballard Core,Ballard,afternoon,single_source,86,48.1,0.56,0.892,-0.466,23,48
+main (8-4 wk before),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,afternoon,single_source,71,40.3,0.568,0.993,-0.559,23,83
+main (8-4 wk before),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,99,38.1,0.385,0.711,-0.613,23,23
+main (8-4 wk before),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,56,25.2,0.451,0.481,-0.066,23,36
+main (8-4 wk before),Mon-Sat,2024-10,2024,Columbia City,Columbia City,afternoon,single_source,98,38.0,0.387,0.704,-0.598,23,19
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,55,37.6,0.683,0.449,0.42,23,27
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,98,50.2,0.512,0.643,-0.228,23,58
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,97,61.4,0.633,0.619,0.022,23,57
+main (8-4 wk before),Mon-Sat,2024-10,2024,First Hill,First Hill,afternoon,single_source,87,14.3,0.165,0.188,-0.135,23,251
+main (8-4 wk before),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,afternoon,single_source,78,31.1,0.399,0.67,-0.519,23,171
+main (8-4 wk before),Mon-Sat,2021-06,2021,Ballard Core,Ballard,evening,confirmed,74,54.1,0.731,0.899,-0.206,20,48
+main (8-4 wk before),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,evening,confirmed,82,45.8,0.558,0.974,-0.557,20,84
+main (8-4 wk before),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,evening,confirmed,58,56.9,0.982,0.806,0.197,20,26
+main (8-4 wk before),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,evening,confirmed,65,33.7,0.518,0.645,-0.218,20,37
+main (8-4 wk before),Mon-Sat,2021-06,2021,Columbia City,Columbia City,evening,confirmed,76,29.6,0.389,0.622,-0.468,20,19
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,evening,confirmed,34,24.0,0.707,0.558,0.237,20,27
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,evening,confirmed,38,45.3,1.193,0.656,0.598,20,60
+main (8-4 wk before),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,evening,confirmed,74,59.4,0.803,0.67,0.18,20,57
+main (8-4 wk before),Mon-Sat,2021-06,2021,First Hill,First Hill,evening,confirmed,74,17.5,0.236,0.194,0.195,20,251
+main (8-4 wk before),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,evening,confirmed,59,56.0,0.948,0.814,0.153,24,177
+main (8-4 wk before),Mon-Sat,2024-03,2024,Ballard Core,Ballard,evening,single_source,124,63.7,0.514,0.899,-0.559,23,48
+main (8-4 wk before),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,evening,single_source,88,46.5,0.528,0.974,-0.612,23,84
+main (8-4 wk before),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,evening,single_source,105,55.4,0.528,0.806,-0.423,23,26
+main (8-4 wk before),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,evening,single_source,75,37.7,0.503,0.645,-0.248,23,37
+main (8-4 wk before),Mon-Sat,2024-03,2024,Columbia City,Columbia City,evening,single_source,113,44.0,0.389,0.622,-0.468,23,19
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,evening,single_source,22,23.3,1.059,0.558,0.641,23,27
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,evening,single_source,50,47.1,0.942,0.656,0.362,23,60
+main (8-4 wk before),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,73,46.8,0.641,0.67,-0.044,23,57
+main (8-4 wk before),Mon-Sat,2024-03,2024,First Hill,First Hill,evening,single_source,77,14.9,0.193,0.194,-0.007,23,251
+main (8-4 wk before),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,evening,single_source,100,50.7,0.507,0.814,-0.473,23,177
+main (8-4 wk before),Mon-Sat,2024-07,2024,Ballard Core,Ballard,evening,single_source,90,60.1,0.668,0.899,-0.297,23,48
+main (8-4 wk before),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,evening,single_source,94,42.3,0.45,0.974,-0.773,23,84
+main (8-4 wk before),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,evening,single_source,115,51.2,0.445,0.806,-0.593,23,26
+main (8-4 wk before),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,evening,single_source,100,43.0,0.43,0.645,-0.404,23,37
+main (8-4 wk before),Mon-Sat,2024-07,2024,Columbia City,Columbia City,evening,single_source,129,42.9,0.332,0.622,-0.626,23,19
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,evening,single_source,30,23.9,0.796,0.558,0.355,23,27
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,evening,single_source,70,44.5,0.636,0.656,-0.031,23,60
+main (8-4 wk before),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,86,58.3,0.678,0.67,0.012,23,57
+main (8-4 wk before),Mon-Sat,2024-07,2024,First Hill,First Hill,evening,single_source,85,16.1,0.189,0.194,-0.027,23,251
+main (8-4 wk before),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,evening,single_source,95,49.1,0.517,0.814,-0.454,23,177
+main (8-4 wk before),Mon-Sat,2024-10,2024,Ballard Core,Ballard,evening,single_source,91,53.6,0.59,0.899,-0.422,23,48
+main (8-4 wk before),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,evening,single_source,68,40.3,0.593,0.974,-0.497,23,84
+main (8-4 wk before),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,evening,single_source,113,49.6,0.439,0.806,-0.608,23,26
+main (8-4 wk before),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,evening,single_source,67,38.8,0.579,0.645,-0.107,23,37
+main (8-4 wk before),Mon-Sat,2024-10,2024,Columbia City,Columbia City,evening,single_source,90,41.2,0.458,0.622,-0.306,23,19
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,evening,single_source,34,22.0,0.647,0.558,0.148,23,27
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,evening,single_source,82,48.1,0.587,0.656,-0.111,23,60
+main (8-4 wk before),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,95,60.7,0.639,0.67,-0.048,23,57
+main (8-4 wk before),Mon-Sat,2024-10,2024,First Hill,First Hill,evening,single_source,84,13.1,0.156,0.194,-0.221,23,251
+main (8-4 wk before),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,evening,single_source,91,44.5,0.489,0.814,-0.51,23,177
+early (6-2 wk),Mon-Fri,2021-06,2021,Ballard Core,Ballard,morning,confirmed,26,12.9,0.495,0.718,-0.372,20,34
+early (6-2 wk),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,morning,confirmed,50,28.8,0.577,0.873,-0.415,20,67
+early (6-2 wk),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,morning,confirmed,37,23.6,0.637,0.591,0.075,20,23
+early (6-2 wk),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,morning,confirmed,42,19.4,0.463,0.452,0.023,20,36
+early (6-2 wk),Mon-Fri,2021-06,2021,Columbia City,Columbia City,morning,confirmed,49,18.3,0.374,0.609,-0.489,20,19
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,morning,confirmed,82,36.2,0.442,0.376,0.161,20,27
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,morning,confirmed,30,46.7,1.557,0.481,1.174,20,39
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,morning,confirmed,121,37.3,0.309,0.423,-0.316,20,57
+early (6-2 wk),Mon-Fri,2021-06,2021,First Hill,First Hill,morning,confirmed,93,18.1,0.194,0.148,0.271,20,251
+early (6-2 wk),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,morning,confirmed,33,24.3,0.736,0.539,0.311,20,171
+early (6-2 wk),Mon-Fri,2024-03,2024,Ballard Core,Ballard,morning,single_source,36,23.2,0.645,0.718,-0.107,19,34
+early (6-2 wk),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,morning,single_source,36,30.5,0.848,0.873,-0.03,19,67
+early (6-2 wk),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,morning,single_source,50,25.0,0.5,0.591,-0.167,19,23
+early (6-2 wk),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,morning,single_source,54,19.6,0.363,0.452,-0.221,19,36
+early (6-2 wk),Mon-Fri,2024-03,2024,Columbia City,Columbia City,morning,single_source,43,27.1,0.631,0.609,0.035,19,19
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,morning,single_source,34,34.2,1.006,0.376,0.983,19,27
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,morning,single_source,62,29.9,0.482,0.481,0.001,19,39
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,41,27.5,0.671,0.423,0.462,19,57
+early (6-2 wk),Mon-Fri,2024-03,2024,First Hill,First Hill,morning,single_source,73,12.0,0.164,0.148,0.102,19,251
+early (6-2 wk),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,morning,single_source,45,19.9,0.443,0.539,-0.196,19,171
+early (6-2 wk),Mon-Fri,2024-07,2024,Ballard Core,Ballard,morning,single_source,51,21.7,0.425,0.718,-0.525,19,34
+early (6-2 wk),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,morning,single_source,41,29.3,0.714,0.873,-0.201,19,67
+early (6-2 wk),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,morning,single_source,64,24.2,0.379,0.591,-0.444,19,23
+early (6-2 wk),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,morning,single_source,62,19.7,0.318,0.452,-0.351,19,36
+early (6-2 wk),Mon-Fri,2024-07,2024,Columbia City,Columbia City,morning,single_source,61,28.2,0.462,0.609,-0.278,19,19
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,morning,single_source,48,37.9,0.79,0.376,0.742,19,27
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,morning,single_source,76,33.0,0.434,0.481,-0.102,19,39
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,68,32.5,0.478,0.423,0.122,19,57
+early (6-2 wk),Mon-Fri,2024-07,2024,First Hill,First Hill,morning,single_source,81,13.2,0.163,0.148,0.094,19,251
+early (6-2 wk),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,morning,single_source,62,19.9,0.321,0.539,-0.518,19,171
+early (6-2 wk),Mon-Fri,2024-10,2024,Ballard Core,Ballard,morning,single_source,50,19.3,0.386,0.718,-0.62,20,34
+early (6-2 wk),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,morning,single_source,63,30.9,0.491,0.873,-0.576,20,67
+early (6-2 wk),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,morning,single_source,73,23.9,0.327,0.591,-0.592,20,23
+early (6-2 wk),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,morning,single_source,28,16.9,0.605,0.452,0.291,20,36
+early (6-2 wk),Mon-Fri,2024-10,2024,Columbia City,Columbia City,morning,single_source,72,24.8,0.345,0.609,-0.569,20,19
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,morning,single_source,49,38.1,0.777,0.376,0.725,20,27
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,morning,single_source,79,34.0,0.43,0.481,-0.112,20,39
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,71,30.6,0.431,0.423,0.018,20,57
+early (6-2 wk),Mon-Fri,2024-10,2024,First Hill,First Hill,morning,single_source,83,13.0,0.157,0.148,0.057,20,251
+early (6-2 wk),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,morning,single_source,62,17.9,0.288,0.539,-0.626,20,171
+early (6-2 wk),Mon-Fri,2021-06,2021,Ballard Core,Ballard,afternoon,confirmed,76,44.3,0.583,0.879,-0.411,20,36
+early (6-2 wk),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,afternoon,confirmed,84,51.2,0.61,0.986,-0.481,20,67
+early (6-2 wk),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,afternoon,confirmed,51,43.6,0.855,0.711,0.184,20,23
+early (6-2 wk),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,afternoon,confirmed,59,31.8,0.539,0.481,0.114,20,36
+early (6-2 wk),Mon-Fri,2021-06,2021,Columbia City,Columbia City,afternoon,confirmed,88,31.3,0.355,0.704,-0.684,20,19
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,afternoon,confirmed,88,47.9,0.544,0.449,0.193,20,27
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,afternoon,confirmed,66,63.4,0.961,0.568,0.525,20,39
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,afternoon,confirmed,85,59.9,0.705,0.619,0.13,20,57
+early (6-2 wk),Mon-Fri,2021-06,2021,First Hill,First Hill,afternoon,confirmed,97,21.8,0.225,0.188,0.175,20,251
+early (6-2 wk),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,afternoon,confirmed,54,44.8,0.829,0.67,0.212,20,171
+early (6-2 wk),Mon-Fri,2024-03,2024,Ballard Core,Ballard,afternoon,single_source,102,47.3,0.464,0.879,-0.64,19,36
+early (6-2 wk),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,afternoon,single_source,76,39.3,0.517,0.986,-0.646,19,67
+early (6-2 wk),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,88,38.7,0.439,0.711,-0.481,19,23
+early (6-2 wk),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,70,24.9,0.355,0.481,-0.304,19,36
+early (6-2 wk),Mon-Fri,2024-03,2024,Columbia City,Columbia City,afternoon,single_source,107,36.0,0.336,0.704,-0.74,19,19
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,37,34.9,0.943,0.449,0.743,19,27
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,69,41.4,0.6,0.568,0.054,19,39
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,76,48.1,0.633,0.619,0.022,19,57
+early (6-2 wk),Mon-Fri,2024-03,2024,First Hill,First Hill,afternoon,single_source,78,13.8,0.177,0.188,-0.06,19,251
+early (6-2 wk),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,afternoon,single_source,74,32.5,0.439,0.67,-0.424,19,171
+early (6-2 wk),Mon-Fri,2024-07,2024,Ballard Core,Ballard,afternoon,single_source,82,46.9,0.572,0.879,-0.43,19,36
+early (6-2 wk),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,afternoon,single_source,87,39.2,0.45,0.986,-0.784,19,67
+early (6-2 wk),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,103,38.4,0.372,0.711,-0.647,19,23
+early (6-2 wk),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,89,27.8,0.313,0.481,-0.432,19,36
+early (6-2 wk),Mon-Fri,2024-07,2024,Columbia City,Columbia City,afternoon,single_source,133,38.5,0.29,0.704,-0.888,19,19
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,48,37.9,0.791,0.449,0.567,19,27
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,86,47.0,0.547,0.568,-0.038,19,39
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,88,59.6,0.677,0.619,0.09,19,57
+early (6-2 wk),Mon-Fri,2024-07,2024,First Hill,First Hill,afternoon,single_source,84,14.9,0.177,0.188,-0.063,19,251
+early (6-2 wk),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,afternoon,single_source,79,32.7,0.413,0.67,-0.484,19,171
+early (6-2 wk),Mon-Fri,2024-10,2024,Ballard Core,Ballard,afternoon,single_source,86,42.1,0.49,0.879,-0.585,20,36
+early (6-2 wk),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,afternoon,single_source,71,38.7,0.545,0.986,-0.594,20,67
+early (6-2 wk),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,99,35.8,0.361,0.711,-0.676,20,23
+early (6-2 wk),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,56,23.2,0.414,0.481,-0.15,20,36
+early (6-2 wk),Mon-Fri,2024-10,2024,Columbia City,Columbia City,afternoon,single_source,98,34.1,0.348,0.704,-0.704,20,19
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,55,40.4,0.734,0.449,0.492,20,27
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,98,46.5,0.475,0.568,-0.18,20,39
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,97,57.6,0.594,0.619,-0.041,20,57
+early (6-2 wk),Mon-Fri,2024-10,2024,First Hill,First Hill,afternoon,single_source,87,14.9,0.171,0.188,-0.097,20,251
+early (6-2 wk),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,afternoon,single_source,78,29.1,0.373,0.67,-0.586,20,171
+early (6-2 wk),Mon-Fri,2021-06,2021,Ballard Core,Ballard,evening,confirmed,74,54.6,0.738,0.908,-0.207,20,36
+early (6-2 wk),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,evening,confirmed,82,48.1,0.587,0.977,-0.509,20,68
+early (6-2 wk),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,evening,confirmed,58,60.1,1.036,0.806,0.252,20,26
+early (6-2 wk),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,evening,confirmed,65,38.5,0.593,0.645,-0.083,20,37
+early (6-2 wk),Mon-Fri,2021-06,2021,Columbia City,Columbia City,evening,confirmed,76,31.3,0.412,0.622,-0.413,20,19
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,evening,confirmed,34,23.8,0.699,0.558,0.225,20,27
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,evening,confirmed,38,45.4,1.195,0.639,0.626,20,41
+early (6-2 wk),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,evening,confirmed,74,58.3,0.787,0.67,0.161,20,57
+early (6-2 wk),Mon-Fri,2021-06,2021,First Hill,First Hill,evening,confirmed,74,18.8,0.253,0.194,0.266,20,251
+early (6-2 wk),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,evening,confirmed,59,58.9,0.998,0.814,0.205,20,177
+early (6-2 wk),Mon-Fri,2024-03,2024,Ballard Core,Ballard,evening,single_source,124,62.2,0.502,0.908,-0.593,19,36
+early (6-2 wk),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,evening,single_source,88,43.4,0.493,0.977,-0.683,19,68
+early (6-2 wk),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,evening,single_source,105,55.2,0.525,0.806,-0.428,19,26
+early (6-2 wk),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,evening,single_source,75,40.0,0.533,0.645,-0.191,19,37
+early (6-2 wk),Mon-Fri,2024-03,2024,Columbia City,Columbia City,evening,single_source,113,43.2,0.382,0.622,-0.487,19,19
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,evening,single_source,22,22.8,1.035,0.558,0.618,19,27
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,evening,single_source,50,41.9,0.838,0.639,0.272,19,41
+early (6-2 wk),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,73,45.8,0.627,0.67,-0.067,19,57
+early (6-2 wk),Mon-Fri,2024-03,2024,First Hill,First Hill,evening,single_source,77,13.7,0.178,0.194,-0.086,19,251
+early (6-2 wk),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,evening,single_source,100,49.4,0.494,0.814,-0.5,19,177
+early (6-2 wk),Mon-Fri,2024-07,2024,Ballard Core,Ballard,evening,single_source,90,58.8,0.653,0.908,-0.33,19,36
+early (6-2 wk),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,evening,single_source,94,40.7,0.433,0.977,-0.813,19,68
+early (6-2 wk),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,evening,single_source,115,49.2,0.428,0.806,-0.633,19,26
+early (6-2 wk),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,evening,single_source,100,40.9,0.409,0.645,-0.456,19,37
+early (6-2 wk),Mon-Fri,2024-07,2024,Columbia City,Columbia City,evening,single_source,129,43.3,0.336,0.622,-0.616,19,19
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,evening,single_source,30,22.1,0.737,0.558,0.279,19,27
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,evening,single_source,70,42.8,0.611,0.639,-0.044,19,41
+early (6-2 wk),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,86,59.1,0.687,0.67,0.025,19,57
+early (6-2 wk),Mon-Fri,2024-07,2024,First Hill,First Hill,evening,single_source,85,14.5,0.17,0.194,-0.131,19,251
+early (6-2 wk),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,evening,single_source,95,47.3,0.498,0.814,-0.491,19,177
+early (6-2 wk),Mon-Fri,2024-10,2024,Ballard Core,Ballard,evening,single_source,91,48.8,0.536,0.908,-0.528,20,36
+early (6-2 wk),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,evening,single_source,68,37.5,0.551,0.977,-0.572,20,68
+early (6-2 wk),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,evening,single_source,113,46.7,0.413,0.806,-0.668,20,26
+early (6-2 wk),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,evening,single_source,67,38.4,0.573,0.645,-0.118,20,37
+early (6-2 wk),Mon-Fri,2024-10,2024,Columbia City,Columbia City,evening,single_source,90,39.8,0.442,0.622,-0.341,20,19
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,evening,single_source,34,22.7,0.667,0.558,0.179,20,27
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,evening,single_source,82,44.0,0.537,0.639,-0.174,20,41
+early (6-2 wk),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,95,56.7,0.597,0.67,-0.117,20,57
+early (6-2 wk),Mon-Fri,2024-10,2024,First Hill,First Hill,evening,single_source,84,13.8,0.164,0.194,-0.169,20,251
+early (6-2 wk),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,evening,single_source,91,43.3,0.475,0.814,-0.537,20,177
+early (6-2 wk),Mon-Sat,2021-06,2021,Ballard Core,Ballard,morning,confirmed,26,12.9,0.495,0.744,-0.407,20,46
+early (6-2 wk),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,morning,confirmed,50,28.7,0.574,0.873,-0.42,23,83
+early (6-2 wk),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,morning,confirmed,37,23.6,0.637,0.591,0.075,20,23
+early (6-2 wk),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,morning,confirmed,42,19.4,0.462,0.452,0.021,22,36
+early (6-2 wk),Mon-Sat,2021-06,2021,Columbia City,Columbia City,morning,confirmed,49,18.3,0.373,0.609,-0.49,22,19
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,morning,confirmed,82,36.1,0.441,0.376,0.158,23,27
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,morning,confirmed,30,45.9,1.531,0.534,1.052,24,58
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,morning,confirmed,121,37.0,0.306,0.423,-0.325,24,57
+early (6-2 wk),Mon-Sat,2021-06,2021,First Hill,First Hill,morning,confirmed,93,18.0,0.194,0.148,0.268,23,251
+early (6-2 wk),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,morning,confirmed,33,24.6,0.746,0.539,0.326,24,171
+early (6-2 wk),Mon-Sat,2024-03,2024,Ballard Core,Ballard,morning,single_source,36,23.7,0.657,0.744,-0.124,23,46
+early (6-2 wk),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,morning,single_source,36,29.2,0.812,0.873,-0.073,23,83
+early (6-2 wk),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,morning,single_source,50,26.1,0.522,0.591,-0.123,23,23
+early (6-2 wk),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,morning,single_source,54,19.9,0.368,0.452,-0.205,23,36
+early (6-2 wk),Mon-Sat,2024-03,2024,Columbia City,Columbia City,morning,single_source,43,29.9,0.694,0.609,0.131,23,19
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,morning,single_source,34,30.4,0.895,0.376,0.866,23,27
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,morning,single_source,62,29.1,0.469,0.534,-0.13,23,58
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,41,28.7,0.699,0.423,0.502,23,57
+early (6-2 wk),Mon-Sat,2024-03,2024,First Hill,First Hill,morning,single_source,73,11.3,0.155,0.148,0.046,23,251
+early (6-2 wk),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,morning,single_source,45,20.2,0.448,0.539,-0.184,23,171
+early (6-2 wk),Mon-Sat,2024-07,2024,Ballard Core,Ballard,morning,single_source,51,22.1,0.434,0.744,-0.54,23,46
+early (6-2 wk),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,morning,single_source,41,27.7,0.676,0.873,-0.256,23,83
+early (6-2 wk),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,morning,single_source,64,24.2,0.379,0.591,-0.445,23,23
+early (6-2 wk),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,morning,single_source,62,20.2,0.326,0.452,-0.326,23,36
+early (6-2 wk),Mon-Sat,2024-07,2024,Columbia City,Columbia City,morning,single_source,61,30.1,0.494,0.609,-0.209,23,19
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,morning,single_source,48,33.8,0.705,0.376,0.627,23,27
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,morning,single_source,76,32.7,0.43,0.534,-0.218,23,58
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,68,32.4,0.476,0.423,0.119,23,57
+early (6-2 wk),Mon-Sat,2024-07,2024,First Hill,First Hill,morning,single_source,81,12.3,0.152,0.148,0.029,23,251
+early (6-2 wk),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,morning,single_source,62,20.0,0.323,0.539,-0.512,23,171
+early (6-2 wk),Mon-Sat,2024-10,2024,Ballard Core,Ballard,morning,single_source,50,19.5,0.389,0.744,-0.648,24,46
+early (6-2 wk),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,morning,single_source,63,29.3,0.465,0.873,-0.631,24,83
+early (6-2 wk),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,morning,single_source,73,24.1,0.33,0.591,-0.582,24,23
+early (6-2 wk),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,morning,single_source,28,17.8,0.637,0.452,0.343,24,36
+early (6-2 wk),Mon-Sat,2024-10,2024,Columbia City,Columbia City,morning,single_source,72,26.9,0.374,0.609,-0.488,24,19
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,morning,single_source,49,33.9,0.693,0.376,0.61,24,27
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,morning,single_source,79,32.9,0.416,0.534,-0.25,24,58
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,71,31.8,0.448,0.423,0.058,24,57
+early (6-2 wk),Mon-Sat,2024-10,2024,First Hill,First Hill,morning,single_source,83,12.0,0.145,0.148,-0.022,24,251
+early (6-2 wk),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,morning,single_source,62,17.9,0.29,0.539,-0.621,24,171
+early (6-2 wk),Mon-Sat,2021-06,2021,Ballard Core,Ballard,afternoon,confirmed,76,44.3,0.583,0.892,-0.425,20,48
+early (6-2 wk),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,afternoon,confirmed,84,50.9,0.606,0.993,-0.494,23,83
+early (6-2 wk),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,afternoon,confirmed,51,43.6,0.855,0.711,0.184,20,23
+early (6-2 wk),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,afternoon,confirmed,59,31.7,0.538,0.481,0.111,22,36
+early (6-2 wk),Mon-Sat,2021-06,2021,Columbia City,Columbia City,afternoon,confirmed,88,31.1,0.353,0.704,-0.691,22,19
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,afternoon,confirmed,88,47.7,0.542,0.449,0.188,23,27
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,afternoon,confirmed,66,62.1,0.941,0.643,0.38,24,58
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,afternoon,confirmed,85,59.1,0.695,0.619,0.116,24,57
+early (6-2 wk),Mon-Sat,2021-06,2021,First Hill,First Hill,afternoon,confirmed,97,21.7,0.223,0.188,0.169,23,251
+early (6-2 wk),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,afternoon,confirmed,54,47.1,0.872,0.67,0.263,24,171
+early (6-2 wk),Mon-Sat,2024-03,2024,Ballard Core,Ballard,afternoon,single_source,102,50.7,0.497,0.892,-0.584,23,48
+early (6-2 wk),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,afternoon,single_source,76,41.3,0.544,0.993,-0.602,23,83
+early (6-2 wk),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,88,41.4,0.471,0.711,-0.412,23,23
+early (6-2 wk),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,70,28.4,0.406,0.481,-0.17,23,36
+early (6-2 wk),Mon-Sat,2024-03,2024,Columbia City,Columbia City,afternoon,single_source,107,38.5,0.36,0.704,-0.672,23,19
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,37,32.7,0.885,0.449,0.679,23,27
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,69,44.3,0.643,0.643,-0.001,23,58
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,76,52.0,0.684,0.619,0.1,23,57
+early (6-2 wk),Mon-Sat,2024-03,2024,First Hill,First Hill,afternoon,single_source,78,14.2,0.183,0.188,-0.032,23,251
+early (6-2 wk),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,afternoon,single_source,74,35.1,0.474,0.67,-0.346,23,171
+early (6-2 wk),Mon-Sat,2024-07,2024,Ballard Core,Ballard,afternoon,single_source,82,48.9,0.597,0.892,-0.402,23,48
+early (6-2 wk),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,afternoon,single_source,87,39.7,0.457,0.993,-0.777,23,83
+early (6-2 wk),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,103,39.3,0.382,0.711,-0.622,23,23
+early (6-2 wk),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,89,31.4,0.353,0.481,-0.309,23,36
+early (6-2 wk),Mon-Sat,2024-07,2024,Columbia City,Columbia City,afternoon,single_source,133,40.1,0.301,0.704,-0.849,23,19
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,48,34.8,0.726,0.449,0.481,23,27
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,86,48.8,0.567,0.643,-0.126,23,58
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,88,61.8,0.702,0.619,0.126,23,57
+early (6-2 wk),Mon-Sat,2024-07,2024,First Hill,First Hill,afternoon,single_source,84,15.0,0.178,0.188,-0.055,23,251
+early (6-2 wk),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,afternoon,single_source,79,34.6,0.438,0.67,-0.425,23,171
+early (6-2 wk),Mon-Sat,2024-10,2024,Ballard Core,Ballard,afternoon,single_source,86,44.0,0.512,0.892,-0.556,24,48
+early (6-2 wk),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,afternoon,single_source,71,39.4,0.555,0.993,-0.582,24,83
+early (6-2 wk),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,99,37.1,0.375,0.711,-0.64,24,23
+early (6-2 wk),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,56,26.1,0.467,0.481,-0.031,24,36
+early (6-2 wk),Mon-Sat,2024-10,2024,Columbia City,Columbia City,afternoon,single_source,98,35.7,0.364,0.704,-0.66,24,19
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,55,37.2,0.676,0.449,0.411,24,27
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,98,48.1,0.49,0.643,-0.271,24,58
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,97,60.0,0.619,0.619,-0.0,24,57
+early (6-2 wk),Mon-Sat,2024-10,2024,First Hill,First Hill,afternoon,single_source,87,14.4,0.166,0.188,-0.128,24,251
+early (6-2 wk),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,afternoon,single_source,78,30.9,0.396,0.67,-0.525,24,171
+early (6-2 wk),Mon-Sat,2021-06,2021,Ballard Core,Ballard,evening,confirmed,74,54.6,0.738,0.899,-0.197,20,48
+early (6-2 wk),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,evening,confirmed,82,48.1,0.587,0.974,-0.506,20,84
+early (6-2 wk),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,evening,confirmed,58,60.1,1.036,0.806,0.252,20,26
+early (6-2 wk),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,evening,confirmed,65,38.5,0.593,0.645,-0.083,20,37
+early (6-2 wk),Mon-Sat,2021-06,2021,Columbia City,Columbia City,evening,confirmed,76,31.3,0.412,0.622,-0.413,20,19
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,evening,confirmed,34,23.8,0.699,0.558,0.225,20,27
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,evening,confirmed,38,45.4,1.195,0.656,0.6,20,60
+early (6-2 wk),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,evening,confirmed,74,58.3,0.787,0.67,0.161,20,57
+early (6-2 wk),Mon-Sat,2021-06,2021,First Hill,First Hill,evening,confirmed,74,18.8,0.253,0.194,0.266,20,251
+early (6-2 wk),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,evening,confirmed,59,59.9,1.015,0.814,0.221,24,177
+early (6-2 wk),Mon-Sat,2024-03,2024,Ballard Core,Ballard,evening,single_source,124,63.4,0.512,0.899,-0.564,23,48
+early (6-2 wk),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,evening,single_source,88,45.4,0.516,0.974,-0.636,23,84
+early (6-2 wk),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,evening,single_source,105,56.3,0.536,0.806,-0.408,23,26
+early (6-2 wk),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,evening,single_source,75,40.5,0.54,0.645,-0.178,23,37
+early (6-2 wk),Mon-Sat,2024-03,2024,Columbia City,Columbia City,evening,single_source,113,43.6,0.386,0.622,-0.477,23,19
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,evening,single_source,22,23.0,1.046,0.558,0.629,23,27
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,evening,single_source,50,45.0,0.9,0.656,0.316,23,60
+early (6-2 wk),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,73,48.2,0.661,0.67,-0.014,23,57
+early (6-2 wk),Mon-Sat,2024-03,2024,First Hill,First Hill,evening,single_source,77,14.3,0.185,0.194,-0.048,23,251
+early (6-2 wk),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,evening,single_source,100,50.1,0.501,0.814,-0.484,23,177
+early (6-2 wk),Mon-Sat,2024-07,2024,Ballard Core,Ballard,evening,single_source,90,59.7,0.663,0.899,-0.305,23,48
+early (6-2 wk),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,evening,single_source,94,41.8,0.445,0.974,-0.784,23,84
+early (6-2 wk),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,evening,single_source,115,48.9,0.425,0.806,-0.639,23,26
+early (6-2 wk),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,evening,single_source,100,41.8,0.418,0.645,-0.433,23,37
+early (6-2 wk),Mon-Sat,2024-07,2024,Columbia City,Columbia City,evening,single_source,129,43.0,0.334,0.622,-0.622,23,19
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,evening,single_source,30,23.4,0.781,0.558,0.337,23,27
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,evening,single_source,70,46.0,0.658,0.656,0.003,23,60
+early (6-2 wk),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,86,61.0,0.709,0.67,0.056,23,57
+early (6-2 wk),Mon-Sat,2024-07,2024,First Hill,First Hill,evening,single_source,85,15.1,0.177,0.194,-0.091,23,251
+early (6-2 wk),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,evening,single_source,95,48.0,0.506,0.814,-0.475,23,177
+early (6-2 wk),Mon-Sat,2024-10,2024,Ballard Core,Ballard,evening,single_source,91,49.8,0.547,0.899,-0.497,24,48
+early (6-2 wk),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,evening,single_source,68,38.6,0.568,0.974,-0.54,24,84
+early (6-2 wk),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,evening,single_source,113,47.7,0.422,0.806,-0.648,24,26
+early (6-2 wk),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,evening,single_source,67,39.5,0.59,0.645,-0.088,24,37
+early (6-2 wk),Mon-Sat,2024-10,2024,Columbia City,Columbia City,evening,single_source,90,40.6,0.451,0.622,-0.322,24,19
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,evening,single_source,34,22.7,0.666,0.558,0.178,24,27
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,evening,single_source,82,46.8,0.571,0.656,-0.14,24,60
+early (6-2 wk),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,95,58.7,0.617,0.67,-0.082,24,57
+early (6-2 wk),Mon-Sat,2024-10,2024,First Hill,First Hill,evening,single_source,84,13.9,0.166,0.194,-0.16,24,251
+early (6-2 wk),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,evening,single_source,91,44.0,0.484,0.814,-0.52,24,177
+late (10-6 wk),Mon-Fri,2021-06,2021,Ballard Core,Ballard,morning,confirmed,26,10.2,0.391,0.718,-0.607,20,34
+late (10-6 wk),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,morning,confirmed,50,26.9,0.537,0.873,-0.485,20,67
+late (10-6 wk),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,morning,confirmed,37,18.7,0.505,0.591,-0.157,20,23
+late (10-6 wk),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,morning,confirmed,42,15.3,0.364,0.452,-0.218,20,36
+late (10-6 wk),Mon-Fri,2021-06,2021,Columbia City,Columbia City,morning,confirmed,49,17.9,0.366,0.609,-0.511,20,19
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,morning,confirmed,82,36.4,0.444,0.376,0.166,20,27
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,morning,confirmed,30,45.6,1.52,0.481,1.15,20,39
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,morning,confirmed,121,36.1,0.299,0.423,-0.348,20,57
+late (10-6 wk),Mon-Fri,2021-06,2021,First Hill,First Hill,morning,confirmed,93,17.4,0.187,0.148,0.233,20,251
+late (10-6 wk),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,morning,confirmed,33,22.4,0.68,0.539,0.233,20,171
+late (10-6 wk),Mon-Fri,2024-03,2024,Ballard Core,Ballard,morning,single_source,36,22.5,0.625,0.718,-0.139,18,34
+late (10-6 wk),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,morning,single_source,36,29.4,0.817,0.873,-0.067,18,67
+late (10-6 wk),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,morning,single_source,50,22.9,0.458,0.591,-0.255,18,23
+late (10-6 wk),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,morning,single_source,54,20.4,0.378,0.452,-0.18,18,36
+late (10-6 wk),Mon-Fri,2024-03,2024,Columbia City,Columbia City,morning,single_source,43,23.3,0.541,0.609,-0.118,18,19
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,morning,single_source,34,33.6,0.987,0.376,0.964,18,27
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,morning,single_source,62,29.1,0.469,0.481,-0.026,18,39
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,41,24.6,0.599,0.423,0.348,18,57
+late (10-6 wk),Mon-Fri,2024-03,2024,First Hill,First Hill,morning,single_source,73,11.3,0.155,0.148,0.043,18,251
+late (10-6 wk),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,morning,single_source,45,20.1,0.446,0.539,-0.188,18,171
+late (10-6 wk),Mon-Fri,2024-07,2024,Ballard Core,Ballard,morning,single_source,51,21.2,0.416,0.718,-0.547,19,34
+late (10-6 wk),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,morning,single_source,41,27.3,0.666,0.873,-0.272,19,67
+late (10-6 wk),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,morning,single_source,64,25.8,0.403,0.591,-0.384,19,23
+late (10-6 wk),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,morning,single_source,62,20.7,0.334,0.452,-0.304,19,36
+late (10-6 wk),Mon-Fri,2024-07,2024,Columbia City,Columbia City,morning,single_source,61,28.2,0.462,0.609,-0.277,19,19
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,morning,single_source,48,36.4,0.757,0.376,0.699,19,27
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,morning,single_source,76,32.6,0.429,0.481,-0.114,19,39
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,68,31.7,0.467,0.423,0.098,19,57
+late (10-6 wk),Mon-Fri,2024-07,2024,First Hill,First Hill,morning,single_source,81,13.0,0.16,0.148,0.076,19,251
+late (10-6 wk),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,morning,single_source,62,19.3,0.311,0.539,-0.548,19,171
+late (10-6 wk),Mon-Fri,2024-10,2024,Ballard Core,Ballard,morning,single_source,50,21.1,0.423,0.718,-0.53,19,34
+late (10-6 wk),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,morning,single_source,63,28.5,0.452,0.873,-0.659,19,67
+late (10-6 wk),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,morning,single_source,73,23.1,0.316,0.591,-0.624,19,23
+late (10-6 wk),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,morning,single_source,28,16.1,0.574,0.452,0.238,19,36
+late (10-6 wk),Mon-Fri,2024-10,2024,Columbia City,Columbia City,morning,single_source,72,28.8,0.4,0.609,-0.42,19,19
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,morning,single_source,49,37.6,0.767,0.376,0.712,19,27
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,morning,single_source,79,34.8,0.44,0.481,-0.089,19,39
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,71,34.2,0.482,0.423,0.129,19,57
+late (10-6 wk),Mon-Fri,2024-10,2024,First Hill,First Hill,morning,single_source,83,13.4,0.161,0.148,0.084,19,251
+late (10-6 wk),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,morning,single_source,62,17.8,0.287,0.539,-0.631,19,171
+late (10-6 wk),Mon-Fri,2021-06,2021,Ballard Core,Ballard,afternoon,confirmed,76,42.3,0.556,0.879,-0.459,20,36
+late (10-6 wk),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,afternoon,confirmed,84,50.2,0.598,0.986,-0.501,20,67
+late (10-6 wk),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,afternoon,confirmed,51,37.2,0.729,0.711,0.025,20,23
+late (10-6 wk),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,afternoon,confirmed,59,26.0,0.441,0.481,-0.087,20,36
+late (10-6 wk),Mon-Fri,2021-06,2021,Columbia City,Columbia City,afternoon,confirmed,88,29.4,0.334,0.704,-0.745,20,19
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,afternoon,confirmed,88,46.0,0.523,0.449,0.154,20,27
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,afternoon,confirmed,66,63.5,0.962,0.568,0.527,20,39
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,afternoon,confirmed,85,58.9,0.693,0.619,0.112,20,57
+late (10-6 wk),Mon-Fri,2021-06,2021,First Hill,First Hill,afternoon,confirmed,97,20.8,0.214,0.188,0.128,20,251
+late (10-6 wk),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,afternoon,confirmed,54,39.6,0.733,0.67,0.09,20,171
+late (10-6 wk),Mon-Fri,2024-03,2024,Ballard Core,Ballard,afternoon,single_source,102,46.9,0.46,0.879,-0.647,18,36
+late (10-6 wk),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,afternoon,single_source,76,39.0,0.513,0.986,-0.653,18,67
+late (10-6 wk),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,88,36.7,0.418,0.711,-0.532,18,23
+late (10-6 wk),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,70,24.1,0.345,0.481,-0.334,18,36
+late (10-6 wk),Mon-Fri,2024-03,2024,Columbia City,Columbia City,afternoon,single_source,107,34.4,0.322,0.704,-0.784,18,19
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,37,34.4,0.929,0.449,0.728,18,27
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,69,42.2,0.611,0.568,0.073,18,39
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,76,43.8,0.577,0.619,-0.071,18,57
+late (10-6 wk),Mon-Fri,2024-03,2024,First Hill,First Hill,afternoon,single_source,78,13.8,0.176,0.188,-0.066,18,251
+late (10-6 wk),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,afternoon,single_source,74,32.8,0.444,0.67,-0.412,18,171
+late (10-6 wk),Mon-Fri,2024-07,2024,Ballard Core,Ballard,afternoon,single_source,82,45.5,0.555,0.879,-0.46,19,36
+late (10-6 wk),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,afternoon,single_source,87,37.7,0.433,0.986,-0.823,19,67
+late (10-6 wk),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,103,38.0,0.369,0.711,-0.655,19,23
+late (10-6 wk),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,89,26.3,0.296,0.481,-0.487,19,36
+late (10-6 wk),Mon-Fri,2024-07,2024,Columbia City,Columbia City,afternoon,single_source,133,36.9,0.278,0.704,-0.931,19,19
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,48,35.9,0.749,0.449,0.513,19,27
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,86,44.8,0.521,0.568,-0.086,19,39
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,88,54.5,0.62,0.619,0.001,19,57
+late (10-6 wk),Mon-Fri,2024-07,2024,First Hill,First Hill,afternoon,single_source,84,14.5,0.172,0.188,-0.089,19,251
+late (10-6 wk),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,afternoon,single_source,79,31.7,0.402,0.67,-0.512,19,171
+late (10-6 wk),Mon-Fri,2024-10,2024,Ballard Core,Ballard,afternoon,single_source,86,49.4,0.574,0.879,-0.427,19,36
+late (10-6 wk),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,afternoon,single_source,71,39.7,0.559,0.986,-0.569,19,67
+late (10-6 wk),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,99,37.5,0.379,0.711,-0.629,19,23
+late (10-6 wk),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,56,24.4,0.435,0.481,-0.102,19,36
+late (10-6 wk),Mon-Fri,2024-10,2024,Columbia City,Columbia City,afternoon,single_source,98,36.0,0.367,0.704,-0.651,19,19
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,55,40.0,0.727,0.449,0.483,19,27
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,98,49.9,0.51,0.568,-0.109,19,39
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,97,60.5,0.624,0.619,0.008,19,57
+late (10-6 wk),Mon-Fri,2024-10,2024,First Hill,First Hill,afternoon,single_source,87,14.7,0.169,0.188,-0.108,19,251
+late (10-6 wk),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,afternoon,single_source,78,30.4,0.39,0.67,-0.543,19,171
+late (10-6 wk),Mon-Fri,2021-06,2021,Ballard Core,Ballard,evening,confirmed,74,53.6,0.725,0.908,-0.226,20,36
+late (10-6 wk),Mon-Fri,2021-06,2021,Ballard Edge,Ballard,evening,confirmed,82,46.2,0.563,0.977,-0.55,20,68
+late (10-6 wk),Mon-Fri,2021-06,2021,Capitol Hill North,Capitol Hill,evening,confirmed,58,51.7,0.891,0.806,0.1,20,26
+late (10-6 wk),Mon-Fri,2021-06,2021,Capitol Hill South,Capitol Hill,evening,confirmed,65,31.1,0.478,0.645,-0.299,20,37
+late (10-6 wk),Mon-Fri,2021-06,2021,Columbia City,Columbia City,evening,confirmed,76,26.9,0.354,0.622,-0.564,20,19
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Financial,Commercial Core,evening,confirmed,34,24.3,0.715,0.558,0.249,20,27
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Retail,Commercial Core,evening,confirmed,38,45.9,1.208,0.639,0.637,20,41
+late (10-6 wk),Mon-Fri,2021-06,2021,Commercial Core Waterfront,Commercial Core,evening,confirmed,74,56.0,0.757,0.67,0.121,20,57
+late (10-6 wk),Mon-Fri,2021-06,2021,First Hill,First Hill,evening,confirmed,74,17.0,0.23,0.194,0.167,20,251
+late (10-6 wk),Mon-Fri,2021-06,2021,Pike-Pine,Pike-Pine,evening,confirmed,59,51.0,0.865,0.814,0.061,20,177
+late (10-6 wk),Mon-Fri,2024-03,2024,Ballard Core,Ballard,evening,single_source,124,62.1,0.5,0.908,-0.596,18,36
+late (10-6 wk),Mon-Fri,2024-03,2024,Ballard Edge,Ballard,evening,single_source,88,44.4,0.504,0.977,-0.662,18,68
+late (10-6 wk),Mon-Fri,2024-03,2024,Capitol Hill North,Capitol Hill,evening,single_source,105,52.6,0.501,0.806,-0.475,18,26
+late (10-6 wk),Mon-Fri,2024-03,2024,Capitol Hill South,Capitol Hill,evening,single_source,75,33.2,0.443,0.645,-0.376,18,37
+late (10-6 wk),Mon-Fri,2024-03,2024,Columbia City,Columbia City,evening,single_source,113,40.4,0.357,0.622,-0.553,18,19
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Financial,Commercial Core,evening,single_source,22,22.8,1.036,0.558,0.619,18,27
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Retail,Commercial Core,evening,single_source,50,42.0,0.84,0.639,0.274,18,41
+late (10-6 wk),Mon-Fri,2024-03,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,73,38.7,0.53,0.67,-0.234,18,57
+late (10-6 wk),Mon-Fri,2024-03,2024,First Hill,First Hill,evening,single_source,77,13.5,0.176,0.194,-0.099,18,251
+late (10-6 wk),Mon-Fri,2024-03,2024,Pike-Pine,Pike-Pine,evening,single_source,100,48.6,0.486,0.814,-0.516,18,177
+late (10-6 wk),Mon-Fri,2024-07,2024,Ballard Core,Ballard,evening,single_source,90,57.4,0.638,0.908,-0.353,19,36
+late (10-6 wk),Mon-Fri,2024-07,2024,Ballard Edge,Ballard,evening,single_source,94,42.0,0.447,0.977,-0.782,19,68
+late (10-6 wk),Mon-Fri,2024-07,2024,Capitol Hill North,Capitol Hill,evening,single_source,115,50.9,0.443,0.806,-0.599,19,26
+late (10-6 wk),Mon-Fri,2024-07,2024,Capitol Hill South,Capitol Hill,evening,single_source,100,41.7,0.417,0.645,-0.436,19,37
+late (10-6 wk),Mon-Fri,2024-07,2024,Columbia City,Columbia City,evening,single_source,129,41.4,0.321,0.622,-0.661,19,19
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Financial,Commercial Core,evening,single_source,30,22.2,0.742,0.558,0.285,19,27
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Retail,Commercial Core,evening,single_source,70,42.3,0.605,0.639,-0.055,19,41
+late (10-6 wk),Mon-Fri,2024-07,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,86,54.5,0.633,0.67,-0.057,19,57
+late (10-6 wk),Mon-Fri,2024-07,2024,First Hill,First Hill,evening,single_source,85,15.8,0.186,0.194,-0.043,19,251
+late (10-6 wk),Mon-Fri,2024-07,2024,Pike-Pine,Pike-Pine,evening,single_source,95,48.6,0.511,0.814,-0.465,19,177
+late (10-6 wk),Mon-Fri,2024-10,2024,Ballard Core,Ballard,evening,single_source,91,56.0,0.616,0.908,-0.389,19,36
+late (10-6 wk),Mon-Fri,2024-10,2024,Ballard Edge,Ballard,evening,single_source,68,41.2,0.606,0.977,-0.478,19,68
+late (10-6 wk),Mon-Fri,2024-10,2024,Capitol Hill North,Capitol Hill,evening,single_source,113,51.0,0.451,0.806,-0.58,19,26
+late (10-6 wk),Mon-Fri,2024-10,2024,Capitol Hill South,Capitol Hill,evening,single_source,67,37.6,0.562,0.645,-0.138,19,37
+late (10-6 wk),Mon-Fri,2024-10,2024,Columbia City,Columbia City,evening,single_source,90,41.5,0.461,0.622,-0.298,19,19
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Financial,Commercial Core,evening,single_source,34,22.7,0.666,0.558,0.178,19,27
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Retail,Commercial Core,evening,single_source,82,44.9,0.547,0.639,-0.154,19,41
+late (10-6 wk),Mon-Fri,2024-10,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,95,60.0,0.631,0.67,-0.06,19,57
+late (10-6 wk),Mon-Fri,2024-10,2024,First Hill,First Hill,evening,single_source,84,12.4,0.147,0.194,-0.278,19,251
+late (10-6 wk),Mon-Fri,2024-10,2024,Pike-Pine,Pike-Pine,evening,single_source,91,45.2,0.497,0.814,-0.493,19,177
+late (10-6 wk),Mon-Sat,2021-06,2021,Ballard Core,Ballard,morning,confirmed,26,10.2,0.391,0.744,-0.644,22,46
+late (10-6 wk),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,morning,confirmed,50,26.8,0.536,0.873,-0.488,22,83
+late (10-6 wk),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,morning,confirmed,37,18.7,0.505,0.591,-0.157,20,23
+late (10-6 wk),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,morning,confirmed,42,15.3,0.364,0.452,-0.218,20,36
+late (10-6 wk),Mon-Sat,2021-06,2021,Columbia City,Columbia City,morning,confirmed,49,17.7,0.362,0.609,-0.522,21,19
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,morning,confirmed,82,36.4,0.443,0.376,0.164,21,27
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,morning,confirmed,30,45.1,1.503,0.534,1.034,24,58
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,morning,confirmed,121,35.7,0.295,0.423,-0.361,24,57
+late (10-6 wk),Mon-Sat,2021-06,2021,First Hill,First Hill,morning,confirmed,93,17.4,0.187,0.148,0.232,22,251
+late (10-6 wk),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,morning,confirmed,33,22.5,0.682,0.539,0.235,24,171
+late (10-6 wk),Mon-Sat,2024-03,2024,Ballard Core,Ballard,morning,single_source,36,23.8,0.661,0.744,-0.119,22,46
+late (10-6 wk),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,morning,single_source,36,28.6,0.793,0.873,-0.096,22,83
+late (10-6 wk),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,morning,single_source,50,24.7,0.494,0.591,-0.179,22,23
+late (10-6 wk),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,morning,single_source,54,20.4,0.378,0.452,-0.179,22,36
+late (10-6 wk),Mon-Sat,2024-03,2024,Columbia City,Columbia City,morning,single_source,43,26.3,0.612,0.609,0.004,22,19
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,morning,single_source,34,29.6,0.87,0.376,0.838,22,27
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,morning,single_source,62,28.5,0.46,0.534,-0.151,22,58
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,41,25.7,0.627,0.423,0.393,22,57
+late (10-6 wk),Mon-Sat,2024-03,2024,First Hill,First Hill,morning,single_source,73,10.6,0.145,0.148,-0.024,22,251
+late (10-6 wk),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,morning,single_source,45,20.4,0.453,0.539,-0.174,22,171
+late (10-6 wk),Mon-Sat,2024-07,2024,Ballard Core,Ballard,morning,single_source,51,21.7,0.425,0.744,-0.561,23,46
+late (10-6 wk),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,morning,single_source,41,26.0,0.634,0.873,-0.32,23,83
+late (10-6 wk),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,morning,single_source,64,26.1,0.408,0.591,-0.37,23,23
+late (10-6 wk),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,morning,single_source,62,21.2,0.342,0.452,-0.279,23,36
+late (10-6 wk),Mon-Sat,2024-07,2024,Columbia City,Columbia City,morning,single_source,61,30.1,0.494,0.609,-0.21,23,19
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,morning,single_source,48,32.4,0.675,0.376,0.584,23,27
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,morning,single_source,76,32.3,0.425,0.534,-0.228,23,58
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,68,31.9,0.469,0.423,0.104,23,57
+late (10-6 wk),Mon-Sat,2024-07,2024,First Hill,First Hill,morning,single_source,81,12.3,0.152,0.148,0.027,23,251
+late (10-6 wk),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,morning,single_source,62,19.6,0.316,0.539,-0.535,23,171
+late (10-6 wk),Mon-Sat,2024-10,2024,Ballard Core,Ballard,morning,single_source,50,22.2,0.444,0.744,-0.516,23,46
+late (10-6 wk),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,morning,single_source,63,27.6,0.437,0.873,-0.691,23,83
+late (10-6 wk),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,morning,single_source,73,23.5,0.322,0.591,-0.606,23,23
+late (10-6 wk),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,morning,single_source,28,16.1,0.575,0.452,0.241,23,36
+late (10-6 wk),Mon-Sat,2024-10,2024,Columbia City,Columbia City,morning,single_source,72,30.5,0.423,0.609,-0.365,23,19
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,morning,single_source,49,33.4,0.683,0.376,0.595,23,27
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,morning,single_source,79,33.9,0.429,0.534,-0.219,23,58
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,morning,single_source,71,35.4,0.498,0.423,0.163,23,57
+late (10-6 wk),Mon-Sat,2024-10,2024,First Hill,First Hill,morning,single_source,83,12.3,0.149,0.148,0.003,23,251
+late (10-6 wk),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,morning,single_source,62,18.0,0.29,0.539,-0.621,23,171
+late (10-6 wk),Mon-Sat,2021-06,2021,Ballard Core,Ballard,afternoon,confirmed,76,42.1,0.554,0.892,-0.477,22,48
+late (10-6 wk),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,afternoon,confirmed,84,50.0,0.595,0.993,-0.512,22,83
+late (10-6 wk),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,afternoon,confirmed,51,37.2,0.729,0.711,0.025,20,23
+late (10-6 wk),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,afternoon,confirmed,59,26.0,0.441,0.481,-0.087,20,36
+late (10-6 wk),Mon-Sat,2021-06,2021,Columbia City,Columbia City,afternoon,confirmed,88,29.1,0.33,0.704,-0.757,21,19
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,afternoon,confirmed,88,45.9,0.522,0.449,0.151,21,27
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,afternoon,confirmed,66,62.5,0.948,0.643,0.388,24,58
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,afternoon,confirmed,85,57.8,0.68,0.619,0.094,24,57
+late (10-6 wk),Mon-Sat,2021-06,2021,First Hill,First Hill,afternoon,confirmed,97,20.7,0.214,0.188,0.126,22,251
+late (10-6 wk),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,afternoon,confirmed,54,41.8,0.774,0.67,0.144,24,171
+late (10-6 wk),Mon-Sat,2024-03,2024,Ballard Core,Ballard,afternoon,single_source,102,50.6,0.496,0.892,-0.586,22,48
+late (10-6 wk),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,afternoon,single_source,76,41.3,0.544,0.993,-0.602,22,83
+late (10-6 wk),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,88,40.1,0.455,0.711,-0.446,22,23
+late (10-6 wk),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,70,27.4,0.392,0.481,-0.206,22,36
+late (10-6 wk),Mon-Sat,2024-03,2024,Columbia City,Columbia City,afternoon,single_source,107,37.6,0.352,0.704,-0.695,22,19
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,37,31.5,0.852,0.449,0.641,22,27
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,69,45.8,0.664,0.643,0.031,22,58
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,76,47.4,0.624,0.619,0.007,22,57
+late (10-6 wk),Mon-Sat,2024-03,2024,First Hill,First Hill,afternoon,single_source,78,14.1,0.181,0.188,-0.043,22,251
+late (10-6 wk),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,afternoon,single_source,74,35.8,0.484,0.67,-0.325,22,171
+late (10-6 wk),Mon-Sat,2024-07,2024,Ballard Core,Ballard,afternoon,single_source,82,48.8,0.595,0.892,-0.405,23,48
+late (10-6 wk),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,afternoon,single_source,87,38.6,0.443,0.993,-0.807,23,83
+late (10-6 wk),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,103,39.9,0.388,0.711,-0.606,23,23
+late (10-6 wk),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,89,29.7,0.333,0.481,-0.368,23,36
+late (10-6 wk),Mon-Sat,2024-07,2024,Columbia City,Columbia City,afternoon,single_source,133,39.4,0.296,0.704,-0.866,23,19
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,48,32.7,0.68,0.449,0.417,23,27
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,86,47.3,0.55,0.643,-0.156,23,58
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,88,57.8,0.657,0.619,0.059,23,57
+late (10-6 wk),Mon-Sat,2024-07,2024,First Hill,First Hill,afternoon,single_source,84,14.3,0.17,0.188,-0.101,23,251
+late (10-6 wk),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,afternoon,single_source,79,33.8,0.427,0.67,-0.45,23,171
+late (10-6 wk),Mon-Sat,2024-10,2024,Ballard Core,Ballard,afternoon,single_source,86,51.0,0.593,0.892,-0.408,23,48
+late (10-6 wk),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,afternoon,single_source,71,40.1,0.565,0.993,-0.565,23,83
+late (10-6 wk),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,afternoon,single_source,99,39.8,0.402,0.711,-0.571,23,23
+late (10-6 wk),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,afternoon,single_source,56,26.2,0.467,0.481,-0.03,23,36
+late (10-6 wk),Mon-Sat,2024-10,2024,Columbia City,Columbia City,afternoon,single_source,98,37.4,0.382,0.704,-0.612,23,19
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,afternoon,single_source,55,36.7,0.668,0.449,0.398,23,27
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,afternoon,single_source,98,52.0,0.531,0.643,-0.192,23,58
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,afternoon,single_source,97,62.6,0.646,0.619,0.042,23,57
+late (10-6 wk),Mon-Sat,2024-10,2024,First Hill,First Hill,afternoon,single_source,87,14.3,0.165,0.188,-0.134,23,251
+late (10-6 wk),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,afternoon,single_source,78,32.5,0.416,0.67,-0.476,23,171
+late (10-6 wk),Mon-Sat,2021-06,2021,Ballard Core,Ballard,evening,confirmed,74,53.6,0.725,0.899,-0.216,20,48
+late (10-6 wk),Mon-Sat,2021-06,2021,Ballard Edge,Ballard,evening,confirmed,82,46.2,0.563,0.974,-0.548,20,84
+late (10-6 wk),Mon-Sat,2021-06,2021,Capitol Hill North,Capitol Hill,evening,confirmed,58,51.7,0.891,0.806,0.1,20,26
+late (10-6 wk),Mon-Sat,2021-06,2021,Capitol Hill South,Capitol Hill,evening,confirmed,65,31.1,0.478,0.645,-0.299,20,37
+late (10-6 wk),Mon-Sat,2021-06,2021,Columbia City,Columbia City,evening,confirmed,76,26.9,0.354,0.622,-0.564,20,19
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Financial,Commercial Core,evening,confirmed,34,24.3,0.715,0.558,0.249,20,27
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Retail,Commercial Core,evening,confirmed,38,45.9,1.208,0.656,0.611,20,60
+late (10-6 wk),Mon-Sat,2021-06,2021,Commercial Core Waterfront,Commercial Core,evening,confirmed,74,56.0,0.757,0.67,0.121,20,57
+late (10-6 wk),Mon-Sat,2021-06,2021,First Hill,First Hill,evening,confirmed,74,17.0,0.23,0.194,0.167,20,251
+late (10-6 wk),Mon-Sat,2021-06,2021,Pike-Pine,Pike-Pine,evening,confirmed,59,52.3,0.886,0.814,0.085,24,177
+late (10-6 wk),Mon-Sat,2024-03,2024,Ballard Core,Ballard,evening,single_source,124,63.4,0.512,0.899,-0.564,22,48
+late (10-6 wk),Mon-Sat,2024-03,2024,Ballard Edge,Ballard,evening,single_source,88,46.7,0.531,0.974,-0.607,22,84
+late (10-6 wk),Mon-Sat,2024-03,2024,Capitol Hill North,Capitol Hill,evening,single_source,105,53.8,0.513,0.806,-0.452,22,26
+late (10-6 wk),Mon-Sat,2024-03,2024,Capitol Hill South,Capitol Hill,evening,single_source,75,35.2,0.469,0.645,-0.317,22,37
+late (10-6 wk),Mon-Sat,2024-03,2024,Columbia City,Columbia City,evening,single_source,113,42.1,0.372,0.622,-0.513,22,19
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Financial,Commercial Core,evening,single_source,22,22.5,1.022,0.558,0.605,22,27
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Retail,Commercial Core,evening,single_source,50,46.2,0.924,0.656,0.343,22,60
+late (10-6 wk),Mon-Sat,2024-03,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,73,41.3,0.566,0.67,-0.169,22,57
+late (10-6 wk),Mon-Sat,2024-03,2024,First Hill,First Hill,evening,single_source,77,14.1,0.183,0.194,-0.058,22,251
+late (10-6 wk),Mon-Sat,2024-03,2024,Pike-Pine,Pike-Pine,evening,single_source,100,50.1,0.501,0.814,-0.486,22,177
+late (10-6 wk),Mon-Sat,2024-07,2024,Ballard Core,Ballard,evening,single_source,90,58.6,0.651,0.899,-0.323,23,48
+late (10-6 wk),Mon-Sat,2024-07,2024,Ballard Edge,Ballard,evening,single_source,94,43.0,0.458,0.974,-0.755,23,84
+late (10-6 wk),Mon-Sat,2024-07,2024,Capitol Hill North,Capitol Hill,evening,single_source,115,51.4,0.447,0.806,-0.59,23,26
+late (10-6 wk),Mon-Sat,2024-07,2024,Capitol Hill South,Capitol Hill,evening,single_source,100,42.9,0.429,0.645,-0.407,23,37
+late (10-6 wk),Mon-Sat,2024-07,2024,Columbia City,Columbia City,evening,single_source,129,43.0,0.333,0.622,-0.624,23,19
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Financial,Commercial Core,evening,single_source,30,22.3,0.743,0.558,0.286,23,27
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Retail,Commercial Core,evening,single_source,70,45.8,0.655,0.656,-0.002,23,60
+late (10-6 wk),Mon-Sat,2024-07,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,86,56.4,0.656,0.67,-0.021,23,57
+late (10-6 wk),Mon-Sat,2024-07,2024,First Hill,First Hill,evening,single_source,85,16.0,0.188,0.194,-0.033,23,251
+late (10-6 wk),Mon-Sat,2024-07,2024,Pike-Pine,Pike-Pine,evening,single_source,95,49.5,0.521,0.814,-0.446,23,177
+late (10-6 wk),Mon-Sat,2024-10,2024,Ballard Core,Ballard,evening,single_source,91,55.9,0.615,0.899,-0.38,23,48
+late (10-6 wk),Mon-Sat,2024-10,2024,Ballard Edge,Ballard,evening,single_source,68,41.8,0.614,0.974,-0.461,23,84
+late (10-6 wk),Mon-Sat,2024-10,2024,Capitol Hill North,Capitol Hill,evening,single_source,113,51.5,0.456,0.806,-0.57,23,26
+late (10-6 wk),Mon-Sat,2024-10,2024,Capitol Hill South,Capitol Hill,evening,single_source,67,37.7,0.562,0.645,-0.137,23,37
+late (10-6 wk),Mon-Sat,2024-10,2024,Columbia City,Columbia City,evening,single_source,90,42.3,0.47,0.622,-0.28,23,19
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Financial,Commercial Core,evening,single_source,34,22.7,0.668,0.558,0.18,23,27
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Retail,Commercial Core,evening,single_source,82,48.3,0.589,0.656,-0.108,23,60
+late (10-6 wk),Mon-Sat,2024-10,2024,Commercial Core Waterfront,Commercial Core,evening,single_source,95,61.4,0.647,0.67,-0.036,23,57
+late (10-6 wk),Mon-Sat,2024-10,2024,First Hill,First Hill,evening,single_source,84,12.8,0.152,0.194,-0.243,23,251
+late (10-6 wk),Mon-Sat,2024-10,2024,Pike-Pine,Pike-Pine,evening,single_source,91,45.7,0.502,0.814,-0.483,23,177

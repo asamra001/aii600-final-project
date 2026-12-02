@@ -1,0 +1,7 @@
+area,rpz_block,block_hours,counted,placard,paid,paid_share,placard_share,paid_per_nonplacard,paid_over_100pct_rows
+Ballard,False,373,3375.0,502.0,2929.6666666666665,0.868,0.149,1.02,0.126
+Capitol Hill,False,358,2981.0,580.0,1711.25,0.574,0.195,0.713,0.017
+Columbia City,False,162,995.0,130.0,620.75,0.624,0.131,0.718,0.006
+Commercial Core,False,791,4544.0,1589.0,2235.0,0.492,0.35,0.756,0.021
+First Hill,False,1911,12398.0,5330.0,2545.0,0.205,0.43,0.36,0.002
+Pike-Pine,False,629,4354.0,888.0,2796.0,0.642,0.204,0.807,0.04
