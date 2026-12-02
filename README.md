@@ -71,3 +71,7 @@ R or Python. Use the language you can explain. AI assistants are allowed. On you
 - `.github/pull_request_template.md`. The form a pull request opens with.
 - `fig/`. Plots saved from the notebook, including `fig/layers.png`.
 - `data/README.md`. The source, the file names, and the commands that publish or download the data.
+
+## AI Disclosure
+
+Used Claude Code for code/file generation, decision logging and slide editing/creation. 
