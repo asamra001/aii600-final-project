@@ -5,3 +5,7 @@
 # that runs the notebook, for example 3.12.4. Not "Python 3.12.4".
 # An R project deletes this file and .python-version, and commits renv.lock instead.
 # renv.lock records the R version.
+ipython==9.19.1
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
