@@ -50,13 +50,14 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 
 ## Repository
 
-- [ ] Names and GitHub usernames are in `README.md`.
+- [X] Names and GitHub usernames are in `README.md`.
 - [ ] A group reached `main` through pull requests, and each request names a `decisions.md` entry.
-      Reason: Solo project, developed locally and committed project to repo at the end.
+
+      **Reason: Solo project, developed locally and committed project to repo at the end.**
 - [X] `requirements.txt` pins the packages, and `.python-version` is the interpreter that ran the notebook. An R project uses `renv.lock` instead, which records the R version.
 - [ ] The `data` release holds the data files, or `data/README.md` gives the command that downloads them from the source. Each file has a SHA-256 there, and the notebook checks it. The notebook on `main` was run from the top and committed with its outputs. Secrets and fitted weights are not in git.
 - [X] The split entry in `decisions.md` records the cutoff date, or the seed and the fraction.
 
 ## Disclosure
 
-- [ ] One line in `README.md`: which AI tools you used, and for what.
+- [X] One line in `README.md`: which AI tools you used, and for what.
