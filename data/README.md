@@ -37,9 +37,9 @@ The notebook's Setup cell checks each file against these hashes and prints the c
 
 | SHA-256 and file | Content |
 | --- | --- |
-| PASTE_HASH_HERE `model/agg.csv` | Modelled data: zone × period × day type × week, 2021–2025 (built by `prepare_model_data.py`) |
-| PASTE_HASH_HERE `model/calib.csv` | 2018–19 hand counts matched to paid occupancy, by blockface × hour |
-| PASTE_HASH_HERE `rate_history.csv` | Hourly rates by zone, period and rate cycle, February 2021–November 2025 |
+| dbe8b159c8e44077acd884b7dbb3dcd4b3330148372c28d1d5afd5033428f84f  `model/agg.csv` | Modelled data: zone × period × day type × week, 2021–2025 (built by `prepare_model_data.py`) |
+| 3d083a5efdc44bd9fdd06ea0ee4124e10858709c9efa172554a6067d87251129 `model/calib.csv` | 2018–19 hand counts matched to paid occupancy, by blockface × hour |
+| 20ddde70ec826c32c850b30031c9f4222c419055255535979a114dc0a4dc82c5 `rate_history.csv` | Hourly rates by zone, period and rate cycle, February 2021–November 2025 |
 
 ## Source and terms
 
