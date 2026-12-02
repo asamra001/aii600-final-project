@@ -4,7 +4,7 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 
 ## 1. Question
 
-- [ ] The question is one sentence, then one quantity with units and a time window.
+- [X ] The question is one sentence, then one quantity with units and a time window.
 - [ ] The decision is named, and the loss or profit is a formula. The costlier mistake is named.
 - [ ] A layer diagram: data, model, prediction, decision.
 
