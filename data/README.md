@@ -7,14 +7,14 @@ The files the notebook reads are not committed. Seattle's open-data terms allow 
 From the project root, once per clone:
 
 ```
-gh repo set-default OWNER/REPO
+gh repo set-default asamra001/aii600-final-project
 ```
 
 Download (a release stores files without folders, so the two model files go to `data/model/`):
 
 ```
-gh release download data --dir data/model --pattern "agg.csv" --pattern "calib.csv" --repo OWNER/REPO
-gh release download data --dir data --pattern "rate_history.csv" --repo OWNER/REPO
+gh release download data --dir data/model --pattern "agg.csv" --pattern "calib.csv" --repo asamra001/aii600-final-project
+gh release download data --dir data --pattern "rate_history.csv" --repo asamra001/aii600-final-project
 ```
 
 Needs the GitHub CLI (`gh`), signed in with `gh auth login`. No key or `.env`.
@@ -22,13 +22,13 @@ Needs the GitHub CLI (`gh`), signed in with `gh auth login`. No key or `.env`.
 Create the release (done once, after the files are in place):
 
 ```
-gh release create data data/model/agg.csv data/model/calib.csv data/rate_history.csv --repo OWNER/REPO --title "Data" --notes "See data/README.md"
+gh release create data data/model/agg.csv data/model/calib.csv data/rate_history.csv --repo asamra001/aii600-final-project --title "Data" --notes "See data/README.md"
 ```
 
 When a file changes, replace it and update its hash below in the same commit:
 
 ```
-gh release upload data data/model/agg.csv --repo OWNER/REPO --clobber
+gh release upload data data/model/agg.csv --repo asamra001/aii600-final-project --clobber
 ```
 
 ## Files and SHA-256
